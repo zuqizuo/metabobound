@@ -4,8 +4,8 @@ title: "MetaboBound: coherent annotation bounds for robust pathway inference in 
 version: 0.2.0
 date-released: 2026-12-08
 license: BSD-3-Clause
-repository-code: "https://github.com/CHANGE-ME/metabobound"
-url: "https://github.com/CHANGE-ME/metabobound"
+repository-code: "https://github.com/zuqizuo/metabobound"
+url: "https://github.com/zuqizuo/metabobound"
 keywords:
   - untargeted metabolomics
   - annotation uncertainty

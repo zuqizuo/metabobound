@@ -105,7 +105,7 @@ release. SHA256 checksums: `MANIFEST.sha256` / `MANIFEST.csv`
 Code is **BSD-3-Clause** (`LICENSE`). Third-party data/software retain their original terms.
 If you use MetaboBound, cite the archived release — see `CITATION.cff`.
 
-- Repository: `[SOFTWARE REPOSITORY URL]`
+- Repository: https://github.com/zuqizuo/metabobound
 - Archived DOI: `[ZENODO DOI]`
 
 Contact: Zuqi Zuo — zzq234@mail.ustc.edu.cn — ORCID 0009-0001-8260-0805
