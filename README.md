@@ -106,6 +106,6 @@ Code is **BSD-3-Clause** (`LICENSE`). Third-party data/software retain their ori
 If you use MetaboBound, cite the archived release — see `CITATION.cff`.
 
 - Repository: https://github.com/zuqizuo/metabobound
-- Archived DOI: `[ZENODO DOI]`
+- Archived DOI: https://doi.org/10.5281/zenodo.24978855
 
 Contact: Zuqi Zuo — zzq234@mail.ustc.edu.cn — ORCID 0009-0001-8260-0805

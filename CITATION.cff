@@ -3,6 +3,7 @@ message: "If you use MetaboBound, please cite the version archived at Zenodo."
 title: "MetaboBound: coherent annotation bounds for robust pathway inference in LC-MS metabolomics"
 version: 0.2.0
 date-released: 2026-12-08
+doi: "10.5281/zenodo.24978855"
 license: BSD-3-Clause
 repository-code: "https://github.com/zuqizuo/metabobound"
 url: "https://github.com/zuqizuo/metabobound"
