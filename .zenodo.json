@@ -1,0 +1,31 @@
+{
+  "title": "MetaboBound: coherent annotation bounds for robust pathway inference in LC-MS metabolomics",
+  "description": "MetaboBound 0.2.0: an open-source framework for annotation-robust (partial-identification) pathway inference in untargeted LC-MS metabolomics. It computes attainable statistic bounds under a fixed chemical candidate set, conservative coherent randomization p-value envelopes, endpoint witness assignments, and identification-value priorities. This archive contains source code, tests, analysis scripts, candidate annotations, result tables, comparator diagnostics and figure-generation code. Companion manuscript submitted to Computational Biology and Chemistry.",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "BSD-3-Clause",
+  "version": "0.2.0",
+  "publication_date": "2026-12-08",
+  "creators": [
+    {"name": "Zuo, Zuqi", "affiliation": "School of Nursing, Shandong Xiehe University", "orcid": "0009-0001-8260-0805"},
+    {"name": "Cui, Yuepu", "affiliation": "School of Nursing, Shandong Xiehe University"},
+    {"name": "Li, Xuande", "affiliation": "School of Nursing, Shandong Xiehe University"},
+    {"name": "Zhang, Jing", "affiliation": "School of Nursing, Shandong Xiehe University"},
+    {"name": "Dong, Hualing", "affiliation": "School of Nursing, Shandong Xiehe University"},
+    {"name": "Cui, Shaohan", "affiliation": "School of Nursing, Shandong Xiehe University"}
+  ],
+  "keywords": [
+    "untargeted metabolomics",
+    "annotation uncertainty",
+    "partial identification",
+    "randomization inference",
+    "pathway analysis",
+    "reproducible software"
+  ],
+  "related_identifiers": [
+    {"identifier": "https://www.metabolomicsworkbench.org/data/DRCCMetadata.php?Mode=Study&StudyID=ST001849", "relation": "references", "scheme": "url"},
+    {"identifier": "https://www.metabolomicsworkbench.org/data/DRCCMetadata.php?Mode=Study&StudyID=ST001637", "relation": "references", "scheme": "url"},
+    {"identifier": "https://www.ebi.ac.uk/metabolights/MTBLS59", "relation": "references", "scheme": "url"}
+  ],
+  "notes": "Public datasets are cited by accession; third-party software and data retain their original licenses. Replace repository/DOI placeholders in CITATION.cff and the manuscript before submission."
+}

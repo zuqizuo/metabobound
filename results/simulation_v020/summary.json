@@ -1,0 +1,95 @@
+{
+  "seed": 20261203,
+  "permutations": 999,
+  "seconds": 347.79762149997987,
+  "core_sha256": "ee5fcf81bfce42537b4f8942b759cbd567755a0ca017fffe91ee6d62a8b680f7",
+  "scenarios": [
+    {
+      "ambiguity": 0.0,
+      "effect": 0.0,
+      "reps": 1000,
+      "fwer": 0.045,
+      "fwer_separate": 0.045,
+      "fwer_ci": [
+        0.03300962543114876,
+        0.05975283269340778
+      ],
+      "power": null,
+      "power_separate": null,
+      "power_oracle": null
+    },
+    {
+      "ambiguity": 0.0,
+      "effect": 0.6,
+      "reps": 200,
+      "fwer": 0.04,
+      "fwer_separate": 0.04,
+      "fwer_ci": [
+        0.0174248089944806,
+        0.07729196822601611
+      ],
+      "power": 0.425,
+      "power_separate": 0.425,
+      "power_oracle": 0.425
+    },
+    {
+      "ambiguity": 0.0,
+      "effect": 1.2,
+      "reps": 200,
+      "fwer": 0.03,
+      "fwer_separate": 0.03,
+      "fwer_ci": [
+        0.011087455672254776,
+        0.06415062670502701
+      ],
+      "power": 0.99,
+      "power_separate": 0.99,
+      "power_oracle": 0.99
+    },
+    {
+      "ambiguity": 0.5,
+      "effect": 0.0,
+      "reps": 1000,
+      "fwer": 0.007,
+      "fwer_separate": 0.005,
+      "fwer_ci": [
+        0.002818858759620526,
+        0.014369194978918656
+      ],
+      "power": null,
+      "power_separate": null,
+      "power_oracle": null
+    },
+    {
+      "ambiguity": 0.5,
+      "effect": 0.6,
+      "reps": 200,
+      "fwer": 0.015,
+      "fwer_separate": 0.015,
+      "fwer_ci": [
+        0.003104107621553512,
+        0.0432082819177126
+      ],
+      "power": 0.19,
+      "power_separate": 0.115,
+      "power_oracle": 0.435
+    },
+    {
+      "ambiguity": 0.5,
+      "effect": 1.2,
+      "reps": 200,
+      "fwer": 0.03,
+      "fwer_separate": 0.01,
+      "fwer_ci": [
+        0.011087455672254776,
+        0.06415062670502701
+      ],
+      "power": 0.83,
+      "power_separate": 0.585,
+      "power_oracle": 0.995
+    }
+  ],
+  "score_coverage": 1.0,
+  "p_coverage": 1.0,
+  "hierarchy_fraction": 1.0
+}

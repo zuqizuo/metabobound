@@ -1,0 +1,1 @@
+PASS: base traces preserved, ancillary values correct, incomplete iteration count rejected

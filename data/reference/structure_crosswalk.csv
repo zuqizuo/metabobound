@@ -1,0 +1,107 @@
+assay,name,inchikey,exact_structure_kegg,structure_ids_in_candidates,structure_hmdb,kegg_via_hmdb,indirect_ids_in_candidates,structure_ids_in_name_crosswalk,query_error,source_url
+ST001637_AN002675,Acetyl-choline,OIPILFWXSMYKGL-UHFFFAOYSA-N,,,HMDB0000895,C01996,C01996,,,https://www.ebi.ac.uk/unichem/api/v1/compounds
+ST001637_AN002675,1-Methylnicotinamide,LDHMAVIPBRSVRG-UHFFFAOYSA-O,,,HMDB0000699,C02918,,,,https://www.ebi.ac.uk/unichem/api/v1/compounds
+ST001637_AN002675,2-Methoxy-4-vinylphenol,YOMSJEATGXXYPX-UHFFFAOYSA-N,,,HMDB0013744,,,,,https://www.ebi.ac.uk/unichem/api/v1/compounds
+ST001637_AN002675,2-Pyridone,UBQKCCHYAOITMY-UHFFFAOYSA-N,,,HMDB0013751,,,,,https://www.ebi.ac.uk/unichem/api/v1/compounds
+ST001637_AN002675,3-Methylcytidine,RDPUKVRQKWBSPK-ZOQUXTDFSA-N,,,,,,,Remote end closed connection without response,https://www.ebi.ac.uk/unichem/api/v1/compounds
+ST001637_AN002675,3-Methylhistidine,JDHILDINMRGULE-LURJTMIESA-N,,,HMDB0000479,C01152,C01152,,,https://www.ebi.ac.uk/unichem/api/v1/compounds
+ST001637_AN002675,4-Aminobenzoic acid,ALYNCZNDIQEVRV-UHFFFAOYSA-N,,,HMDB0001392,C00568,,,,https://www.ebi.ac.uk/unichem/api/v1/compounds
+ST001637_AN002675,4-Guanidinobutyric acid,TUHVEAJXIMEOSA-UHFFFAOYSA-N,,,HMDB0003464,C01035,C01035,,,https://www.ebi.ac.uk/unichem/api/v1/compounds
+ST001637_AN002675,4-Imidazoleacrylic acid,LOIYMIARKYCTBW-OWOJBTEDSA-N,,,HMDB0000301,C00785,C00785,,,https://www.ebi.ac.uk/unichem/api/v1/compounds
+ST001637_AN002675,5'-Methylthioadenosine,WUUGFSXJNOTRMR-IOSLPCCCSA-N,,,HMDB0001173,C00170,C00170,,,https://www.ebi.ac.uk/unichem/api/v1/compounds
+ST001637_AN002675,Adenosine,OIRDTQYFTABQOQ-KQYNXXCUSA-N,,,,,,,Remote end closed connection without response,https://www.ebi.ac.uk/unichem/api/v1/compounds
+ST001637_AN002675,Asparagine,DCXYFEDJOCDNAF-REOHCLBHSA-N,,,HMDB0000168,C00152,C00152,,,https://www.ebi.ac.uk/unichem/api/v1/compounds
+ST001637_AN002675,Betaine,KWIUHFFTVRNATP-UHFFFAOYSA-N,,,,,,,,https://www.ebi.ac.uk/unichem/api/v1/compounds
+ST001637_AN002675,Carnitine,PHIQHXFUZVPYII-ZCFIWIBFSA-N,,,HMDB0000062,C00318,C00318,,,https://www.ebi.ac.uk/unichem/api/v1/compounds
+ST001637_AN002675,Carnosine,CQOVPNPJLQNMDC-ZETCQYMHSA-N,,,HMDB0000033,C00386,C00386,,,https://www.ebi.ac.uk/unichem/api/v1/compounds
+ST001637_AN002675,Choline,OEYIOHPDSNJKLS-UHFFFAOYSA-N,,,HMDB0000097,C00114,C00114,,,https://www.ebi.ac.uk/unichem/api/v1/compounds
+ST001637_AN002675,Citrulline,RHGKLRLOHDJJDR-BYPYZUCNSA-N,,,HMDB0000904,C00327,C00327,,,https://www.ebi.ac.uk/unichem/api/v1/compounds
+ST001637_AN002675,Creatine,CVSVTCORWBXHQV-UHFFFAOYSA-N,,,HMDB0000064,C00300,C00300,,,https://www.ebi.ac.uk/unichem/api/v1/compounds
+ST001637_AN002675,DMSO,IAZDPXIOMUYVGZ-UHFFFAOYSA-N,,,HMDB0002151,C11143,,,,https://www.ebi.ac.uk/unichem/api/v1/compounds
+ST001637_AN002675,Dopamine,VYFYYTLLBUKUHU-UHFFFAOYSA-N,,,HMDB0000073,C03758,C03758,,,https://www.ebi.ac.uk/unichem/api/v1/compounds
+ST001637_AN002675,Epigallocatechin,XMOCLSLCDHWDHP-IUODEOHRSA-N,,,HMDB0038361,C12136,,,,https://www.ebi.ac.uk/unichem/api/v1/compounds
+ST001637_AN002675,Ergothioneine,SSISHJJTAXXQAX-ZETCQYMHSA-N,,,HMDB0003045,C05570,,,,https://www.ebi.ac.uk/unichem/api/v1/compounds
+ST001637_AN002675,gamma-Aminobutyric Acid (GABA),BTCSSZJGUNDROE-UHFFFAOYSA-N,,,HMDB0000112,C00334,C00334,,,https://www.ebi.ac.uk/unichem/api/v1/compounds
+ST001637_AN002675,Glutamine,ZDXPYRJPNDTMRX-VKHMYHEASA-N,,,HMDB0000641,C00064,C00064,,,https://www.ebi.ac.uk/unichem/api/v1/compounds
+ST001637_AN002675,Glutathione (reduced),RWSXRVCMGQZWBV-WDSKDSINSA-N,,,HMDB0000125,C00051,C00051,,,https://www.ebi.ac.uk/unichem/api/v1/compounds
+ST001637_AN002675,H-gamma-glutamyl-glutamine,JBFYFLXEJFQWMU-WDSKDSINSA-N,,,HMDB0011738,,,,,https://www.ebi.ac.uk/unichem/api/v1/compounds
+ST001637_AN002675,Histamine,NTYJJOPFIAHURM-UHFFFAOYSA-N,,,HMDB0000870,C00388,C00388,,,https://www.ebi.ac.uk/unichem/api/v1/compounds
+ST001637_AN002675,Homoarginine,QUOGESRFPZDMMT-YFKPBYRVSA-N,,,HMDB0000670,,,,,https://www.ebi.ac.uk/unichem/api/v1/compounds
+ST001637_AN002675,Lysine,KDXKERNSBIXSRK-YFKPBYRVSA-N,,,,,,,Remote end closed connection without response,https://www.ebi.ac.uk/unichem/api/v1/compounds
+ST001637_AN002675,Methionine,FFEARJCKVFRZRR-BYPYZUCNSA-N,,,HMDB0000696,C00073,C00073,,,https://www.ebi.ac.uk/unichem/api/v1/compounds
+ST001637_AN002675,"N,N-Dimethylarginine",NWGZOALPWZDXNG-UHFFFAOYSA-N,,,HMDB0251395,,,,,https://www.ebi.ac.uk/unichem/api/v1/compounds
+ST001637_AN002675,N-Acetylaspartylglutamic acid,OPVPGKGADVGKTG-UHFFFAOYSA-N,,,HMDB0255414,,,,,https://www.ebi.ac.uk/unichem/api/v1/compounds
+ST001637_AN002675,N-Cyclohexylformamide,SWGXDLRCJNEEGZ-UHFFFAOYSA-N,,,,,,,<urlopen error [Errno 11001] getaddrinfo failed>,https://www.ebi.ac.uk/unichem/api/v1/compounds
+ST001637_AN002675,N-Formylmethionine,PYUSHNKNPOHWEZ-YFKPBYRVSA-N,,,HMDB0001015,C03145,,,,https://www.ebi.ac.uk/unichem/api/v1/compounds
+ST001637_AN002675,N-Methylglutamic acid,XLBVNMSMFQMKEY-UHFFFAOYSA-N,,,,,,,,https://www.ebi.ac.uk/unichem/api/v1/compounds
+ST001637_AN002675,N-Methylhistidine,CYZKJBZEIFWZSR-LURJTMIESA-N,,,,,,,,https://www.ebi.ac.uk/unichem/api/v1/compounds
+ST001637_AN002675,N-Methyllysine,PQNASZJZHFPQLE-UHFFFAOYSA-N,,,,,,,,https://www.ebi.ac.uk/unichem/api/v1/compounds
+ST001637_AN002675,N-Methylproline,CWLQUGTUXBXTLF-YFKPBYRVSA-N,,,HMDB0094696,,,,,https://www.ebi.ac.uk/unichem/api/v1/compounds
+ST001637_AN002675,N-Methylvaline,AKCRVYNORCOYQT-UHFFFAOYSA-N,,,,,,,,https://www.ebi.ac.uk/unichem/api/v1/compounds
+ST001637_AN002675,N-omega-Acetylhistamine,XJWPISBUKWZALE-UHFFFAOYSA-N,,,HMDB0013253,C05135,,,,https://www.ebi.ac.uk/unichem/api/v1/compounds
+ST001637_AN002675,o-Phosphocolamine,SUHOOTKUPISOBE-UHFFFAOYSA-N,,,,,,,<urlopen error [Errno 11001] getaddrinfo failed>,https://www.ebi.ac.uk/unichem/api/v1/compounds
+ST001637_AN002675,Ornithine,AHLPHDHHMVZTML-BYPYZUCNSA-N,,,HMDB0000214,C00077,C00077,,,https://www.ebi.ac.uk/unichem/api/v1/compounds
+ST001637_AN002675,Phosphocholine,YHHSONZFOIEMCP-UHFFFAOYSA-N,,,,,,,,https://www.ebi.ac.uk/unichem/api/v1/compounds
+ST001637_AN002675,Proline,ONIBWKKTOPOVIA-BYPYZUCNSA-N,,,HMDB0000162,C00148,C00148,,,https://www.ebi.ac.uk/unichem/api/v1/compounds
+ST001637_AN002675,Putrescine,KIDHWZJUCRJVML-UHFFFAOYSA-N,,,HMDB0001414,C00134,C00134,,,https://www.ebi.ac.uk/unichem/api/v1/compounds
+ST001637_AN002675,Pyridoxamine,NHZMQXZHNVQTQA-UHFFFAOYSA-N,,,HMDB0001431,C00534,C00534,,,https://www.ebi.ac.uk/unichem/api/v1/compounds
+ST001637_AN002675,S-Adenosyl-homocysteine,ZJUKTBDSGOFHSH-WFMPWKQPSA-N,,,HMDB0000939,C00021,C00021,,,https://www.ebi.ac.uk/unichem/api/v1/compounds
+ST001637_AN002675,S-Adenosyl-methionine,MEFKEPWMEQBLKI-AIRLBKTGSA-N,,,,,,,,https://www.ebi.ac.uk/unichem/api/v1/compounds
+ST001637_AN002675,Serine,MTCFGRXMJLQNBG-REOHCLBHSA-N,,,HMDB0000187,C00065,C00065,,,https://www.ebi.ac.uk/unichem/api/v1/compounds
+ST001637_AN002675,Targinine,NTNWOCRCBQPEKQ-YFKPBYRVSA-N,,,HMDB0029416,,,,,https://www.ebi.ac.uk/unichem/api/v1/compounds
+ST001637_AN002675,Taurine,XOAAWQZATWQOTB-UHFFFAOYSA-N,,,HMDB0000251,C00245,C00245,,,https://www.ebi.ac.uk/unichem/api/v1/compounds
+ST001637_AN002675,TMAO,UYPYRKYUKCHHIB-UHFFFAOYSA-N,,,,,,,<urlopen error [Errno 11001] getaddrinfo failed>,https://www.ebi.ac.uk/unichem/api/v1/compounds
+ST001637_AN002675,UMP,DJJCXFVJDGTHFX-XVFCMESISA-N,,,HMDB0000288,C00105,C00105,,,https://www.ebi.ac.uk/unichem/api/v1/compounds
+ST001637_AN002676,10-Hydroxydecanoic acid,YJCJVMMDTBEITC-UHFFFAOYSA-N,,,HMDB0244272,,,,,https://www.ebi.ac.uk/unichem/api/v1/compounds
+ST001637_AN002676,3-(Hydroxymethyl)phenol,OKVJCVWFVRATSG-UHFFFAOYSA-N,,,HMDB0059712,C03351,,,,https://www.ebi.ac.uk/unichem/api/v1/compounds
+ST001637_AN002676,3-Hydroxy-3-methylglutaric acid,NPOAOTPXWNWTSH-UHFFFAOYSA-N,,,HMDB0000355,,,,,https://www.ebi.ac.uk/unichem/api/v1/compounds
+ST001637_AN002676,3-Hydroxyvaleric acid,REKYPYSUBKSCAT-UHFFFAOYSA-N,,,HMDB0000531,,,,,https://www.ebi.ac.uk/unichem/api/v1/compounds
+ST001637_AN002676,3-Methyladipic acid,SYEOWUNSTUDKGM-UHFFFAOYSA-N,,,,,,,,https://www.ebi.ac.uk/unichem/api/v1/compounds
+ST001637_AN002676,4-Hydroxybenzoic acid,FJKROLUGYXJWQN-UHFFFAOYSA-N,,,HMDB0000500,C00156,C00156,,,https://www.ebi.ac.uk/unichem/api/v1/compounds
+ST001637_AN002676,4-Hydroxyphenyllactic acid,JVGVDSSUAVXRDY-UHFFFAOYSA-N,,,HMDB0000755,C03672,,,,https://www.ebi.ac.uk/unichem/api/v1/compounds
+ST001637_AN002676,Methylcatechol,ZBCATMYQYDCTIZ-UHFFFAOYSA-N,,,HMDB0000873,C06730,,,,https://www.ebi.ac.uk/unichem/api/v1/compounds
+ST001637_AN002676,Ala-Ala,DEFJQIDDEAULHB-QWWZWVQMSA-N,,,HMDB0003459,C00993,,,,https://www.ebi.ac.uk/unichem/api/v1/compounds
+ST001637_AN002676,Anserine,MYYIAHXIVFADCU-QMMMGPOBSA-N,,,HMDB0000194,C01262,,,,https://www.ebi.ac.uk/unichem/api/v1/compounds
+ST001637_AN002676,Arabitol,HEBKCHPVOIAQTA-QWWZWVQMSA-N,,,HMDB0000568,C01904,,,,https://www.ebi.ac.uk/unichem/api/v1/compounds
+ST001637_AN002676,Arginine,ODKSFYDXXFIFQN-BYPYZUCNSA-N,,,HMDB0000517,C00062,,,,https://www.ebi.ac.uk/unichem/api/v1/compounds
+ST001637_AN002676,Aspartic acid,CKLJMWTZIZZHCS-REOHCLBHSA-N,,,HMDB0000191,C00049,C00049,,,https://www.ebi.ac.uk/unichem/api/v1/compounds
+ST001637_AN002676,Benzylacetate,QUKGYYKBILRGFE-UHFFFAOYSA-N,,,HMDB0031310,,,,,https://www.ebi.ac.uk/unichem/api/v1/compounds
+ST001637_AN002676,Cellobiose,GUBGYTABKSRVRQ-QRZGKKJRSA-N,,,HMDB0000055,,,,,https://www.ebi.ac.uk/unichem/api/v1/compounds
+ST001637_AN002676,Cystathionine,ILRYLPWNYFXEMH-WHFBIAKZSA-N,,,HMDB0000099,C02291,,,,https://www.ebi.ac.uk/unichem/api/v1/compounds
+ST001637_AN002676,Cysteic Acid,XVOYSCVBGLVSOL-REOHCLBHSA-N,,,HMDB0303991,,,,,https://www.ebi.ac.uk/unichem/api/v1/compounds
+ST001637_AN002676,Cystine,LEVWYRKDKASIDU-IMJSIDKUSA-N,,,HMDB0000192,C00491,,,,https://www.ebi.ac.uk/unichem/api/v1/compounds
+ST001637_AN002676,Cytidine,UHDGCWIWMRVCDJ-XVFCMESISA-N,,,,,,,<urlopen error [Errno 11001] getaddrinfo failed>,https://www.ebi.ac.uk/unichem/api/v1/compounds
+ST001637_AN002676,gamma-Glutamylglutamine isomer A,JBFYFLXEJFQWMU-WDSKDSINSA-N,,,HMDB0011738,,,,,https://www.ebi.ac.uk/unichem/api/v1/compounds
+ST001637_AN002676,Glutamic acid,WHUUTDBJXJRKMK-VKHMYHEASA-N,,,HMDB0000148,C00025,C00025,,,https://www.ebi.ac.uk/unichem/api/v1/compounds
+ST001637_AN002676,Gly-Val,STKYPAFSDFAEPH-UHFFFAOYSA-N,,,,,,,,https://www.ebi.ac.uk/unichem/api/v1/compounds
+ST001637_AN002676,Histidine,HNDVDQJCIGZPNO-YFKPBYRVSA-N,,,HMDB0000177,C00135,C00135,,,https://www.ebi.ac.uk/unichem/api/v1/compounds
+ST001637_AN002676,Homogentisic acid,IGMNYECMUMZDDF-UHFFFAOYSA-N,,,HMDB0000130,C00544,,,,https://www.ebi.ac.uk/unichem/api/v1/compounds
+ST001637_AN002676,Hypoxanthine,FDGQSTZJBFJUBT-UHFFFAOYSA-N,,,HMDB0000157,C00262,C00262,,,https://www.ebi.ac.uk/unichem/api/v1/compounds
+ST001637_AN002676,Indolelactic acid,XGILAAMKEQUXLS-UHFFFAOYSA-N,,,,,,,,https://www.ebi.ac.uk/unichem/api/v1/compounds
+ST001637_AN002676,Maleic acid,VZCYOOQTPOCHFL-UPHRSURJSA-N,,,HMDB0000176,,,,,https://www.ebi.ac.uk/unichem/api/v1/compounds
+ST001637_AN002676,Mannose,WQZGKKKJIJFFOK-QTVWNMPRSA-N,,,,,,,,https://www.ebi.ac.uk/unichem/api/v1/compounds
+ST001637_AN002676,Methioninesulfoxide,QEFRNWWLZKMPFJ-YGVKFDHGSA-N,,,HMDB0002005,,,,,https://www.ebi.ac.uk/unichem/api/v1/compounds
+ST001637_AN002676,N-Acetylaspartic acid,OTCCIMWXFLJLIA-BYPYZUCNSA-N,,,HMDB0000812,C01042,,,,https://www.ebi.ac.uk/unichem/api/v1/compounds
+ST001637_AN002676,N-Acetylcysteine,PWKSKIMOESPYIA-BYPYZUCNSA-N,,,HMDB0001890,,,,,https://www.ebi.ac.uk/unichem/api/v1/compounds
+ST001637_AN002676,N-Acetylhistidine,KBOJOGQFRVVWBH-ZETCQYMHSA-N,,,HMDB0032055,,,,,https://www.ebi.ac.uk/unichem/api/v1/compounds
+ST001637_AN002676,N-Acetylneuraminic acid,SQVRNKJHWKZAKO-LUWBGTNYSA-N,,,,,,,,https://www.ebi.ac.uk/unichem/api/v1/compounds
+ST001637_AN002676,N-epsilon-Acetyllysine,DTERQYGMUDWYAZ-ZETCQYMHSA-N,,,HMDB0000206,C02727,,,,https://www.ebi.ac.uk/unichem/api/v1/compounds
+ST001637_AN002676,Orotic acid,PXQPEWDEAKTCGB-UHFFFAOYSA-N,,,HMDB0000226,C00295,C00295,,,https://www.ebi.ac.uk/unichem/api/v1/compounds
+ST001637_AN002676,FA 16:0 (Palmitic acid),IPCSVZSSVZVIGE-UHFFFAOYSA-N,,,HMDB0000220,C00249,,,,https://www.ebi.ac.uk/unichem/api/v1/compounds
+ST001637_AN002676,Phenylalanine,COLNVLDHVKWLRT-QMMMGPOBSA-N,,,HMDB0000159,C00079,C00079,,,https://www.ebi.ac.uk/unichem/api/v1/compounds
+ST001637_AN002676,Phenylpyruvic acid,BTNMPGBKDVTSJY-UHFFFAOYSA-N,,,,,,,The read operation timed out,https://www.ebi.ac.uk/unichem/api/v1/compounds
+ST001637_AN002676,Pimelic acid,WLJVNTCWHIRURA-UHFFFAOYSA-N,,,HMDB0000857,C02656,,,,https://www.ebi.ac.uk/unichem/api/v1/compounds
+ST001637_AN002676,Pseudouridine,PTJWIQPHWPFNBW-GBNDHIKLSA-N,,,HMDB0000767,C02067,,,,https://www.ebi.ac.uk/unichem/api/v1/compounds
+ST001637_AN002676,Pyroglutamic acid,ODHCTXKNWHHXJC-VKHMYHEASA-N,,,HMDB0000267,C01879,C01879,,,https://www.ebi.ac.uk/unichem/api/v1/compounds
+ST001637_AN002676,Salicylic acid,YGSDEFSMJLZEOE-UHFFFAOYSA-N,,,HMDB0001895,C00805,,,,https://www.ebi.ac.uk/unichem/api/v1/compounds
+ST001637_AN002676,Sorbitol,FBPFZTCFMRRESA-JGWLITMVSA-N,,,HMDB0000247,C00794,,,,https://www.ebi.ac.uk/unichem/api/v1/compounds
+ST001637_AN002676,Sorbose,BJHIKXHVCXFQLS-OTWZMJIISA-N,,,,,,,,https://www.ebi.ac.uk/unichem/api/v1/compounds
+ST001637_AN002676,Theophylline,ZFXYFBGIUFBOJW-UHFFFAOYSA-N,,,HMDB0001889,C07130,,,,https://www.ebi.ac.uk/unichem/api/v1/compounds
+ST001637_AN002676,Threonine,AYFVYJQAPQTCCC-GBXIJSLDSA-N,,,HMDB0000167,C00188,C00188,,,https://www.ebi.ac.uk/unichem/api/v1/compounds
+ST001637_AN002676,Tryptophan,QIVBCDIJIAJPQS-VIFPVBQESA-N,,,HMDB0000929,C00078,,,,https://www.ebi.ac.uk/unichem/api/v1/compounds
+ST001637_AN002676,Uridine 5'-monophosphate,DJJCXFVJDGTHFX-XVFCMESISA-N,,,HMDB0000288,C00105,,,,https://www.ebi.ac.uk/unichem/api/v1/compounds
+ST001637_AN002675,Abietic acid,RSWGJHLUYNHPMX-ONCXSQPRSA-N,,,,,,,Excluded before structure query: unsupported_adduct,https://www.ebi.ac.uk/unichem/api/v1/compounds
+ST001637_AN002676,Allantoin,POJWUDADGALRAB-UHFFFAOYSA-N,,,,,,,Excluded before structure query: unsupported_adduct,https://www.ebi.ac.uk/unichem/api/v1/compounds
+ST001637_AN002676,Guanosine,NYHBQMYGNKIUIF-UUOKFMHZSA-N,,,,,,,Excluded before structure query: unsupported_adduct,https://www.ebi.ac.uk/unichem/api/v1/compounds
+ST001637_AN002676,Inosine,UGQMRVRMYYASKQ-KQYNXXCUSA-N,,,,,,,Excluded before structure query: unsupported_adduct,https://www.ebi.ac.uk/unichem/api/v1/compounds
+ST001637_AN002676,Methylsuccinic acid,WXUAQHNMJWJLTG-UHFFFAOYSA-N,,,,,,,Excluded before structure query: unsupported_adduct,https://www.ebi.ac.uk/unichem/api/v1/compounds

@@ -1,0 +1,201 @@
+metabolite_name,MSI level,Adduct type,INCHIKEY,Pubchem CID,SMILES,quantitated m/z avg,Retention times(min) avg
+"(2-oxo-2,3-dihydro-1H-indol-3-yl)acetic acid",authentic standard mzrt matching,[M-H]-,ILGMGHZPXRDCCS-UHFFFAOYSA-N,3080590,C1=CC=C2C(=C1)C(C(=O)N2)CC(=O)O,190.0524,1.978
+(N-(-2-Acetamido))-2-aminoethanesulfonic acid,mz and MS/MS matching,[M-H]-,DBXNUXBLKRLWFA-UHFFFAOYSA-N,6993708,C(CS(=O)(=O)[O-])[NH2+]CC(=O)N,181.03,8.51
+2-hydroxystearic acid,mz and MS/MS matching,[M-H]-,KIHBGTRZFAVZRV-QGZVFWFLSA-N,439885,CCCCCCCCCCCCCCCC[C@H](C(=O)O)O,299.2622,1.078
+Hydroxypalmitic acid,mz and MS/MS matching,[M-H]-,CBWALJHXHCJYTE-UHFFFAOYSA-N,301590,CCCCCCCCCCCCCC(CC(=O)O)O,271.2309,1.137
+β-Fucose 1-phosphate,mz and MS/MS matching,[M-H]-,PTVXQARCLQPGIR-IYGHNQPLSA-N,65369  ,C[C@H]1[C@H]([C@H]([C@@H]([C@H](O1)OP(=O)(O)O)O)O)O,243.03,9.324
+.gamma.-Glutamyl-glutamic acid,mz and MS/MS matching,[M-H]-,OWQDWQKWSLFFFR-WDSKDSINSA-N,92865,C(CC(=O)N[C@@H](CCC(=O)O)C(=O)O)[C@@H](C(=O)O)N,275.0917,9.365
+"1,11-Undecanedicarboxylic acid",mz and MS/MS matching,[M-H]-,DXNCZXXFRKPEPY-UHFFFAOYSA-N ,10458 ,C(CCCCCC(=O)O)CCCCCC(=O)O,243.1626,1.285
+"1,7-Dimethyluric acid",authentic standard mzrt matching,[M-H]-,NOFNCLGCUJJPKU-UHFFFAOYSA-N,91611,CN1C2=C(NC1=O)NC(=O)N(C2=O)C,195.0538,4.237
+10-Hydroxydecanoic acid,"authentic standard mzrt, MS/MS matching",[M-H]-,YJCJVMMDTBEITC-UHFFFAOYSA-N,74300,C(CCCCC(=O)O)CCCCO,187.1352,1.236
+12(13)-Epoxy-9Z-octadecenoic acid,mz and MS/MS matching,[M-H]-,CCPPLLJZDQAOHD-FLIBITNWSA-N,5356421,CCCCCC1C(O1)C/C=CCCCCCCCC(=O)O,295.2308,1.073
+"13,14-Dihydro-15-ketoprostaglandin E2",mz and MS/MS matching,[M-H-H2O]-,CUJMXIQZWPZMNQ-XYYGWQPLSA-N,5280711,CCCCCC(=O)CC[C@H]1[C@@H](CC(=O)[C@@H]1C/C=CCCCC(=O)O)O,333.2108,1.224
+2-Deoxyuridine,authentic standard mzrt matching,[M+Cl]-_[M-H]-,MXHRCPNRJAMMIM-SHYZEUOFSA-N,13712,C1[C@@H]([C@H](O[C@H]1N2C=CC(=O)NC2=O)CO)O,263.0468_227.0695,3.039
+2-Furoic acid,authentic standard mzrt matching,[M-H]-,SMNDYUVBFMFKNZ-UHFFFAOYSA-N,6919,C1=COC(=C1)C(=O)O,111.0087,2.728
+2-Hydroxyglutaric acid isomer A,mz and MS/MS matching,[M-H-H2O]-,HWXBTNAVRSUOJR-VKHMYHEASA-N,439939 ,C(CC(=O)O)[C@@H](C(=O)O)O,129.0195,8.046
+2-Hydroxyglutaric acid isomer B,mz and MS/MS matching,[M-H-H2O]-,HWXBTNAVRSUOJR-GSVOUGTGSA-N,439391  ,C(CC(=O)O)[C@H](C(=O)O)O,129.0196,8.721
+2-Hydroxyisobutyric acid,mz and MS/MS matching,[M-H]-,BWLBGMIXKSTLSX-UHFFFAOYSA-N,11671,CC(C)(C(=O)O)O,103.0399,2.701
+2-Isopropylmalic acid,mz and MS/MS matching,[M-H-H2O]-,BITYXLXUCSKTJS-UHFFFAOYSA-N,77,CC(C)C(CC(=O)O)(C(=O)O)O,157.0513,1.544
+2-Phosphoglyceric acid,mz and MS/MS matching,[M-H]-,GXIURPTVHJPJLF-UWTATZPHSA-N,439278,C([C@H](C(=O)O)OP(=O)(O)O)O,184.9869,9.544
+3-(Hydroxymethyl)phenol,"authentic standard mzrt, MS/MS matching",[M-H]-,OKVJCVWFVRATSG-UHFFFAOYSA-N,102,C1=CC(=CC(=C1)O)CO,123.0453,2.244
+"3-Furancarboxylic acid, tetrahydro-4-methylene-2-octyl-5-oxo-, (2R,3S)-rel-",mz and MS/MS matching,[2M-H]-_[M-H]-,VCWLZDVWHQVAJU-NWDGAFQWSA-N,6482234,CCCCCCCC[C@H]1[C@@H](C(=C)C(=O)O1)C(=O)O,289.1241_253.1469,1.0985
+3-Hydroxy-3-methylglutaric acid,"authentic standard mzrt, MS/MS matching",[M-H]-,NPOAOTPXWNWTSH-UHFFFAOYSA-N,1662,CC(CC(=O)O)(CC(=O)O)O,161.0463,7.032
+3-Hydroxydodecanoic acid,mz and MS/MS matching,[M-H]-,MUCMKTPAZLSKTL-UHFFFAOYSA-N,94216,CCCCCCCCCC(CC(=O)O)O,215.1671,1.191
+3-Hydroxyoctanoic acid,mz and MS/MS matching,[M-H]-,NDPLAKGOSZHTPH-UHFFFAOYSA-N,26613,CCCCCC(CC(=O)O)O,159.1034,1.512
+3-Hydroxyphenylacetic acid,authentic standard mzrt matching,[M-H]-,FVMDYYGIDFPZAX-UHFFFAOYSA-N,12122,C1=CC(=CC(=C1)O)CC(=O)O,151.0406,1.278
+3-Hydroxyvaleric acid,"authentic standard mzrt, MS/MS matching",[M-H]-,REKYPYSUBKSCAT-UHFFFAOYSA-N,107802,CCC(CC(=O)O)O,117.0558,2.028
+3-Methyladipic acid,"authentic standard mzrt, MS/MS matching",[M-H]-,SYEOWUNSTUDKGM-UHFFFAOYSA-N,12292,CC(CCC(=O)O)CC(=O)O,159.067,1.898
+"4,5,7-Trihydroxyisoflavone",authentic standard mzrt matching,[M-H]-,TZBJGXHYKVUXJN-UHFFFAOYSA-N,5280961,C1=CC(=CC=C1C2=COC3=CC(=CC(=C3C2=O)O)O)O,269.0487,1.313
+4-Hydroxy-3-methoxymandelic acid,authentic standard mzrt matching,[M-H]-,CGQCWMIAEPEHNQ-UHFFFAOYSA-N,1245,COC1=C(C=CC(=C1)C(C(=O)O)O)O,197.0444,4.595
+4-Hydroxy-6-methyl-2-pyrone,authentic standard mzrt matching,[M-H]-,NSYSSMYQPLSPOD-UHFFFAOYSA-N,54675757,CC1=CC(=CC(=O)O1)O,125.0246,1.401
+4-Hydroxybenzoic acid,"authentic standard mzrt, MS/MS matching",[M-H]-,FJKROLUGYXJWQN-UHFFFAOYSA-N,135,C1=CC(=CC=C1C(=O)O)O,137.0248,1.599
+4-Hydroxyphenyllactic acid,"authentic standard mzrt, MS/MS matching",[M-H]-,JVGVDSSUAVXRDY-UHFFFAOYSA-N,9378,C1=CC(=CC=C1CC(C(=O)O)O)O,181.0517,3.952
+4-Hydroxyphenyllactic acid isomer,mz and MS/MS matching,[M-H]-,JVGVDSSUAVXRDY-UHFFFAOYSA-N,9378,C1=CC(=CC=C1CC(C(=O)O)O)O,181.0518,3.749
+4-Ketopimelic acid isomer A,mz and MS/MS matching,[M-H]-,UDDSEESQRGPVIL-UHFFFAOYSA-N,95084,C(CC(=O)O)C(=O)CCC(=O)O,173.0465,3.478
+4-Ketopimelic acid isomer B,mz and MS/MS matching,[M-H]-,UDDSEESQRGPVIL-UHFFFAOYSA-N,95084,C(CC(=O)O)C(=O)CCC(=O)O,173.0466,2.264
+Methylcatechol,"authentic standard mzrt, MS/MS matching",[M-H]-,ZBCATMYQYDCTIZ-UHFFFAOYSA-N,9958,CC1=CC(=C(C=C1)O)O,123.0453,1.268
+4-Nitrophenol,authentic standard mzrt matching,[M-H]-,BTJIUGUIPKRLHP-UHFFFAOYSA-N,980,C1=CC(=CC=C1[N+](=O)[O-])O,138.02,1.084
+5α-Androstan-3β-ol-17-one sulfate,mz and MS/MS matching,[M-H]-,ZMITXKRGXGRMKS-LUJOEAJASA-N,9929317,C[C@]12CC[C@@H](C[C@@H]1CC[C@@H]3[C@@H]2CC[C@]4([C@H]3CCC4=O)C)OS(=O)(=O)O,369.1778,1.381
+5-Hydroxyisophthalic acid,mz and MS/MS matching,[M-H]-,QNVNLUSHGRBCLO-UHFFFAOYSA-N,69257,C1=C(C=C(C=C1C(=O)O)O)C(=O)O,181.0154,1.307
+"5S-Hydroxy-6E,8Z,11Z,14Z-eicosatetraenoic acid",mz and MS/MS matching,[M-H]-,KGIJOOYOSFUGPC-JGKLHWIESA-N,5280733,CCCCC/C=CC/C=CC/C=CC=C[C@H](CCCC(=O)O)O,319.2311,1.055
+6-Hydroxycaproic acid,authentic standard mzrt matching,[M-H]-,IWHLYPDWHHPVAA-UHFFFAOYSA-N,14490,C(CCC(=O)O)CCO,131.0716,1.402
+6-trans-12-epi-Leukotriene B4,mz and MS/MS matching,[M-H]-,VNYSSYRCGWBHLG-LKCSHLNLSA-N,91746140,CCCCC/C=CCC(/C=C/C=C/C=C/C(CCCC(=O)O)O)O,335.2264,1.117
+"8,11-Eicosadiynoic acid",mz and MS/MS matching,[M-H]-,AJBBHZDIKZCZAI-UHFFFAOYSA-N,1899,CCCCCCCCC#CCC#CCCCCCCC(=O)O,303.2362,1.008
+"9-Hydroperoxy-10E,12Z-octadecadienoic acid",mz and MS/MS matching,[M-H-H2O]-,JGUNZIWGNMQSBM-ZJHFMPGASA-N,6439847,CCCCC/C=CC=CC(CCCCCCCC(=O)O)OO,293.2154,1.046
+Acetylenedicarboxylic acid,authentic standard mzrt matching,[M-H]-,YTIVTFGABIZHHX-UHFFFAOYSA-N,371,C(#CC(=O)O)C(=O)O,112.9856,7.653
+Adenine,authentic standard mzrt matching,[M-H]-,GFFGJBXGBJISGV-UHFFFAOYSA-N,190,C1=NC2=NC=NC(=C2N1)N,134.0475,4.59
+Adenosine 5'-diphosphoribose,mz and MS/MS matching,[M-H]-,SRNWOUGRCWSEMX-TYASJMOZSA-N,33576,C1=NC(=C2C(=N1)N(C=N2)[C@H]3[C@@H]([C@@H]([C@H](O3)COP(=O)(O)OP(=O)(O)OC[C@@H]4[C@H]([C@H](C(O4)O)O)O)O)O)N,558.0701,9.857
+Adenosine-3-monophosphate,mz and MS/MS matching,[M-H]-,LNQVTSROQXJCDD-KQYNXXCUSA-N,41211,C1=NC(=C2C(=N1)N(C=N2)[C@H]3[C@@H]([C@@H]([C@H](O3)CO)OP(=O)(O)O)O)N,346.0595,8.943
+Adipic acid,authentic standard mzrt matching,[M-H]-,WNLRTRBMVRJNCN-UHFFFAOYSA-N,22494954,[H+].[H+].C(CCC(=O)[O-])CC(=O)[O-],145.0511,2.103
+Ala-Ala,"authentic standard mzrt, MS/MS matching",[M-H]-,DEFJQIDDEAULHB-QWWZWVQMSA-N,5460362,C[C@H](C(=O)N[C@H](C)C(=O)O)N,159.0783,8.265
+Ala-Asp,mz and MS/MS matching,[M-H]-,XAEWTDMGFGHWFK-IMJSIDKUSA-N,99719,C[C@@H](C(=O)N[C@@H](CC(=O)O)C(=O)O)N,203.069,8.868
+Ala-Glu,mz and MS/MS matching,[M-H]-,VYZAGTDAHUIRQA-WHFBIAKZSA-N,128841,C[C@@H](C(=O)N[C@@H](CCC(=O)O)C(=O)O)N,217.0849,8.794
+Ala-Thr,mz and MS/MS matching,[M-H]-,BUQICHWNXBIBOG-LMVFSUKVSA-N,6427004,C[C@H]([C@@H](C(=O)O)NC(=O)[C@H](C)N)O,189.0894,8.613
+Allantoin,"authentic standard mzrt, MS/MS matching",[M+Cl]-_[M-H]-,POJWUDADGALRAB-UHFFFAOYSA-N,204,C1(C(=O)NC(=O)N1)NC(=O)N,193.0148_157.0375,5.599
+Anserine,"authentic standard mzrt, MS/MS matching",[M-H]-,MYYIAHXIVFADCU-QMMMGPOBSA-N,6992114,CN1C=NC=C1C[C@@H](C(=O)[O-])NC(=O)CC[NH3+],239.1172,9.481
+Arabitol,"authentic standard mzrt, MS/MS matching",[M-H]-,HEBKCHPVOIAQTA-QWWZWVQMSA-N,94154,C([C@H](C([C@@H](CO)O)O)O)O,151.0618,6.892
+Arginine,"authentic standard mzrt, MS/MS matching",[M-H]-,ODKSFYDXXFIFQN-BYPYZUCNSA-N,28782,C(C[C@@H](C(=O)[O-])N)C[NH+]=C(N)N,173.1053,9.435
+Aspartic acid,"authentic standard mzrt, MS/MS matching",[M-H]-,CKLJMWTZIZZHCS-REOHCLBHSA-N,139060126,C([C@@H](C(=O)O)[NH3+])C(=O)[O-],132.0305,9.181
+Asp-Asp,mz and MS/MS matching,[M-H]-,FRYULLIZUDQONW-IMJSIDKUSA-N,471583,C([C@@H](C(=O)N[C@@H](CC(=O)O)C(=O)O)N)C(=O)O,247.0597,9.587
+Azelaic acid isomer A,mz and MS/MS matching,[M+Cl]-_[M-H]-_[M-H-CH2O3]-,BDJRBEYXGGNYIS-UHFFFAOYSA-N,19347555,[H+].[H+].C(CCCC(=O)[O-])CCCC(=O)[O-],223.0763_187.0988_125.0974,1.418333333
+Benzoic acid,authentic standard mzrt matching,[M-H]-,WPYMKLBDIGXBTP-UHFFFAOYSA-N,243,C1=CC=C(C=C1)C(=O)O,121.0296,1.12
+Benzylacetate,"authentic standard mzrt, MS/MS matching",[M-H]-,QUKGYYKBILRGFE-UHFFFAOYSA-N,8785,CC(=O)OCC1=CC=CC=C1,149.0653,8.707
+beta-Nicotinamide adenine dinucleotide,mz and MS/MS matching,[M-H]-,BAWFJGJZGIEFAR-DQQFMEOOSA-N,134720244,C1=CC(=C[N+](=C1)[C@@H]2[C@H]([C@H]([C@@H](O2)COP(=O)([O-])OP(=O)(O)OC[C@@H]3[C@H]([C@H]([C@@H](O3)N4C=NC5=C(N=CN=C54)N)O)O)O)O)C(=O)N,662.1102,9.75
+4-(Decan-4-Yl)Benzenesulfonic Acid,mz and MS/MS matching,[M-H]-,NANHIUZYPFDGJS-UHFFFAOYSA-N,14921167,CCCCCCC(CCC)C1=CC=C(C=C1)S(=O)(=O)O,297.1559,1.318
+Carnosine isomer A,mz and MS/MS matching,[M-H]-,CQOVPNPJLQNMDC-ZETCQYMHSA-N,6992100,C1=C(NC=N1)C[C@@H](C(=O)[O-])NC(=O)CC[NH3+],225.1014,10.166
+Cellobiose,"authentic standard mzrt, MS/MS matching",[M-H]-,GUBGYTABKSRVRQ-QRZGKKJRSA-N,10712,C([C@@H]1[C@H]([C@@H]([C@H]([C@@H](O1)O[C@@H]2[C@H](O[C@H]([C@@H]([C@H]2O)O)O)CO)O)O)O)O,341.1124,8.675
+Cholesterol 3-sulfate,mz and MS/MS matching,[M-H]-,BHYOQNUELFTYRT-DPAQBDIFSA-N,65076,C[C@H](CCCC(C)C)[C@H]1CC[C@@H]2[C@@]1(CC[C@H]3[C@H]2CC=C4[C@@]3(CC[C@@H](C4)OS(=O)(=O)O)C)C,465.3091,1.136
+"cis-4,7,10,13,16,19-Docosahexaenoic acid",mz and MS/MS matching,[M-H]-,MBMBGCFOFBJSGT-KUBAVDMBSA-N,445580,CC/C=CC/C=CC/C=CC/C=CC/C=CC/C=CCCC(=O)O,327.2365,1.004
+Citramalic acid,authentic standard mzrt matching,[M-H]-,XFTRTWQBIOMVPK-UHFFFAOYSA-N,1081,CC(CC(=O)O)(C(=O)O)O,147.0304,9.411
+CMPF,mz and MS/MS matching,[M-H]-,WMCQWXZMVIETAO-UHFFFAOYSA-N,123979,CCCC1=C(C(=C(O1)CCC(=O)O)C(=O)O)C,239.0948,1.409
+Creatinine,authentic standard mzrt matching,[M-H]-,DDRJAANPRJIHGJ-UHFFFAOYSA-N,588,CN1CC(=O)N=C1N,112.0516,4.801
+Cystathionine,"authentic standard mzrt, MS/MS matching",[M-H]-,ILRYLPWNYFXEMH-WHFBIAKZSA-N,439258,C(CSC[C@@H](C(=O)O)N)[C@@H](C(=O)O)N,221.0621,9.853
+Cysteic Acid,"authentic standard mzrt, MS/MS matching",[M-H]-,XVOYSCVBGLVSOL-REOHCLBHSA-N,72886,C([C@@H](C(=O)O)N)S(=O)(=O)O,167.9981,8.968
+Cystine,"authentic standard mzrt, MS/MS matching",[M-H]-,LEVWYRKDKASIDU-IMJSIDKUSA-N,6992103,C([C@@H](C(=O)[O-])[NH3+])SSC[C@@H](C(=O)[O-])[NH3+],239.0191,9.905
+Cytidine,"authentic standard mzrt, MS/MS matching",[M-H]-,UHDGCWIWMRVCDJ-XVFCMESISA-N,6175,C1=CN(C(=O)N=C1N)[C@H]2[C@@H]([C@@H]([C@H](O2)CO)O)O,242.0806,6.829
+Daidzein,authentic standard mzrt matching,[M-H]-,ZQSIJRDFPHDXIC-UHFFFAOYSA-N,5281708,C1=CC(=CC=C1C2=COC3=C(C2=O)C=CC(=C3)O)O,253.0536,1.34
+Dehydro-(+)-ascorbic acid dimer,mz and MS/MS matching,[M-H-C6H6O6]-,MUYNUOXIHSNESP-UHFFFAOYSA-N,4613280,C1C(C2C3(O1)C(C(=O)O2)(OC4(C(=O)OC5C4(O3)OCC5O)O)O)O,173.0102,3.741
+Dichloroacetic acid,authentic standard mzrt matching,[M-H]-,JXTHNDFMNIQAHM-UHFFFAOYSA-N,6597,C(C(=O)O)(Cl)Cl,126.9361,2.3
+Diethyloxalpropionate,authentic standard mzrt matching,[M-H]-,NGRAIMFUWGFAEM-UHFFFAOYSA-N,80070,CCOC(=O)CCC(=O)C(=O)OCC,201.0784,2.499
+Dinorprostaglandin E1,mz and MS/MS matching,[M-H]-,GTUGBRJEKVKOKQ-LRSAKWJDSA-N,16061101,CCCCC[C@@H](/C=C/[C@H]1[C@@H](CC(=O)[C@@H]1CCCCC(=O)O)O)O,325.2052,1.113
+Dodecanedioic acid,mz and MS/MS matching,[M-H]-,TVIDDXQYHWJXFK-UHFFFAOYSA-N,12736,C(CCCCCC(=O)O)CCCCC(=O)O,229.1467,1.312
+Ethylmalonic acid,authentic standard mzrt matching,[M-H]-,UKFXDFUAPNAMPJ-UHFFFAOYSA-N,11756,CCC(C(=O)O)C(=O)O,131.0352,2.43
+Ferulic acid,authentic standard mzrt matching,[M-H]-,KSEBMYQBYZTDHS-HWKANZROSA-N,445858,COC1=C(C=CC(=C1)/C=C/C(=O)O)O,193.0519,1.355
+gamma-Glutamylglutamine isomer A,"authentic standard mzrt, MS/MS matching",[M-H]-,JBFYFLXEJFQWMU-WDSKDSINSA-N,150914,C(CC(=O)N[C@@H](CCC(=O)N)C(=O)O)[C@@H](C(=O)O)N,274.1076,9.545
+gamma-Glutamyltyrosine,authentic standard mzrt matching,[M-H]-,VVLXCWVSSLFQDS-QWRGUYRKSA-N,94340,C1=CC(=CC=C1C[C@@H](C(=O)O)NC(=O)CC[C@@H](C(=O)O)N)O,309.1125,8.345
+Hexose phosphate isomer C,mz and MS/MS matching,[M-H]-,HXXFSFRBOHSIMQ-VFUOTHLCSA-N,65533,C([C@@H]1[C@H]([C@@H]([C@H]([C@H](O1)OP(=O)(O)O)O)O)O)O,259.0251,9.874
+Glucuronic acid,authentic standard mzrt matching,[M-H]-,AEMOLEFTQBMNLQ-AQKNRBDQSA-N,94715,[C@@H]1([C@@H]([C@H](OC([C@@H]1O)O)C(=O)O)O)O,193.0368,9.147
+Glutamic acid,"authentic standard mzrt, MS/MS matching",[M-H]-,WHUUTDBJXJRKMK-VKHMYHEASA-N,44272391,C(CC(=O)O)[C@@H](C(=O)[O-])[NH3+],146.0464,8.712
+Glu-Thr,authentic standard mzrt matching,[M-H]-,JSIQVRIXMINMTA-ZDLURKLDSA-N,6998031,C[C@H]([C@@H](C(=O)O)NC(=O)[C@H](CCC(=O)O)N)O,247.0959,8.95
+Gly-Asp,mz and MS/MS matching,[M-H]-,SCCPDJAQCXWPTF-VKHMYHEASA-N,97363,C([C@@H](C(=O)O)NC(=O)CN)C(=O)O,189.053,9.17
+Glyceraldehyde,authentic standard mzrt matching,[M-H]-,MNQZXJOMYWMBOU-UHFFFAOYSA-N,751,C(C(C=O)O)O,89.0241,7.734
+Glyceric acid,mz and MS/MS matching,[M-H]-,RBNPOMFGQQGHHO-UHFFFAOYSA-N,752,C(C(C(=O)O)O)O,105.0192,9.376
+Gly-Val,"authentic standard mzrt, MS/MS matching",[M-H]-,STKYPAFSDFAEPH-UHFFFAOYSA-N,97417,CC(C)C(C(=O)O)NC(=O)CN,173.0942,7.9
+Guanine,authentic standard mzrt matching,[M-H]-,UYTPUPDQBNUYGX-UHFFFAOYSA-N,135398634,C1=NC2=C(N1)C(=O)NC(=N2)N,150.0427,6.434
+Guanosine,"authentic standard mzrt, MS/MS matching",[M+Cl]-_[M-H]-,NYHBQMYGNKIUIF-UUOKFMHZSA-N,135398635,C1=NC2=C(N1[C@H]3[C@@H]([C@@H]([C@H](O3)CO)O)O)N=C(NC2=O)N,318.0643_282.0873,7.1525
+Hexadecanedioic acid,mz and MS/MS matching,[M-H]-,QQHJDPROMQRDLA-UHFFFAOYSA-N,10459,C(CCCCCCCC(=O)O)CCCCCCC(=O)O,285.2102,1.211
+Hexanoylglycine,mz and MS/MS matching,[M-H]-,UPCKIPHSXMXJOX-UHFFFAOYSA-N,99463,CCCCCC(=O)NCC(=O)O,172.0989,2.331
+Histidine,"authentic standard mzrt, MS/MS matching",[M-H]-,HNDVDQJCIGZPNO-YFKPBYRVSA-N,6274,C1=C(NC=N1)C[C@@H](C(=O)O)N,154.0628,9.429
+Homogentisic acid,"authentic standard mzrt, MS/MS matching",[M-H]-,IGMNYECMUMZDDF-UHFFFAOYSA-N,780,C1=CC(=C(C=C1O)CC(=O)O)O,167.0359,2.723
+Homovanillic acid,authentic standard mzrt matching,[M-H]-,QRMZSPFSDQBLIX-UHFFFAOYSA-N,1738,COC1=C(C=CC(=C1)CC(=O)O)O,181.0519,1.395
+Hypotaurine,mz and MS/MS matching,[M-H]-,VVIUBCNYACGLLV-UHFFFAOYSA-N,25244088,C(CS(=O)[O-])[NH3+],108.0124,8.006
+Hypoxanthine,"authentic standard mzrt, MS/MS matching",[M-H]-,FDGQSTZJBFJUBT-UHFFFAOYSA-N,790,C1=NC2=C(N1)C(=O)N=CN2,135.0315,4.885
+Ile-Leu,mz and MS/MS matching,[M-H]-,JWBXCSQZLLIOCI-GUBZILKMSA-N,7019083,CC[C@H](C)[C@@H](C(=O)N[C@@H](CC(C)C)C(=O)[O-])[NH3+],243.1738,6.074
+Ile-Phe,mz and MS/MS matching,[M-H]-,WMDZARSFSMZOQO-WCFLWFBJSA-N,92148279,CC[C@H](C)[C@H](C(=O)N[C@@H](CC1=CC=CC=C1)C(=O)O)N,277.1587,6.215
+Indolelactic acid,"authentic standard mzrt, MS/MS matching",[M-H]-,XGILAAMKEQUXLS-UHFFFAOYSA-N,92904,C1=CC=C2C(=C1)C(=CN2)CC(C(=O)O)O,204.0682,2.243
+Indoxyl sulfate,authentic standard mzrt matching,[M-H]-,BXFFHSIDQOFMLE-UHFFFAOYSA-N,10258,C1=CC=C2C(=C1)C(=CN2)OS(=O)(=O)O,212.004,1.347
+Inosine,"authentic standard mzrt, MS/MS matching",[M+Cl]-_[M-H]-,UGQMRVRMYYASKQ-KQYNXXCUSA-N,135398641,C1=NC2=C(C(=O)N1)N=CN2[C@H]3[C@@H]([C@@H]([C@H](O3)CO)O)O,303.0534_267.0763,6.206
+Inositol,mz and MS/MS matching,[M-H]-,CDAISMWEOUEBRE-UHFFFAOYSA-N,892,C1(C(C(C(C(C1O)O)O)O)O)O,179.0572,8.758
+Kynurenine,authentic standard mzrt matching,[M-H]-,YGPSJZOEDVAXAB-QMMMGPOBSA-N,161166,C1=CC=C(C(=C1)C(=O)C[C@@H](C(=O)O)N)N,207.0752,6.901
+Lactitol,authentic standard mzrt matching,[M-H]-,VQHSOMBJVWLPSR-JVCRWLNRSA-N,157355,C([C@@H]1[C@@H]([C@@H]([C@H]([C@@H](O1)O[C@H]([C@@H](CO)O)[C@@H]([C@H](CO)O)O)O)O)O)O,343.1271,8.783
+Lactose,Sugar class matching base on accurate mass and MS/MS,[M+Cl]-,GUBGYTABKSRVRQ-JMNOBNSJSA-N,69301022,C([C@@H]1[C@@H]([C@@H]([C@H](C(O1)O[C@@H]2[C@H](OC([C@@H]([C@H]2O)O)O)CO)O)O)O)O,377.0896,8.641
+Leu-Gln,mz and MS/MS matching,[M-H]-,JYOAXOMPIXKMKK-YUMQZZPRSA-N,1574949,CC(C)C[C@@H](C(=O)N[C@@H](CCC(=O)N)C(=O)[O-])[NH3+],258.1487,8.037
+Maleic acid,"authentic standard mzrt, MS/MS matching",[M-H]-,VZCYOOQTPOCHFL-UPHRSURJSA-N,444266,C(=CC(=O)O)C(=O)O,115.0037,1.697
+Mannitol,mz and MS/MS matching,[M-H]-,FBPFZTCFMRRESA-KVTDHHQDSA-N,6251,C([C@H]([C@H]([C@@H]([C@@H](CO)O)O)O)O)O,181.0729,7.87
+Mannose isomer,Sugar class matching base on accurate mass and MS/MS,[M+Cl]-_[M-H]-,null_WQZGKKKJIJFFOK-QTVWNMPRSA-N,18950,C([C@@H]1[C@H]([C@@H]([C@@H](C(O1)O)O)O)O)O,215.0346_179.0573,5.885
+Mannose,"authentic standard mzrt, MS/MS matching",[M-H]-,WQZGKKKJIJFFOK-QTVWNMPRSA-N,18950,C([C@@H]1[C@H]([C@@H]([C@@H](C(O1)O)O)O)O)O,179.0573,7.721
+Methioninesulfoxide,"authentic standard mzrt, MS/MS matching",[M-H]-,QEFRNWWLZKMPFJ-YGVKFDHGSA-N,1548907,CS(=O)CC[C@@H](C(=O)[O-])[NH3+],164.0395,8.48
+Methylsuccinic acid,"authentic standard mzrt, MS/MS matching",[M+Cl]-,WXUAQHNMJWJLTG-UHFFFAOYSA-N,10349,CC(CC(=O)O)C(=O)O,131.0353,2.707
+Mucic acid,authentic standard mzrt matching,[M-H]-,DSLZVSRJTYRBFB-DUHBMQHGSA-N,3037582,[C@@H]([C@@H]([C@H](C(=O)O)O)O)([C@@H](C(=O)O)O)O,209.032,10.16
+myo-Inositol,mz and MS/MS matching,[M+HCO2]-,CDAISMWEOUEBRE-GPIVLXJGSA-N,892,C1(C(C(C(C(C1O)O)O)O)O)O,225.0636,8.757
+N-Acetylaspartic acid,"authentic standard mzrt, MS/MS matching",[M-H]-,OTCCIMWXFLJLIA-BYPYZUCNSA-N,65065,CC(=O)N[C@@H](CC(=O)O)C(=O)O,174.0418,7.685
+N-Acetylaspartic acid isomer B,mz and MS/MS matching,[M-H]-,OTCCIMWXFLJLIA-BYPYZUCNSA-N,65065,CC(=O)N[C@@H](CC(=O)O)C(=O)O,174.0417,8.067
+N-Acetylaspartic acid isomer A,mz and MS/MS matching,[M-H]-,OTCCIMWXFLJLIA-UHFFFAOYSA-N,97508,CC(=O)NC(CC(=O)O)C(=O)O,174.0419,5.807
+N-Acetyl-carnosine,mz and MS/MS matching,[M-H]-,BKAYIFDRRZZKNF-VIFPVBQESA-N,9903482,CC(=O)NCCC(=O)N[C@@H](CC1=CN=CN1)C(=O)O,267.1128,8.312
+N-Acetylcysteine,"authentic standard mzrt, MS/MS matching",[M-H]-,PWKSKIMOESPYIA-BYPYZUCNSA-N,12035,CC(=O)N[C@@H](CS)C(=O)O,162.0238,5.144
+N-Acetyl-galactosaminitol,mz and MS/MS matching,[M+Cl]-,DWAICOVNOFPYLS-OSMVPFSASA-N,165880,CC(=O)N[C@@H](CO)[C@H]([C@H]([C@@H](CO)O)O)O,258.0777,7.18
+N-Acetyl-glucosamine 6-phosphate,mz and MS/MS matching,[M-H]-,BRGMHAYQAZFZDJ-RTRLPJTCSA-N,440996,CC(=O)N[C@@H]1[C@H]([C@@H]([C@H](OC1O)COP(=O)(O)O)O)O,300.052,9.361
+N-Acetylglucosaminylasparagine,mz and MS/MS matching,[M-H]-,YTTRPBWEMMPYSW-VFFCQLMOSA-N,91746260,CC(=O)N[C@@H]1[C@H]([C@@H]([C@H](O[C@H]1NC(=O)CC(C(=O)O)N)CO)O)O,334.1293,9.56
+N-Acetylglutamic acid,authentic standard mzrt matching,[M-H]-,RFMMMVDNIPUKGG-YFKPBYRVSA-N,70914,CC(=O)N[C@@H](CCC(=O)O)C(=O)O,188.0578,7.678
+N-Acetylhistidine,"authentic standard mzrt, MS/MS matching",[M-H]-,KBOJOGQFRVVWBH-ZETCQYMHSA-N,75619,CC(=O)N[C@@H](CC1=CN=CN1)C(=O)O,196.0743,8.047
+N-Acetylneuraminic acid,"authentic standard mzrt, MS/MS matching",[M-H]-,SQVRNKJHWKZAKO-LUWBGTNYSA-N,439197,CC(=O)N[C@@H]1[C@H](CC(O[C@H]1[C@@H]([C@@H](CO)O)O)(C(=O)O)O)O,308.1019,9.202
+Nateglinide,authentic standard mzrt matching,[M-H]-,OELFLUMRDSZNSF-OFLPRAFFSA-N,5311309,CC(C)C1CCC(CC1)C(=O)N[C@H](CC2=CC=CC=C2)C(=O)O,316.191,1.148
+N-epsilon-Acetyllysine,"authentic standard mzrt, MS/MS matching",[M-H]-,DTERQYGMUDWYAZ-ZETCQYMHSA-N,6991978,CC(=O)NCCCC[C@@H](C(=O)[O-])[NH3+],187.11,8.024
+N-Isobutyrylglycine,authentic standard mzrt matching,[M-H]-,DCICDMMXFIELDF-UHFFFAOYSA-N,10855600,CC(C)C(=O)NCC(=O)O,144.0671,3.562
+N-Lauroylsarcosine,mz and MS/MS matching,[M+Cl]-_[M-H]-,BACYUWVYYTXETD-UHFFFAOYSA-N,7348,CCCCCCCCCCCC(=O)N(C)CC(=O)O,306.1877_270.2106,1.2775
+N-Methylalanine isomer B,authentic standard mzrt matching,[M-H]-,GDFAOVXKHJXLEI-VKHMYHEASA-N,5288725,C[C@@H](C(=O)O)NC,102.0559,8.712
+Norleucine,authentic standard mzrt matching,[M-H]-,LRQKBLKVPFOOQJ-YFKPBYRVSA-N,6991974,CCCC[C@@H](C(=O)[O-])[NH3+],130.0875,6.969
+O-Acetylsalicylic acid,authentic standard mzrt matching,[M-H]-,BSYNRYMUTXBXSQ-UHFFFAOYSA-N,2244,CC(=O)OC1=CC=CC=C1C(=O)O,179.0361,1.405
+Octadecanedioic acid,mz and MS/MS matching,[M-H]-,BNJOQKFENDDGSC-UHFFFAOYSA-N,70095,C(CCCCCCCCC(=O)O)CCCCCCCC(=O)O,313.2418,1.182
+Oleic acid,authentic standard mzrt matching,[M-H]-,ZQPPMHVWECSIRJ-KTKRTIGZSA-N,445639,CCCCCCCC/C=CCCCCCCCC(=O)O,281.2509,1.011
+Orotic acid,"authentic standard mzrt, MS/MS matching",[M-H]-,PXQPEWDEAKTCGB-UHFFFAOYSA-N,967,C1=C(NC(=O)NC1=O)C(=O)O,155.0105,7.346
+FA 16:0 (Palmitic acid),"authentic standard mzrt, MS/MS matching",[M-H]-,IPCSVZSSVZVIGE-UHFFFAOYSA-N,985,CCCCCCCCCCCCCCCC(=O)O,255.2349,1.017
+Phenylalanine,"authentic standard mzrt, MS/MS matching",[M-H]-_[M-H]-,COLNVLDHVKWLRT-QMMMGPOBSA-N,6140,C1=CC=C(C=C1)C[C@@H](C(=O)O)N,164.0725_164.0725,6.951
+Phenylpyruvic acid,"authentic standard mzrt, MS/MS matching",[M-H]-,BTNMPGBKDVTSJY-UHFFFAOYSA-N,997,C1=CC=C(C=C1)CC(=O)C(=O)O,163.041,1.394
+Phosphotyrosine,authentic standard mzrt matching,[M-H]-,DCWXELXMIBXGTH-UHFFFAOYSA-N,4589477,C1=CC(=CC=C1CC(C(=O)O)N)OP(=O)(O)O,260.0288,9.648
+Pimelic acid,"authentic standard mzrt, MS/MS matching",[M-H]-,WLJVNTCWHIRURA-UHFFFAOYSA-N,385,C(CCC(=O)O)CCC(=O)O,159.067,1.751
+Propionic acid isomer A,authentic standard mzrt matching,[M-H]-,XBDQKXXYIPTUBI-UHFFFAOYSA-N,1032,CCC(=O)O,73.0289,1.366
+Propionic acid isomer B,mz and MS/MS matching,[M-H]-,XBDQKXXYIPTUBI-UHFFFAOYSA-N,1032,CCC(=O)O,73.0289,1.738
+Pro-Ser,mz and MS/MS matching,[M-H]-,AFWBWPCXSWUCLB-WDSKDSINSA-N,7408258,C1C[C@H](NC1)C(=O)N[C@@H](CO)C(=O)O,201.0896,8.536
+Prostaglandin E1,authentic standard mzrt matching,[M-H]-,GMVPRGQOIOIIMI-DWKJAMRDSA-N,5280723,CCCCC[C@@H](/C=C/[C@H]1[C@@H](CC(=O)[C@@H]1CCCCCCC(=O)O)O)O,353.2374,1.201
+Prostaglandin F2β,mz and MS/MS matching,[M-H]-,PXGPLTODNUVGFL-JZFBHDEDSA-N,5280506,CCCCC[C@@H](/C=C/[C@H]1[C@@H](C[C@H]([C@@H]1C/C=CCCCC(=O)O)O)O)O,353.2372,1.464
+Pseudouridine,"authentic standard mzrt, MS/MS matching",[M-H]-,PTJWIQPHWPFNBW-GBNDHIKLSA-N,15047,C1=C(C(=O)NC(=O)N1)[C@H]2[C@@H]([C@@H]([C@H](O2)CO)O)O,243.0647,6.92
+Psicose isomer A,Sugar class matching base on accurate mass and MS/MS,[M-H-H2O]-,BJHIKXHVCXFQLS-PUFIMZNGSA-N,90008,C([C@H]([C@H]([C@H](C(=O)CO)O)O)O)O,161.0464,7.707
+Psicose isomer B,Sugar class matching base on accurate mass and MS/MS,[M+Cl]-,BJHIKXHVCXFQLS-PUFIMZNGSA-N,90008,C([C@H]([C@H]([C@H](C(=O)CO)O)O)O)O,215.0346,7.457
+Purine,authentic standard mzrt matching,[M-H]-,KDCGOANMDULRCW-UHFFFAOYSA-N,1044,C1=C2C(=NC=N1)N=CN2,119.0365,2.378
+Pyroglutamic acid,"authentic standard mzrt, MS/MS matching",[M-H]-,ODHCTXKNWHHXJC-VKHMYHEASA-N,7405,C1CC(=O)N[C@@H]1C(=O)O,128.0355,8.712
+Pyruvic acid,authentic standard mzrt matching,[M-H]-,LCTONWCANYUPML-UHFFFAOYSA-N,1060,CC(=O)C(=O)O,87.0084,5.246
+rac-Glycerol 3-phosphoate,mz and MS/MS matching,[M-H]-,AWUCVROLDVIAJX-VKHMYHEASA-N,439276,C([C@@H](COP(=O)(O)O)O)O,171.0074,8.898
+Resveratrol-3-O-sulfate,mz and MS/MS matching,[M-H]-,DULQFFCIVGYOFH-OWOJBTEDSA-N,25113755,C1=CC(=CC=C1/C=C/C2=CC(=CC(=C2)OS(=O)(=O)O)O)O,307.0316,2.104
+Arabinonic acid isomer A,mz and MS/MS matching,[M-H]-,QXKAIJAYHKCRRA-JJYYJPOSSA-N,122045,C(C(C(C(C(=O)O)O)O)O)O,165.0413,10.16
+Arabinonic acid isomer B,mz and MS/MS matching,[M-H]-,QXKAIJAYHKCRRA-JJYYJPOSSA-N,122046,C(C(C(C(C(=O)O)O)O)O)O,165.0413,9.54
+Ricinoleic acid,mz and MS/MS matching,[M-H]-,WBHHMMIMDMUBKC-QJWNTBNXSA-N,643684,CCCCCC[C@H](C/C=CCCCCCCCC(=O)O)O,297.2465,1.11
+"S-(2,3,4-Trihydroxybutyl)mercapturic acid",mz and MS/MS matching,[M-H]-,QGRUOXFPDCTBCA-KKMMWDRVSA-N,46783183,CC(=O)N[C@@H](CSCC(C(CO)O)O)C(=O)O,266.0699,5.893
+Saccharopine,mz and MS/MS matching,[M-H]-,ZDGJAHTZVHVLOT-YUMQZZPRSA-N,160556,C(CCN[C@@H](CCC(=O)O)C(=O)O)C[C@@H](C(=O)O)N,275.1278,9.787
+Salicylic acid,"authentic standard mzrt, MS/MS matching",[M-H]-,YGSDEFSMJLZEOE-UHFFFAOYSA-N,118212070,[H+].C1=CC=C(C(=C1)C(=O)O)[O-],137.0247,1.402
+Salicylic alcohol,authentic standard mzrt matching,[M-H]-,CQRYARSYNCAZFO-UHFFFAOYSA-N,5146,C1=CC=C(C(=C1)CO)O,123.0453,2.698
+Sebacic acid,mz and MS/MS matching,[M-H]-,CXMXRPHRNRROMY-UHFFFAOYSA-N,5192,C(CCCCC(=O)O)CCCC(=O)O,201.1148,1.4
+Ser-Gly,mz and MS/MS matching,[M-H]-,WOUIMBGNEUWXQG-VKHMYHEASA-N,7009643,C([C@@H](C(=O)NCC(=O)[O-])[NH3+])O,161.0575,9.104
+Ser-Thr,mz and MS/MS matching,[M-H]-,LDEBVRIURYMKQS-WISUUJSJSA-N,54027404,C[C@H]([C@@H](C(=O)O)NC(=O)[C@H](CO)N)O,205.0847,9.08
+Ser-Val,mz and MS/MS matching,[M-H]-,ILVGMCVCQBJPSH-WDSKDSINSA-N,7020158,CC(C)[C@@H](C(=O)[O-])NC(=O)[C@H](CO)[NH3+],203.1053,8.04
+Sorbitol,"authentic standard mzrt, MS/MS matching",[M-H]-,FBPFZTCFMRRESA-JGWLITMVSA-N,5780,C([C@H]([C@H]([C@@H]([C@H](CO)O)O)O)O)O,181.0728,7.686
+Sorbose,"authentic standard mzrt, MS/MS matching",[M-H]-,BJHIKXHVCXFQLS-OTWZMJIISA-N,6904,C([C@@H]([C@H]([C@@H](C(=O)CO)O)O)O)O,179.0573,7.478
+S-Sulfocysteine,mz and MS/MS matching,[M-H]-,NOKPBJYHPHHWAN-REOHCLBHSA-N,115015,C([C@@H](C(=O)O)N)SS(=O)(=O)O,199.9708,7.958
+Suberic acid,mz and MS/MS matching,[M-H]-,TYFQFVWCELRYAO-UHFFFAOYSA-N,22494956,[H+].[H+].C(CCCC(=O)[O-])CCC(=O)[O-],173.0829,1.596
+Sulfoacetic acid,mz and MS/MS matching,[M-H]-,AGGIJOLULBJGTQ-UHFFFAOYSA-N,31257,C(C(=O)O)S(=O)(=O)O,138.971,8.202
+Tetradecanedioic acid,mz and MS/MS matching,[M-H]-,HQHCYKULIHKCEB-UHFFFAOYSA-N,13185,C(CCCCCCC(=O)O)CCCCCC(=O)O,257.1786,1.251
+Theophylline,"authentic standard mzrt, MS/MS matching",[M-H]-,ZFXYFBGIUFBOJW-UHFFFAOYSA-N,2153,CN1C2=C(C(=O)N(C1=O)C)NC=N2,179.0585,1.521
+Thr-Ala,mz and MS/MS matching,[M-H]-,VPZKQTYZIVOJDV-LMVFSUKVSA-N,7010577,C[C@H]([C@@H](C(=O)N[C@@H](C)C(=O)[O-])[NH3+])O,189.0894,8.438
+Thr-Asp,mz and MS/MS matching,[M-H]-,IOWJRKAVLALBQB-IWGUZYHVSA-N,7016067,C[C@H]([C@@H](C(=O)N[C@@H](CC(=O)O)C(=O)O)N)O,233.0801,9.092
+Threonine,"authentic standard mzrt, MS/MS matching",[M-H]-,AYFVYJQAPQTCCC-GBXIJSLDSA-N,6288,C[C@H]([C@@H](C(=O)O)N)O,118.051,8.216
+Thr-Gly,mz and MS/MS matching,[M-H]-,BIYXEUAFGLTAEM-WUJLRWPWSA-N,7010575,C[C@H]([C@@H](C(=O)NCC(=O)[O-])[NH3+])O,175.0735,8.934
+Thymidine,authentic standard mzrt matching,[M-H]-,IQFYYKKMVGJFEH-XLPZGREQSA-N,5789,CC1=CN(C(=O)NC1=O)[C@H]2C[C@@H]([C@H](O2)CO)O,241.0855,2.59
+trans-Traumatic acid,mz and MS/MS matching,[M-H]-,MAZWDMBCPDUFDJ-VQHVLOKHSA-N,5283028,C(CCCCC(=O)O)CCC/C=C/C(=O)O,227.1311,1.377
+Trehalose isomer A,authentic standard mzrt matching,[M-H]-,HDTRYLNUVZCQOY-LIZSDCNHSA-N,7427,C([C@@H]1[C@H]([C@@H]([C@H]([C@H](O1)O[C@@H]2[C@@H]([C@H]([C@@H]([C@H](O2)CO)O)O)O)O)O)O)O,341.1123,8.852
+Trehalose isomer B,mz and MS/MS matching,[M+HCO2]-,HDTRYLNUVZCQOY-LIZSDCNHSA-N,7427,C([C@@H]1[C@H]([C@@H]([C@H]([C@H](O1)O[C@@H]2[C@@H]([C@H]([C@@H]([C@H](O2)CO)O)O)O)O)O)O)O,387.1185,8.366
+Tryptophan,"authentic standard mzrt, MS/MS matching",[M-H]-,QIVBCDIJIAJPQS-VIFPVBQESA-N,6923516,C1=CC=C2C(=C1)C(=CN2)C[C@@H](C(=O)[O-])[NH3+],203.0842,6.816
+Undecanedioic acid,mz and MS/MS matching,[M-H]-,LWBHHRRTOZQPDM-UHFFFAOYSA-N,15816,C(CCCCC(=O)O)CCCCC(=O)O,215.1307,1.359
+Uracil,authentic standard mzrt matching,[M-H]-,ISAKRJDGNUQOIC-UHFFFAOYSA-N,1174,C1=CNC(=O)NC1=O,111.0199,2.387
+Uridine 5'-monophosphate,"authentic standard mzrt, MS/MS matching",[M-H]-,DJJCXFVJDGTHFX-XVFCMESISA-N,6030,C1=CN(C(=O)NC1=O)[C@H]2[C@@H]([C@@H]([C@H](O2)COP(=O)(O)O)O)O,323.032,9.046
+Uridine,mz and MS/MS matching,[M+Cl]-_[M-H]-,DRTQHJPVMGBUCF-XVFCMESISA-N,6029,C1=CN(C(=O)NC1=O)[C@H]2[C@@H]([C@@H]([C@H](O2)CO)O)O,279.0418_243.0646,4.866
+Uridine diphosphate glucose,mz and MS/MS matching,[M-H]-,HSCJRCZFDFQWRP-JZMIEXBBSA-N,8629,C1=CN(C(=O)NC1=O)[C@H]2[C@@H]([C@@H]([C@H](O2)COP(=O)(O)OP(=O)(O)O[C@@H]3[C@@H]([C@H]([C@@H]([C@H](O3)CO)O)O)O)O)O,565.0541,10.042
+Uridine-5-diphosphoacetylglucosamine,mz and MS/MS matching,[M-H]-,LFTYTUAZOPRMMI-MPIASZHXSA-N,643981,CC(=O)N[C@@H]1[C@H]([C@@H]([C@H](O[C@@H]1OP(=O)(O)OP(=O)(O)OC[C@@H]2[C@H]([C@H](C(O2)N3C=CC(=O)NC3=O)O)O)CO)O)O,606.081,9.9
+Val-Asn,mz and MS/MS matching,[M-H]-,WITCOKQIPFWQQD-FSPLSTOPSA-N,7020201,CC(C)[C@@H](C(=O)N[C@@H](CC(=O)N)C(=O)O)N,230.1168,8.526
+Val-Asp,mz and MS/MS matching,[M-H]-,OBTCMSPFOITUIJ-FSPLSTOPSA-N,7009608,CC(C)[C@@H](C(=O)N[C@@H](CC(=O)O)C(=O)O)N,231.1008,8.23
+Val-Glu,mz and MS/MS matching,[M-H]-,UPJONISHZRADBH-SVRRBLITSA-N,40520340,CC(C)[C@@H](C(=O)N[C@H](CCC(=O)O)C(=O)O)N,245.1168,8.331
+Val-Leu,mz and MS/MS matching,[M-H]-,XCTHZFGSVQBHBW-IUCAKERBSA-N,6993118,CC(C)C[C@@H](C(=O)O)NC(=O)[C@H](C(C)C)N,229.1579,6.692
+Val-Ser,mz and MS/MS matching,[M-H]-,STTYIMSDIYISRG-WDSKDSINSA-N,6992640,CC(C)[C@@H](C(=O)N[C@@H](CO)C(=O)O)N,203.1054,8.302
+Val-Thr,mz and MS/MS matching,[M-H]-,GVRKWABULJAONN-VQVTYTSYSA-N,9815826,C[C@H]([C@@H](C(=O)O)NC(=O)[C@H](C(C)C)N)O,217.1213,7.967
+Vitamin C isomer A,mz and MS/MS matching,[M-H]-,CIWBSHSKHKDKBQ-JLAZNSOCSA-N,54670067,C([C@@H]([C@@H]1C(=C(C(=O)O1)O)O)O)O,175.0259,9.138
+Vitamin C isomer B,mz and MS/MS matching,[M-H]-,CIWBSHSKHKDKBQ-JLAZNSOCSA-N,54670067,C([C@@H]([C@@H]1C(=C(C(=O)O1)O)O)O)O,175.0259,1.347
+Zeranol,authentic standard mzrt matching,[M-H]-,DWTTZBARDOXEAM-GXTWGEPZSA-N,2999413,C[C@H]1CCC[C@@H](CCCCCC2=C(C(=CC(=C2)O)O)C(=O)O1)O,321.1739,1.086

@@ -1,0 +1,7 @@
+{
+  "version": "0.17.0+20260731",
+  "sha256": "0781bdaed2e9f480773c71d17c434e85ade01af990340f4ac5d3a0bc290f64af",
+  "task_local_executable": "tools/tectonic/tectonic.exe",
+  "compile_probe_passed": true,
+  "probe_pages": 14
+}

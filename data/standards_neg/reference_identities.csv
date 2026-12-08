@@ -1,0 +1,10 @@
+group,metabolite,evidence
+4-Hydroxybenzoic acid,C00156,exact_key_to_HMDB_to_KEGG
+Aspartic acid,C00049,exact_key_to_HMDB_to_KEGG
+Glutamic acid,C00025,exact_key_to_HMDB_to_KEGG
+Histidine,C00135,exact_key_to_HMDB_to_KEGG
+Hypoxanthine,C00262,exact_key_to_HMDB_to_KEGG
+Orotic acid,C00295,exact_key_to_HMDB_to_KEGG
+Phenylalanine,C00079,exact_key_to_HMDB_to_KEGG
+Pyroglutamic acid,C01879,exact_key_to_HMDB_to_KEGG
+Threonine,C00188,exact_key_to_HMDB_to_KEGG

@@ -1,0 +1,4 @@
+dataset,observed_metabolites,observed_variable,observed_constant,observed_major_mixing_flags,observed_rhat_above101,observed_bulk_ess_below400,observed_mean_pip_difference,observed_max_pip_difference,observed_max_mcse
+covid,951,903,48,34,74,107,0.026613669821240804,0.868,0.3145320344444664
+hippocampus,938,934,4,6,6,10,0.01514584221748401,0.2608,0.1108779248420368
+thalamus,938,927,11,2,5,9,0.015889125799573564,0.7412000000000001,0.2729629729905907

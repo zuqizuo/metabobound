@@ -1,0 +1,25 @@
+group,metabolite,evidence
+4-Hydroxybenzoic acid,C00156,exact_key_to_HMDB_to_KEGG
+Anserine,C01262,exact_key_to_HMDB_to_KEGG
+Arginine,C00062,exact_key_to_HMDB_to_KEGG
+Aspartic acid,C00049,exact_key_to_HMDB_to_KEGG
+Cellobiose,C00185,name_only_unverified
+Cystathionine,C02291,exact_key_to_HMDB_to_KEGG
+Cysteic Acid,C00506,name_only_unverified
+Cystine,C00491,exact_key_to_HMDB_to_KEGG
+Cytidine,C00475,name_only_unverified
+Glutamic acid,C00025,exact_key_to_HMDB_to_KEGG
+Histidine,C00135,exact_key_to_HMDB_to_KEGG
+Homogentisic acid,C00544,exact_key_to_HMDB_to_KEGG
+Hypoxanthine,C00262,exact_key_to_HMDB_to_KEGG
+Mannose,C00159,name_only_unverified
+N-Acetylneuraminic acid,C00270,name_only_unverified
+Orotic acid,C00295,exact_key_to_HMDB_to_KEGG
+Phenylalanine,C00079,exact_key_to_HMDB_to_KEGG
+Phenylpyruvic acid,C00166,name_only_unverified
+Pyroglutamic acid,C01879,exact_key_to_HMDB_to_KEGG
+Sorbitol,C00794,exact_key_to_HMDB_to_KEGG
+Sorbose,C00247,name_only_unverified
+Threonine,C00188,exact_key_to_HMDB_to_KEGG
+Tryptophan,C00078,exact_key_to_HMDB_to_KEGG
+Uridine 5'-monophosphate,C00105,exact_key_to_HMDB_to_KEGG

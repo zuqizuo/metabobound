@@ -1,0 +1,6 @@
+dataset,samples,features,candidate_edges,candidate_metabolites,pathways,permutations,robust_rejections,tightened_paths,median_p_reduction,max_p_reduction,seconds,seed,permutation_strata,core_sha256,separate_rejections
+covid,269,1153,2873,951,85,4999,0,66,0.07079999999999997,0.6978,31.074722500052303,42,"['1_Female', '1_Male', '2_Female', '2_Male', '3_Female', '3_Male', '4_Female', '4_Male', '5_Female', '5_Male', '6_Female', '6_Male', '7_Female', '7_Male', '8_Female', '8_Male', '9_Female', '9_Male']",ee5fcf81bfce42537b4f8942b759cbd567755a0ca017fffe91ee6d62a8b680f7,0
+hippocampus,32,817,1412,938,74,4999,3,58,0.07719999999999999,0.49640000000000006,4.1732683998998255,42,"['F', 'M']",ee5fcf81bfce42537b4f8942b759cbd567755a0ca017fffe91ee6d62a8b680f7,3
+thalamus,32,819,1414,938,74,4999,6,57,0.03389999999999997,0.5634,4.388722300063819,42,"['F', 'M']",ee5fcf81bfce42537b4f8942b759cbd567755a0ca017fffe91ee6d62a8b680f7,4
+standards_pos,32,28,48,48,15,4999,6,8,0.00019999999999999993,0.1814,0.7967433999292552,42,"['F', 'M']",ee5fcf81bfce42537b4f8942b759cbd567755a0ca017fffe91ee6d62a8b680f7,5
+standards_neg,32,9,19,19,5,4999,1,4,0.08280000000000001,0.20659999999999995,0.7245616000145674,42,"['F', 'M']",ee5fcf81bfce42537b4f8942b759cbd567755a0ca017fffe91ee6d62a8b680f7,1

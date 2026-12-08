@@ -1,0 +1,522 @@
+subject,sample_id,Brain region,Age,Gender,RAW_FILE_NAME
+-,AD_F1_BG,Basal ganglia,3 weeks,Female,498307_HILICpos_AD_F1_BG.raw 498307_HILICneg_AD_F1_BG.raw 498307_CSHpos_AD_F1_BG.raw 498307_CSHneg_AD_F1_BG.raw 191217alvsa43_1.cdf
+-,AD_F2_BG,Basal ganglia,3 weeks,Female,498307_HILICpos_AD_F2_BG.raw 498307_HILICneg_AD_F2_BG.raw 498307_CSHpos_AD_F2_BG.raw 498307_CSHneg_AD_F2_BG.raw 191212alvsa38_1.cdf
+-,AD_F3_BG,Basal ganglia,3 weeks,Female,498307_HILICpos_AD_F3_BG.raw 498307_HILICneg_AD_F3_BG.raw 498307_CSHpos_AD_F3_BG.raw 498307_CSHneg_AD_F3_BG.raw 191218alvsa13_1.cdf
+-,AD_F4_BG,Basal ganglia,3 weeks,Female,498307_HILICpos_AD_F4_BG.raw 498307_HILICneg_AD_F4_BG.raw 498307_CSHpos_AD_F4_BG.raw 498307_CSHneg_AD_F4_BG.raw 191212alvsa24_1.cdf
+-,AD_F5_BG,Basal ganglia,3 weeks,Female,498307_HILICpos_AD_F5_BG.raw 498307_HILICneg_AD_F5_BG.raw 498307_CSHpos_AD_F5_BG.raw 498307_CSHneg_AD_F5_BG.raw 191217alvsa16_1.cdf
+-,AD_F6_BG,Basal ganglia,3 weeks,Female,498307_HILICpos_AD_F6_BG.raw 498307_HILICneg_AD_F6_BG.raw 498307_CSHpos_AD_F6_BG.raw 498307_CSHneg_AD_F6_BG.raw 191214alvsa22_2.cdf
+-,AD_F7_BG,Basal ganglia,3 weeks,Female,498307_HILICpos_AD_F7_BG.raw 498307_HILICneg_AD_F7_BG.raw 498307_CSHpos_AD_F7_BG.raw 498307_CSHneg_AD_F7_BG.raw 191212alvsa13_1.cdf
+-,AD_F8_BG,Basal ganglia,3 weeks,Female,498307_HILICpos_AD_F8_BG.raw 498307_HILICneg_AD_F8_BG.raw 498307_CSHpos_AD_F8_BG.raw 498307_CSHneg_AD_F8_BG.raw 191218alvsa24_1.cdf
+-,AD_M1_BG,Basal ganglia,3 weeks,Male,498307_HILICpos_AD_M1_BG.raw 498307_HILICneg_AD_M1_BG.raw 498307_CSHpos_AD_M1_BG.raw 498307_CSHneg_AD_M1_BG.raw 191213alvsa27_1.cdf
+-,AD_M2_BG,Basal ganglia,3 weeks,Male,498307_HILICpos_AD_M2_BG.raw 498307_HILICneg_AD_M2_BG.raw 498307_CSHpos_AD_M2_BG.raw 498307_CSHneg_AD_M2_BG.raw 191218alvsa03_1.cdf
+-,AD_M3_BG,Basal ganglia,3 weeks,Male,498307_HILICpos_AD_M3_BG.raw 498307_HILICneg_AD_M3_BG.raw 498307_CSHpos_AD_M3_BG.raw 498307_CSHneg_AD_M3_BG.raw 191213alvsa46_2.cdf
+-,AD_M4_BG,Basal ganglia,3 weeks,Male,498307_HILICpos_AD_M4_BG.raw 498307_HILICneg_AD_M4_BG.raw 498307_CSHpos_AD_M4_BG.raw 498307_CSHneg_AD_M4_BG.raw 191213alvsa10_1.cdf
+-,AD_M5_BG,Basal ganglia,3 weeks,Male,498307_HILICpos_AD_M5_BG.raw 498307_HILICneg_AD_M5_BG.raw 498307_CSHpos_AD_M5_BG.raw 498307_CSHneg_AD_M5_BG.raw 191211alvsa04_1.cdf
+-,AD_M6_BG,Basal ganglia,3 weeks,Male,498307_HILICpos_AD_M6_BG.raw 498307_HILICneg_AD_M6_BG.raw 498307_CSHpos_AD_M6_BG.raw 498307_CSHneg_AD_M6_BG.raw 191216alvsa37_1.cdf
+-,AD_M7_BG,Basal ganglia,3 weeks,Male,498307_HILICpos_AD_M7_BG.raw 498307_HILICneg_AD_M7_BG.raw 498307_CSHpos_AD_M7_BG.raw 498307_CSHneg_AD_M7_BG.raw 191213alvsa50_2.cdf
+-,AD_M8_BG,Basal ganglia,3 weeks,Male,498307_HILICpos_AD_M8_BG.raw 498307_HILICneg_AD_M8_BG.raw 498307_CSHpos_AD_M8_BG.raw 498307_CSHneg_AD_M8_BG.raw 191212alvsa16_1.cdf
+-,EA_F1_BG,Basal ganglia,16 weeks,Female,498307_HILICpos_EA_F1_BG.raw 498307_HILICneg_EA_F1_BG.raw 498307_CSHpos_EA_F1_BG.raw 498307_CSHneg_EA_F1_BG.raw 191209alvsa33_1.cdf
+-,EA_F2_BG,Basal ganglia,16 weeks,Female,498307_HILICpos_EA_F2_BG.raw 498307_HILICneg_EA_F2_BG.raw 498307_CSHpos_EA_F2_BG.raw 498307_CSHneg_EA_F2_BG.raw 191213alvsa42_2.cdf
+-,EA_F3_BG,Basal ganglia,16 weeks,Female,498307_HILICpos_EA_F3_BG.raw 498307_HILICneg_EA_F3_BG.raw 498307_CSHpos_EA_F3_BG.raw 498307_CSHneg_EA_F3_BG.raw 191211alvsa32_1.cdf
+-,EA_F4_BG,Basal ganglia,16 weeks,Female,498307_HILICpos_EA_F4_BG.raw 498307_HILICneg_EA_F4_BG.raw 498307_CSHpos_EA_F4_BG.raw 498307_CSHneg_EA_F4_BG.raw 191218alvsa30_1.cdf
+-,EA_F5_BG,Basal ganglia,16 weeks,Female,498307_HILICpos_EA_F5_BG.raw 498307_HILICneg_EA_F5_BG.raw 498307_CSHpos_EA_F5_BG.raw 498307_CSHneg_EA_F5_BG.raw 191218alvsa01_1.cdf
+-,EA_F6_BG,Basal ganglia,16 weeks,Female,498307_HILICpos_EA_F6_BG.raw 498307_HILICneg_EA_F6_BG.raw 498307_CSHpos_EA_F6_BG.raw 498307_CSHneg_EA_F6_BG.raw 191212alvsa49_1.cdf
+-,EA_F7_BG,Basal ganglia,16 weeks,Female,498307_HILICpos_EA_F7_BG.raw 498307_HILICneg_EA_F7_BG.raw 498307_CSHpos_EA_F7_BG.raw 498307_CSHneg_EA_F7_BG.raw 191213alvsa33_1.cdf
+-,EA_F8_BG,Basal ganglia,16 weeks,Female,498307_HILICpos_EA_F8_BG.raw 498307_HILICneg_EA_F8_BG.raw 498307_CSHpos_EA_F8_BG.raw 498307_CSHneg_EA_F8_BG.raw 191216alvsa08_1.cdf
+-,EA_M1_BG,Basal ganglia,16 weeks,Male,498307_HILICpos_EA_M1_BG.raw 498307_HILICneg_EA_M1_BG.raw 498307_CSHpos_EA_M1_BG.raw 498307_CSHneg_EA_M1_BG.raw 191211alvsa27_1.cdf
+-,EA_M2_BG,Basal ganglia,16 weeks,Male,498307_HILICpos_EA_M2_BG.raw 498307_HILICneg_EA_M2_BG.raw 498307_CSHpos_EA_M2_BG.raw 498307_CSHneg_EA_M2_BG.raw 191213alvsa14_1.cdf
+-,EA_M3_BG,Basal ganglia,16 weeks,Male,498307_HILICpos_EA_M3_BG.raw 498307_HILICneg_EA_M3_BG.raw 498307_CSHpos_EA_M3_BG.raw 498307_CSHneg_EA_M3_BG.raw 191210alvsa09_1.cdf
+-,EA_M4_BG,Basal ganglia,16 weeks,Male,498307_HILICpos_EA_M4_BG.raw 498307_HILICneg_EA_M4_BG.raw 498307_CSHpos_EA_M4_BG.raw 498307_CSHneg_EA_M4_BG.raw 191214alvsa12_2.cdf
+-,EA_M5_BG,Basal ganglia,16 weeks,Male,498307_HILICpos_EA_M5_BG.raw 498307_HILICneg_EA_M5_BG.raw 498307_CSHpos_EA_M5_BG.raw 498307_CSHneg_EA_M5_BG.raw 191215alvsa26_1.cdf
+-,EA_M6_BG,Basal ganglia,16 weeks,Male,498307_HILICpos_EA_M6_BG.raw 498307_HILICneg_EA_M6_BG.raw 498307_CSHpos_EA_M6_BG.raw 498307_CSHneg_EA_M6_BG.raw 191209alvsa40_1.cdf
+-,EA_M7_BG,Basal ganglia,16 weeks,Male,498307_HILICpos_EA_M7_BG.raw 498307_HILICneg_EA_M7_BG.raw 498307_CSHpos_EA_M7_BG.raw 498307_CSHneg_EA_M7_BG.raw 191210alvsa40_1.cdf
+-,EA_M8_BG,Basal ganglia,16 weeks,Male,498307_HILICpos_EA_M8_BG.raw 498307_HILICneg_EA_M8_BG.raw 498307_CSHpos_EA_M8_BG.raw 498307_CSHneg_EA_M8_BG.raw 191216alvsa17_1.cdf
+-,LA_F1_BG,Basal ganglia,59 weeks,Female,498307_HILICpos_LA_F1_BG.raw 498307_HILICneg_LA_F1_BG.raw 498307_CSHpos_LA_F1_BG.raw 498307_CSHneg_LA_F1_BG.raw 191217alvsa40_1.cdf
+-,LA_F2_BG,Basal ganglia,59 weeks,Female,498307_HILICpos_LA_F2_BG.raw 498307_HILICneg_LA_F2_BG.raw 498307_CSHpos_LA_F2_BG.raw 498307_CSHneg_LA_F2_BG.raw 191212alvsa27_1.cdf
+-,LA_F3_BG,Basal ganglia,59 weeks,Female,498307_HILICpos_LA_F3_BG.raw 498307_HILICneg_LA_F3_BG.raw 498307_CSHpos_LA_F3_BG.raw 498307_CSHneg_LA_F3_BG.raw 191216alvsa49_1.cdf
+-,LA_F4_BG,Basal ganglia,59 weeks,Female,498307_HILICpos_LA_F4_BG.raw 498307_HILICneg_LA_F4_BG.raw 498307_CSHpos_LA_F4_BG.raw 498307_CSHneg_LA_F4_BG.raw 191210alvsa18_1.cdf
+-,LA_F5_BG,Basal ganglia,59 weeks,Female,498307_HILICpos_LA_F5_BG.raw 498307_HILICneg_LA_F5_BG.raw 498307_CSHpos_LA_F5_BG.raw 498307_CSHneg_LA_F5_BG.raw 191209alvsa06_1.cdf
+-,LA_F6_BG,Basal ganglia,59 weeks,Female,498307_HILICpos_LA_F6_BG.raw 498307_HILICneg_LA_F6_BG.raw 498307_CSHpos_LA_F6_BG.raw 498307_CSHneg_LA_F6_BG.raw 191210alvsa22_1.cdf
+-,LA_F7_BG,Basal ganglia,59 weeks,Female,498307_HILICpos_LA_F7_BG.raw 498307_HILICneg_LA_F7_BG.raw 498307_CSHpos_LA_F7_BG.raw 498307_CSHneg_LA_F7_BG.raw 191216alvsa50_1.cdf
+-,LA_F8_BG,Basal ganglia,59 weeks,Female,498307_HILICpos_LA_F8_BG.raw 498307_HILICneg_LA_F8_BG.raw 498307_CSHpos_LA_F8_BG_002.raw 498307_CSHneg_LA_F8_BG.raw 191214alvsa04_2.cdf
+-,LA_M1_BG,Basal ganglia,59 weeks,Male,498307_HILICpos_LA_M1_BG.raw 498307_HILICneg_LA_M1_BG.raw 498307_CSHpos_LA_M1_BG.raw 498307_CSHneg_LA_M1_BG.raw 191214alvsa20_2.cdf
+-,LA_M2_BG,Basal ganglia,59 weeks,Male,498307_HILICpos_LA_M2_BG.raw 498307_HILICneg_LA_M2_BG.raw 498307_CSHpos_LA_M2_BG.raw 498307_CSHneg_LA_M2_BG.raw 191209alvsa31_1.cdf
+-,LA_M3_BG,Basal ganglia,59 weeks,Male,498307_HILICpos_LA_M3_BG.raw 498307_HILICneg_LA_M3_BG.raw 498307_CSHpos_LA_M3_BG.raw 498307_CSHneg_LA_M3_BG.raw 191218alvsa23_1.cdf
+-,LA_M4_BG,Basal ganglia,59 weeks,Male,498307_HILICpos_LA_M4_BG.raw 498307_HILICneg_LA_M4_BG.raw 498307_CSHpos_LA_M4_BG.raw 498307_CSHneg_LA_M4_BG.raw 191215alvsa09_1.cdf
+-,LA_M5_BG,Basal ganglia,59 weeks,Male,498307_HILICpos_LA_M5_BG.raw 498307_HILICneg_LA_M5_BG.raw 498307_CSHpos_LA_M5_BG.raw 498307_CSHneg_LA_M5_BG_BU.raw 191216alvsa31_1.cdf
+-,LA_M6_BG,Basal ganglia,59 weeks,Male,498307_HILICpos_LA_M6_BG.raw 498307_HILICneg_LA_M6_BG.raw 498307_CSHpos_LA_M6_BG.raw 498307_CSHneg_LA_M6_BG.raw 191210alvsa44_1.cdf
+-,LA_M7_BG,Basal ganglia,59 weeks,Male,498307_HILICpos_LA_M7_BG.raw 498307_HILICneg_LA_M7_BG.raw 498307_CSHpos_LA_M7_BG.raw 498307_CSHneg_LA_M7_BG.raw 191212alvsa44_1.cdf
+-,LA_M8_BG,Basal ganglia,59 weeks,Male,498307_HILICpos_LA_M8_BG.raw 498307_HILICneg_LA_M8_BG.raw 498307_CSHpos_LA_M8_BG.raw 498307_CSHneg_LA_M8_BG.raw 191216alvsa30_1.cdf
+-,AD_F1_CB,Cerebellum,3 weeks,Female,498307_HILICpos_AD_F1_CB.raw 498307_HILICneg_AD_F1_CB.raw 498307_CSHpos_AD_F1_CB.raw 498307_CSHneg_AD_F1_CB.raw 191212alvsa29_1.cdf
+-,AD_F2_CB,Cerebellum,3 weeks,Female,498307_HILICpos_AD_F2_CB.raw 498307_HILICneg_AD_F2_CB.raw 498307_CSHpos_AD_F2_CB.raw 498307_CSHneg_AD_F2_CB.raw 191217alvsa22_2.cdf
+-,AD_F3_CB,Cerebellum,3 weeks,Female,498307_HILICpos_AD_F3_CB.raw 498307_HILICneg_AD_F3_CB.raw 498307_CSHpos_AD_F3_CB.raw 498307_CSHneg_AD_F3_CB.raw 191209alvsa14_1.cdf
+-,AD_F4_CB,Cerebellum,3 weeks,Female,498307_HILICpos_AD_F4_CB.raw 498307_HILICneg_AD_F4_CB.raw 498307_CSHpos_AD_F4_CB.raw 498307_CSHneg_AD_F4_CB.raw 191212alvsa04_1.cdf
+-,AD_F5_CB,Cerebellum,3 weeks,Female,498307_HILICpos_AD_F5_CB.raw 498307_HILICneg_AD_F5_CB.raw 498307_CSHpos_AD_F5_CB.raw 498307_CSHneg_AD_F5_CB.raw 191209alvsa08_1.cdf
+-,AD_F6_CB,Cerebellum,3 weeks,Female,498307_HILICpos_AD_F6_CB.raw 498307_HILICneg_AD_F6_CB.raw 498307_CSHpos_AD_F6_CB.raw 498307_CSHneg_AD_F6_CB.raw 191211alvsa44_1.cdf
+-,AD_F7_CB,Cerebellum,3 weeks,Female,498307_HILICpos_AD_F7_CB.raw 498307_HILICneg_AD_F7_CB.raw 498307_CSHpos_AD_F7_CB.raw 498307_CSHneg_AD_F7_CB.raw 191209alvsa35_1.cdf
+-,AD_F8_CB,Cerebellum,3 weeks,Female,498307_HILICpos_AD_F8_CB.raw 498307_HILICneg_AD_F8_CB.raw 498307_CSHpos_AD_F8_CB.raw 498307_CSHneg_AD_F8_CB.raw 191212alvsa33_1.cdf
+-,AD_M1_CB,Cerebellum,3 weeks,Male,498307_HILICpos_AD_M1_CB.raw 498307_HILICneg_AD_M1_CB.raw 498307_CSHpos_AD_M1_CB.raw 498307_CSHneg_AD_M1_CB.raw 191209alvsa15_1.cdf
+-,AD_M2_CB,Cerebellum,3 weeks,Male,498307_HILICpos_AD_M2_CB.raw 498307_HILICneg_AD_M2_CB.raw 498307_CSHpos_AD_M2_CB.raw 498307_CSHneg_AD_M2_CB.raw 191217alvsa44_1.cdf
+-,AD_M3_CB,Cerebellum,3 weeks,Male,498307_HILICpos_AD_M3_CB.raw 498307_HILICneg_AD_M3_CB.raw 498307_CSHpos_AD_M3_CB.raw 498307_CSHneg_AD_M3_CB.raw 191209alvsa44_1.cdf
+-,AD_M4_CB,Cerebellum,3 weeks,Male,498307_HILICpos_AD_M4_CB.raw 498307_HILICneg_AD_M4_CB.raw 498307_CSHpos_AD_M4_CB.raw 498307_CSHneg_AD_M4_CB.raw 191209alvsa01_1.cdf
+-,AD_M5_CB,Cerebellum,3 weeks,Male,498307_HILICpos_AD_M5_CB.raw 498307_HILICneg_AD_M5_CB.raw 498307_CSHpos_AD_M5_CB.raw 498307_CSHneg_AD_M5_CB.raw 191210alvsa01_1.cdf
+-,AD_M6_CB,Cerebellum,3 weeks,Male,498307_HILICpos_AD_M6_CB.raw 498307_HILICneg_AD_M6_CB.raw 498307_CSHpos_AD_M6_CB.raw 498307_CSHneg_AD_M6_CB.raw 191216alvsa40_1.cdf
+-,AD_M7_CB,Cerebellum,3 weeks,Male,498307_HILICpos_AD_M7_CB.raw 498307_HILICneg_AD_M7_CB.raw 498307_CSHpos_AD_M7_CB.raw 498307_CSHneg_AD_M7_CB.raw 191210alvsa19_1.cdf
+-,AD_M8_CB,Cerebellum,3 weeks,Male,498307_HILICpos_AD_M8_CB.raw 498307_HILICneg_AD_M8_CB.raw 498307_CSHpos_AD_M8_CB.raw 498307_CSHneg_AD_M8_CB.raw 191217alvsa17_1.cdf
+-,EA_F1_CB,Cerebellum,16 weeks,Female,498307_HILICpos_EA_F1_CB.raw 498307_HILICneg_EA_F1_CB.raw 498307_CSHpos_EA_F1_CB.raw 498307_CSHneg_EA_F1_CB.raw 191216alvsa04_1.cdf
+-,EA_F2_CB,Cerebellum,16 weeks,Female,498307_HILICpos_EA_F2_CB.raw 498307_HILICneg_EA_F2_CB.raw 498307_CSHpos_EA_F2_CB.raw 498307_CSHneg_EA_F2_CB.raw 191217alvsa15_1.cdf
+-,EA_F3_CB,Cerebellum,16 weeks,Female,498307_HILICpos_EA_F3_CB.raw 498307_HILICneg_EA_F3_CB.raw 498307_CSHpos_EA_F3_CB.raw 498307_CSHneg_EA_F3_CB.raw 191213alvsa22_1.cdf
+-,EA_F4_CB,Cerebellum,16 weeks,Female,498307_HILICpos_EA_F4_CB.raw 498307_HILICneg_EA_F4_CB.raw 498307_CSHpos_EA_F4_CB.raw 498307_CSHneg_EA_F4_CB.raw 191213alvsa32_1.cdf
+-,EA_F5_CB,Cerebellum,16 weeks,Female,498307_HILICpos_EA_F5_CB.raw 498307_HILICneg_EA_F5_CB.raw 498307_CSHpos_EA_F5_CB.raw 498307_CSHneg_EA_F5_CB.raw 191217alvsa37_1.cdf
+-,EA_F6_CB,Cerebellum,16 weeks,Female,498307_HILICpos_EA_F6_CB.raw 498307_HILICneg_EA_F6_CB.raw 498307_CSHpos_EA_F6_CB.raw 498307_CSHneg_EA_F6_CB.raw 191218alvsa14_1.cdf
+-,EA_F7_CB,Cerebellum,16 weeks,Female,498307_HILICpos_EA_F7_CB.raw 498307_HILICneg_EA_F7_CB.raw 498307_CSHpos_EA_F7_CB.raw 498307_CSHneg_EA_F7_CB.raw 191217alvsa25_2.cdf
+-,EA_F8_CB,Cerebellum,16 weeks,Female,498307_HILICpos_EA_F8_CB.raw 498307_HILICneg_EA_F8_CB.raw 498307_CSHpos_EA_F8_CB.raw 498307_CSHneg_EA_F8_CB.raw 191212alvsa11_1.cdf
+-,EA_M1_CB,Cerebellum,16 weeks,Male,498307_HILICpos_EA_M1_CB.raw 498307_HILICneg_EA_M1_CB.raw 498307_CSHpos_EA_M1_CB.raw 498307_CSHneg_EA_M1_CB.raw 191212alvsa17_1.cdf
+-,EA_M2_CB,Cerebellum,16 weeks,Male,498307_HILICpos_EA_M2_CB.raw 498307_HILICneg_EA_M2_CB.raw 498307_CSHpos_EA_M2_CB.raw 498307_CSHneg_EA_M2_CB.raw 191214alvsa07_2.cdf
+-,EA_M3_CB,Cerebellum,16 weeks,Male,498307_HILICpos_EA_M3_CB.raw 498307_HILICneg_EA_M3_CB.raw 498307_CSHpos_EA_M3_CB.raw 498307_CSHneg_EA_M3_CB.raw 191213alvsa16_1.cdf
+-,EA_M4_CB,Cerebellum,16 weeks,Male,498307_HILICpos_EA_M4_CB.raw 498307_HILICneg_EA_M4_CB.raw 498307_CSHpos_EA_M4_CB.raw 498307_CSHneg_EA_M4_CB.raw 191218alvsa09_1.cdf
+-,EA_M5_CB,Cerebellum,16 weeks,Male,498307_HILICpos_EA_M5_CB.raw 498307_HILICneg_EA_M5_CB.raw 498307_CSHpos_EA_M5_CB.raw 498307_CSHneg_EA_M5_CB.raw 191215alvsa39_1.cdf
+-,EA_M6_CB,Cerebellum,16 weeks,Male,498307_HILICpos_EA_M6_CB.raw 498307_HILICneg_EA_M6_CB.raw 498307_CSHpos_EA_M6_CB.raw 498307_CSHneg_EA_M6_CB.raw 191216alvsa19_1.cdf
+-,EA_M7_CB,Cerebellum,16 weeks,Male,498307_HILICpos_EA_M7_CB.raw 498307_HILICneg_EA_M7_CB.raw 498307_CSHpos_EA_M7_CB.raw 498307_CSHneg_EA_M7_CB.raw 191215alvsa50_1.cdf
+-,EA_M8_CB,Cerebellum,16 weeks,Male,498307_HILICpos_EA_M8_CB.raw 498307_HILICneg_EA_M8_CB.raw 498307_CSHpos_EA_M8_CB.raw 498307_CSHneg_EA_M8_CB.raw 191212alvsa26_1.cdf
+-,LA_F1_CB,Cerebellum,59 weeks,Female,498307_HILICpos_LA_F1_CB.raw 498307_HILICneg_LA_F1_CB.raw 498307_CSHpos_LA_F1_CB.raw 498307_CSHneg_LA_F1_CB.raw 191212alvsa01_1.cdf
+-,LA_F2_CB,Cerebellum,59 weeks,Female,498307_HILICpos_LA_F2_CB.raw 498307_HILICneg_LA_F2_CB.raw 498307_CSHpos_LA_F2_CB.raw 498307_CSHneg_LA_F2_CB.raw 191213alvsa24_1.cdf
+-,LA_F3_CB,Cerebellum,59 weeks,Female,498307_HILICpos_LA_F3_CB.raw 498307_HILICneg_LA_F3_CB.raw 498307_CSHpos_LA_F3_CB.raw 498307_CSHneg_LA_F3_CB.raw 191210alvsa39_1.cdf
+-,LA_F4_CB,Cerebellum,59 weeks,Female,498307_HILICpos_LA_F4_CB.raw 498307_HILICneg_LA_F4_CB.raw 498307_CSHpos_LA_F4_CB.raw 498307_CSHneg_LA_F4_CB.raw 191211alvsa21_1.cdf
+-,LA_F5_CB,Cerebellum,59 weeks,Female,498307_HILICpos_LA_F5_CB.raw 498307_HILICneg_LA_F5_CB.raw 498307_CSHpos_LA_F5_CB.raw 498307_CSHneg_LA_F5_CB.raw 191211alvsa13_1.cdf
+-,LA_F6_CB,Cerebellum,59 weeks,Female,498307_HILICpos_LA_F6_CB.raw 498307_HILICneg_LA_F6_CB.raw 498307_CSHpos_LA_F6_CB.raw 498307_CSHneg_LA_F6_CB.raw 191209alvsa09_1.cdf
+-,LA_F7_CB,Cerebellum,59 weeks,Female,498307_HILICpos_LA_F7_CB.raw 498307_HILICneg_LA_F7_CB.raw 498307_CSHpos_LA_F7_CB.raw 498307_CSHneg_LA_F7_CB.raw 191217alvsa46_1.cdf
+-,LA_F8_CB,Cerebellum,59 weeks,Female,498307_HILICpos_LA_F8_CB.raw 498307_HILICneg_LA_F8_CB.raw 498307_CSHpos_LA_F8_CB.raw 498307_CSHneg_LA_F8_CB.raw 191210alvsa47_1.cdf
+-,LA_M1_CB,Cerebellum,59 weeks,Male,498307_HILICpos_LA_M1_CB.raw 498307_HILICneg_LA_M1_CB.raw 498307_CSHpos_LA_M1_CB.raw 498307_CSHneg_LA_M1_CB.raw 191215alvsa45_1.cdf
+-,LA_M2_CB,Cerebellum,59 weeks,Male,498307_HILICpos_LA_M2_CB.raw 498307_HILICneg_LA_M2_CB.raw 498307_CSHpos_LA_M2_CB.raw 498307_CSHneg_LA_M2_CB.raw 191210alvsa03_1.cdf
+-,LA_M3_CB,Cerebellum,59 weeks,Male,498307_HILICpos_LA_M3_CB.raw 498307_HILICneg_LA_M3_CB.raw 498307_CSHpos_LA_M3_CB.raw 498307_CSHneg_LA_M3_CB.raw 191214alvsa39_2.cdf
+-,LA_M4_CB,Cerebellum,59 weeks,Male,498307_HILICpos_LA_M4_CB.raw 498307_HILICneg_LA_M4_CB.raw 498307_CSHpos_LA_M4_CB.raw 498307_CSHneg_LA_M4_CB.raw 191211alvsa24_2.cdf
+-,LA_M5_CB,Cerebellum,59 weeks,Male,498307_HILICpos_LA_M5_CB.raw 498307_HILICneg_LA_M5_CB.raw 498307_CSHpos_LA_M5_CB.raw 498307_CSHneg_LA_M5_CB.raw 191209alvsa18_1.cdf
+-,LA_M6_CB,Cerebellum,59 weeks,Male,498307_HILICpos_LA_M6_CB.raw 498307_HILICneg_LA_M6_CB.raw 498307_CSHpos_LA_M6_CB.raw 498307_CSHneg_LA_M6_CB.raw 191212alvsa21_1.cdf
+-,LA_M7_CB,Cerebellum,59 weeks,Male,498307_HILICpos_LA_M7_CB.raw 498307_HILICneg_LA_M7_CB.raw 498307_CSHpos_LA_M7_CB.raw 498307_CSHneg_LA_M7_CB.raw 191217alvsa20_1.cdf
+-,LA_M8_CB,Cerebellum,59 weeks,Male,498307_HILICpos_LA_M8_CB.raw 498307_HILICneg_LA_M8_CB.raw 498307_CSHpos_LA_M8_CB.raw 498307_CSHneg_LA_M8_CB.raw 191211alvsa17_1.cdf
+-,AD_F1_CT,Cerebral cortex,3 weeks,Female,498307_HILICpos_AD_F1_CT.raw 498307_HILICneg_AD_F1_CT.raw 498307_CSHpos_AD_F1_CT.raw 498307_CSHneg_AD_F1_CT.raw 191218alvsa27_1.cdf
+-,AD_F2_CT,Cerebral cortex,3 weeks,Female,498307_HILICpos_AD_F2_CT.raw 498307_HILICneg_AD_F2_CT.raw 498307_CSHpos_AD_F2_CT.raw 498307_CSHneg_AD_F2_CT.raw 191210alvsa04_1.cdf
+-,AD_F3_CT,Cerebral cortex,3 weeks,Female,498307_HILICpos_AD_F3_CT.raw 498307_HILICneg_AD_F3_CT.raw 498307_CSHpos_AD_F3_CT.raw 498307_CSHneg_AD_F3_CT.raw 191214alvsa01_2.cdf
+-,AD_F4_CT,Cerebral cortex,3 weeks,Female,498307_HILICpos_AD_F4_CT.raw 498307_HILICneg_AD_F4_CT.raw 498307_CSHpos_AD_F4_CT.raw 498307_CSHneg_AD_F4_CT.raw 191211alvsa45_1.cdf
+-,AD_F5_CT,Cerebral cortex,3 weeks,Female,498307_HILICpos_AD_F5_CT.raw 498307_HILICneg_AD_F5_CT.raw 498307_CSHpos_AD_F5_CT.raw 498307_CSHneg_AD_F5_CT.raw 191209alvsa27_1.cdf
+-,AD_F6_CT,Cerebral cortex,3 weeks,Female,498307_HILICpos_AD_F6_CT.raw 498307_HILICneg_AD_F6_CT.raw 498307_CSHpos_AD_F6_CT.raw 498307_CSHneg_AD_F6_CT.raw 191216alvsa28_1.cdf
+-,AD_F7_CT,Cerebral cortex,3 weeks,Female,498307_HILICpos_AD_F7_CT.raw 498307_HILICneg_AD_F7_CT.raw 498307_CSHpos_AD_F7_CT.raw 498307_CSHneg_AD_F7_CT.raw 191211alvsa48_1.cdf
+-,AD_F8_CT,Cerebral cortex,3 weeks,Female,498307_HILICpos_AD_F8_CT.raw 498307_HILICneg_AD_F8_CT.raw 498307_CSHpos_AD_F8_CT.raw 498307_CSHneg_AD_F8_CT.raw 191216alvsa41_1.cdf
+-,AD_M1_CT,Cerebral cortex,3 weeks,Male,498307_HILICpos_AD_M1_CT.raw 498307_HILICneg_AD_M1_CT.raw 498307_CSHpos_AD_M1_CT.raw 498307_CSHneg_AD_M1_CT.raw 191211alvsa02_1.cdf
+-,AD_M2_CT,Cerebral cortex,3 weeks,Male,498307_HILICpos_AD_M2_CT.raw 498307_HILICneg_AD_M2_CT.raw 498307_CSHpos_AD_M2_CT.raw 498307_CSHneg_AD_M2_CT.raw 191212alvsa20_2.cdf
+-,AD_M3_CT,Cerebral cortex,3 weeks,Male,498307_HILICpos_AD_M3_CT.raw 498307_HILICneg_AD_M3_CT.raw 498307_CSHpos_AD_M3_CT.raw 498307_CSHneg_AD_M3_CT.raw 191211alvsa50_1.cdf
+-,AD_M4_CT,Cerebral cortex,3 weeks,Male,498307_HILICpos_AD_M4_CT.raw 498307_HILICneg_AD_M4_CT.raw 498307_CSHpos_AD_M4_CT.raw 498307_CSHneg_AD_M4_CT.raw 191212alvsa05_1.cdf
+-,AD_M5_CT,Cerebral cortex,3 weeks,Male,498307_HILICpos_AD_M5_CT.raw 498307_HILICneg_AD_M5_CT.raw 498307_CSHpos_AD_M5_CT.raw 498307_CSHneg_AD_M5_CT.raw 191216alvsa26_1.cdf
+-,AD_M6_CT,Cerebral cortex,3 weeks,Male,498307_HILICpos_AD_M6_CT.raw 498307_HILICneg_AD_M6_CT.raw 498307_CSHpos_AD_M6_CT.raw 498307_CSHneg_AD_M6_CT.raw 191216alvsa38_1.cdf
+-,AD_M7_CT,Cerebral cortex,3 weeks,Male,498307_HILICpos_AD_M7_CT.raw 498307_HILICneg_AD_M7_CT.raw 498307_CSHpos_AD_M7_CT.raw 498307_CSHneg_AD_M7_CT.raw 191214alvsa34_2.cdf
+-,AD_M8_CT,Cerebral cortex,3 weeks,Male,498307_HILICpos_AD_M8_CT.raw 498307_HILICneg_AD_M8_CT.raw 498307_CSHpos_AD_M8_CT.raw 498307_CSHneg_AD_M8_CT.raw 191215alvsa11_1.cdf
+-,EA_F1_CT,Cerebral cortex,16 weeks,Female,498307_HILICpos_EA_F1_CT.raw 498307_HILICneg_EA_F1_CT.raw 498307_CSHpos_EA_F1_CT.raw 498307_CSHneg_EA_F1_CT.raw 191209alvsa24_1.cdf
+-,EA_F2_CT,Cerebral cortex,16 weeks,Female,498307_HILICpos_EA_F2_CT.raw 498307_HILICneg_EA_F2_CT.raw 498307_CSHpos_EA_F2_CT.raw 498307_CSHneg_EA_F2_CT.raw 191212alvsa03_1.cdf
+-,EA_F3_CT,Cerebral cortex,16 weeks,Female,498307_HILICpos_EA_F3_CT.raw 498307_HILICneg_EA_F3_CT.raw 498307_CSHpos_EA_F3_CT.raw 498307_CSHneg_EA_F3_CT.raw 191216alvsa10_1.cdf
+-,EA_F4_CT,Cerebral cortex,16 weeks,Female,498307_HILICpos_EA_F4_CT.raw 498307_HILICneg_EA_F4_CT.raw 498307_CSHpos_EA_F4_CT.raw 498307_CSHneg_EA_F4_CT.raw 191210alvsa29_1.cdf
+-,EA_F5_CT,Cerebral cortex,16 weeks,Female,498307_HILICpos_EA_F5_CT.raw 498307_HILICneg_EA_F5_CT.raw 498307_CSHpos_EA_F5_CT.raw 498307_CSHneg_EA_F5_CT.raw 191214alvsa09_2.cdf
+-,EA_F6_CT,Cerebral cortex,16 weeks,Female,498307_HILICpos_EA_F6_CT.raw 498307_HILICneg_EA_F6_CT.raw 498307_CSHpos_EA_F6_CT.raw 498307_CSHneg_EA_F6_CT.raw 191211alvsa19_1.cdf
+-,EA_F7_CT,Cerebral cortex,16 weeks,Female,498307_HILICpos_EA_F7_CT.raw 498307_HILICneg_EA_F7_CT.raw 498307_CSHpos_EA_F7_CT.raw 498307_CSHneg_EA_F7_CT.raw 191213alvsa41_2.cdf
+-,EA_F8_CT,Cerebral cortex,16 weeks,Female,498307_HILICpos_EA_F8_CT.raw 498307_HILICneg_EA_F8_CT.raw 498307_CSHpos_EA_F8_CT.raw 498307_CSHneg_EA_F8_CT.raw 191211alvsa12_1.cdf
+-,EA_M1_CT,Cerebral cortex,16 weeks,Male,498307_HILICpos_EA_M1_CT.raw 498307_HILICneg_EA_M1_CT.raw 498307_CSHpos_EA_M1_CT.raw 498307_CSHneg_EA_M1_CT.raw 191218alvsa26_1.cdf
+-,EA_M2_CT,Cerebral cortex,16 weeks,Male,498307_HILICpos_EA_M2_CT.raw 498307_HILICneg_EA_M2_CT.raw 498307_CSHpos_EA_M2_CT.raw 498307_CSHneg_EA_M2_CT.raw 191212alvsa30_1.cdf
+-,EA_M3_CT,Cerebral cortex,16 weeks,Male,498307_HILICpos_EA_M3_CT.raw 498307_HILICneg_EA_M3_CT.raw 498307_CSHpos_EA_M3_CT.raw 498307_CSHneg_EA_M3_CT.raw 191214alvsa05_2.cdf
+-,EA_M4_CT,Cerebral cortex,16 weeks,Male,498307_HILICpos_EA_M4_CT.raw 498307_HILICneg_EA_M4_CT.raw 498307_CSHpos_EA_M4_CT.raw 498307_CSHneg_EA_M4_CT.raw 191215alvsa13_1.cdf
+-,EA_M5_CT,Cerebral cortex,16 weeks,Male,498307_HILICpos_EA_M5_CT.raw 498307_HILICneg_EA_M5_CT.raw 498307_CSHpos_EA_M5_CT.raw 498307_CSHneg_EA_M5_CT.raw 191213alvsa01_1.cdf
+-,EA_M6_CT,Cerebral cortex,16 weeks,Male,498307_HILICpos_EA_M6_CT.raw 498307_HILICneg_EA_M6_CT.raw 498307_CSHpos_EA_M6_CT.raw 498307_CSHneg_EA_M6_CT.raw 191210alvsa34_1.cdf
+-,EA_M7_CT,Cerebral cortex,16 weeks,Male,498307_HILICpos_EA_M7_CT.raw 498307_HILICneg_EA_M7_CT.raw 498307_CSHpos_EA_M7_CT.raw 498307_CSHneg_EA_M7_CT.raw 191213alvsa45_4.cdf
+-,EA_M8_CT,Cerebral cortex,16 weeks,Male,498307_HILICpos_EA_M8_CT.raw 498307_HILICneg_EA_M8_CT.raw 498307_CSHpos_EA_M8_CT.raw 498307_CSHneg_EA_M8_CT.raw 191216alvsa09_1.cdf
+-,LA_F1_CT,Cerebral cortex,59 weeks,Female,498307_HILICpos_LA_F1_CT.raw 498307_HILICneg_LA_F1_CT.raw 498307_CSHpos_LA_F1_CT.raw 498307_CSHneg_LA_F1_CT.raw 191211alvsa29_1.cdf
+-,LA_F2_CT,Cerebral cortex,59 weeks,Female,498307_HILICpos_LA_F2_CT.raw 498307_HILICneg_LA_F2_CT.raw 498307_CSHpos_LA_F2_CT.raw 498307_CSHneg_LA_F2_CT.raw 191211alvsa03_1.cdf
+-,LA_F3_CT,Cerebral cortex,59 weeks,Female,498307_HILICpos_LA_F3_CT.raw 498307_HILICneg_LA_F3_CT.raw 498307_CSHpos_LA_F3_CT.raw 498307_CSHneg_LA_F3_CT.raw 191210alvsa13_1.cdf
+-,LA_F4_CT,Cerebral cortex,59 weeks,Female,498307_HILICpos_LA_F4_CT.raw 498307_HILICneg_LA_F4_CT.raw 498307_CSHpos_LA_F4_CT.raw 498307_CSHneg_LA_F4_CT.raw 191215alvsa28_1.cdf
+-,LA_F5_CT,Cerebral cortex,59 weeks,Female,498307_HILICpos_LA_F5_CT.raw 498307_HILICneg_LA_F5_CT.raw 498307_CSHpos_LA_F5_CT.raw 498307_CSHneg_LA_F5_CT.raw 191216alvsa34_1.cdf
+-,LA_F6_CT,Cerebral cortex,59 weeks,Female,498307_HILICpos_LA_F6_CT.raw 498307_HILICneg_LA_F6_CT.raw 498307_CSHpos_LA_F6_CT.raw 498307_CSHneg_LA_F6_CT.raw 191215alvsa27_1.cdf
+-,LA_F7_CT,Cerebral cortex,59 weeks,Female,498307_HILICpos_LA_F7_CT.raw 498307_HILICneg_LA_F7_CT.raw 498307_CSHpos_LA_F7_CT.raw 498307_CSHneg_LA_F7_CT.raw 191210alvsa14_1.cdf
+-,LA_F8_CT,Cerebral cortex,59 weeks,Female,498307_HILICpos_LA_F8_CT.raw 498307_HILICneg_LA_F8_CT.raw 498307_CSHpos_LA_F8_CT.raw 498307_CSHneg_LA_F8_CT.raw 191214alvsa43_2.cdf
+-,LA_M1_CT,Cerebral cortex,59 weeks,Male,498307_HILICpos_LA_M1_CT.raw 498307_HILICneg_LA_M1_CT.raw 498307_CSHpos_LA_M1_CT.raw 498307_CSHneg_LA_M1_CT.raw 191211alvsa42_1.cdf
+-,LA_M2_CT,Cerebral cortex,59 weeks,Male,498307_HILICpos_LA_M2_CT.raw 498307_HILICneg_LA_M2_CT.raw 498307_CSHpos_LA_M2_CT.raw 498307_CSHneg_LA_M2_CT.raw 191211alvsa05_1.cdf
+-,LA_M3_CT,Cerebral cortex,59 weeks,Male,498307_HILICpos_LA_M3_CT.raw 498307_HILICneg_LA_M3_CT.raw 498307_CSHpos_LA_M3_CT.raw 498307_CSHneg_LA_M3_CT.raw 191216alvsa23_1.cdf
+-,LA_M4_CT,Cerebral cortex,59 weeks,Male,498307_HILICpos_LA_M4_CT.raw 498307_HILICneg_LA_M4_CT.raw 498307_CSHpos_LA_M4_CT.raw 498307_CSHneg_LA_M4_CT.raw 191212alvsa18_1.cdf
+-,LA_M5_CT,Cerebral cortex,59 weeks,Male,498307_HILICpos_LA_M5_CT.raw 498307_HILICneg_LA_M5_CT.raw 498307_CSHpos_LA_M5_CT.raw 498307_CSHneg_LA_M5_CT.raw 191209alvsa21_1.cdf
+-,LA_M6_CT,Cerebral cortex,59 weeks,Male,498307_HILICpos_LA_M6_CT.raw 498307_HILICneg_LA_M6_CT.raw 498307_CSHpos_LA_M6_CT.raw 498307_CSHneg_LA_M6_CT.raw 191211alvsa07_1.cdf
+-,LA_M7_CT,Cerebral cortex,59 weeks,Male,498307_HILICpos_LA_M7_CT.raw 498307_HILICneg_LA_M7_CT.raw 498307_CSHpos_LA_M7_CT.raw 498307_CSHneg_LA_M7_CT.raw 191217alvsa28_2.cdf
+-,LA_M8_CT,Cerebral cortex,59 weeks,Male,498307_HILICpos_LA_M8_CT.raw 498307_HILICneg_LA_M8_CT.raw 498307_CSHpos_LA_M8_CT.raw 498307_CSHneg_LA_M8_CT.raw 191217alvsa11_1.cdf
+-,AD_F1_HC,Hippocampus,3 weeks,Female,498307_HILICpos_AD_F1_HC.raw 498307_HILICneg_AD_F1_HC.raw 498307_CSHpos_AD_F1_HC.raw 498307_CSHneg_AD_F1_HC.raw 191209alvsa02_1.cdf
+-,AD_F2_HC,Hippocampus,3 weeks,Female,498307_HILICpos_AD_F2_HC.raw 498307_HILICneg_AD_F2_HC.raw 498307_CSHpos_AD_F2_HC.raw 498307_CSHneg_AD_F2_HC.raw 191215alvsa32_1.cdf
+-,AD_F3_HC,Hippocampus,3 weeks,Female,498307_HILICpos_AD_F3_HC.raw 498307_HILICneg_AD_F3_HC.raw 498307_CSHpos_AD_F3_HC.raw 498307_CSHneg_AD_F3_HC.raw 191215alvsa21_1.cdf
+-,AD_F4_HC,Hippocampus,3 weeks,Female,498307_HILICpos_AD_F4_HC.raw 498307_HILICneg_AD_F4_HC.raw 498307_CSHpos_AD_F4_HC.raw 498307_CSHneg_AD_F4_HC.raw 191215alvsa08_1.cdf
+-,AD_F5_HC,Hippocampus,3 weeks,Female,498307_HILICpos_AD_F5_HC.raw 498307_HILICneg_AD_F5_HC.raw 498307_CSHpos_AD_F5_HC.raw 498307_CSHneg_AD_F5_HC.raw 191214alvsa14_2.cdf
+-,AD_F6_HC,Hippocampus,3 weeks,Female,498307_HILICpos_AD_F6_HC.raw 498307_HILICneg_AD_F6_HC.raw 498307_CSHpos_AD_F6_HC.raw 498307_CSHneg_AD_F6_HC.raw 191218alvsa22_1.cdf
+-,AD_F7_HC,Hippocampus,3 weeks,Female,498307_HILICpos_AD_F7_HC.raw 498307_HILICneg_AD_F7_HC.raw 498307_CSHpos_AD_F7_HC.raw 498307_CSHneg_AD_F7_HC.raw 191216alvsa45_1.cdf
+-,AD_F8_HC,Hippocampus,3 weeks,Female,498307_HILICpos_AD_F8_HC.raw 498307_HILICneg_AD_F8_HC.raw 498307_CSHpos_AD_F8_HC.raw 498307_CSHneg_AD_F8_HC.raw 191216alvsa29_1.cdf
+-,AD_M1_HC,Hippocampus,3 weeks,Male,498307_HILICpos_AD_M1_HC.raw 498307_HILICneg_AD_M1_HC.raw 498307_CSHpos_AD_M1_HC.raw 498307_CSHneg_AD_M1_HC.raw 191213alvsa29_1.cdf
+-,AD_M2_HC,Hippocampus,3 weeks,Male,498307_HILICpos_AD_M2_HC.raw 498307_HILICneg_AD_M2_HC.raw 498307_CSHpos_AD_M2_HC.raw 498307_CSHneg_AD_M2_HC.raw 191218alvsa29_1.cdf
+-,AD_M3_HC,Hippocampus,3 weeks,Male,498307_HILICpos_AD_M3_HC.raw 498307_HILICneg_AD_M3_HC.raw 498307_CSHpos_AD_M3_HC.raw 498307_CSHneg_AD_M3_HC.raw 191217alvsa35_2.cdf
+-,AD_M4_HC,Hippocampus,3 weeks,Male,498307_HILICpos_AD_M4_HC.raw 498307_HILICneg_AD_M4_HC.raw 498307_CSHpos_AD_M4_HC.raw 498307_CSHneg_AD_M4_HC.raw 191216alvsa13_1.cdf
+-,AD_M5_HC,Hippocampus,3 weeks,Male,498307_HILICpos_AD_M5_HC.raw 498307_HILICneg_AD_M5_HC.raw 498307_CSHpos_AD_M5_HC.raw 498307_CSHneg_AD_M5_HC.raw 191210alvsa49_1.cdf
+-,AD_M6_HC,Hippocampus,3 weeks,Male,498307_HILICpos_AD_M6_HC.raw 498307_HILICneg_AD_M6_HC.raw 498307_CSHpos_AD_M6_HC.raw 498307_CSHneg_AD_M6_HC.raw 191217alvsa10_1.cdf
+-,AD_M7_HC,Hippocampus,3 weeks,Male,498307_HILICpos_AD_M7_HC.raw 498307_HILICneg_AD_M7_HC.raw 498307_CSHpos_AD_M7_HC.raw 498307_CSHneg_AD_M7_HC.raw 191212alvsa35_1.cdf
+-,AD_M8_HC,Hippocampus,3 weeks,Male,498307_HILICpos_AD_M8_HC.raw 498307_HILICneg_AD_M8_HC.raw 498307_CSHpos_AD_M8_HC.raw 498307_CSHneg_AD_M8_HC.raw 191213alvsa47_2.cdf
+-,EA_F1_HC,Hippocampus,16 weeks,Female,498307_HILICpos_EA_F1_HC.raw 498307_HILICneg_EA_F1_HC.raw 498307_CSHpos_EA_F1_HC.raw 498307_CSHneg_EA_F1_HC.raw 191213alvsa30_1.cdf
+-,EA_F2_HC,Hippocampus,16 weeks,Female,498307_HILICpos_EA_F2_HC.raw 498307_HILICneg_EA_F2_HC.raw 498307_CSHpos_EA_F2_HC.raw 498307_CSHneg_EA_F2_HC.raw 191214alvsa33_2.cdf
+-,EA_F3_HC,Hippocampus,16 weeks,Female,498307_HILICpos_EA_F3_HC.raw 498307_HILICneg_EA_F3_HC.raw 498307_CSHpos_EA_F3_HC.raw 498307_CSHneg_EA_F3_HC.raw 191212alvsa06_1.cdf
+-,EA_F4_HC,Hippocampus,16 weeks,Female,498307_HILICpos_EA_F4_HC.raw 498307_HILICneg_EA_F4_HC.raw 498307_CSHpos_EA_F4_HC.raw 498307_CSHneg_EA_F4_HC.raw 191210alvsa42_1.cdf
+-,EA_F5_HC,Hippocampus,16 weeks,Female,498307_HILICpos_EA_F5_HC.raw 498307_HILICneg_EA_F5_HC.raw 498307_CSHpos_EA_F5_HC.raw 498307_CSHneg_EA_F5_HC.raw 191214alvsa06_2.cdf
+-,EA_F6_HC,Hippocampus,16 weeks,Female,498307_HILICpos_EA_F6_HC.raw 498307_HILICneg_EA_F6_HC.raw 498307_CSHpos_EA_F6_HC.raw 498307_CSHneg_EA_F6_HC.raw 191209alvsa30_1.cdf
+-,EA_F7_HC,Hippocampus,16 weeks,Female,498307_HILICpos_EA_F7_HC.raw 498307_HILICneg_EA_F7_HC.raw 498307_CSHpos_EA_F7_HC.raw 498307_CSHneg_EA_F7_HC.raw 191212alvsa42_1.cdf
+-,EA_F8_HC,Hippocampus,16 weeks,Female,498307_HILICpos_EA_F8_HC.raw 498307_HILICneg_EA_F8_HC.raw 498307_CSHpos_EA_F8_HC.raw 498307_CSHneg_EA_F8_HC.raw 191215alvsa12_1.cdf
+-,EA_M1_HC,Hippocampus,16 weeks,Male,498307_HILICpos_EA_M1_HC.raw 498307_HILICneg_EA_M1_HC.raw 498307_CSHpos_EA_M1_HC.raw 498307_CSHneg_EA_M1_HC.raw 191212alvsa25_1.cdf
+-,EA_M2_HC,Hippocampus,16 weeks,Male,498307_HILICpos_EA_M2_HC.raw 498307_HILICneg_EA_M2_HC.raw 498307_CSHpos_EA_M2_HC.raw 498307_CSHneg_EA_M2_HC.raw 191215alvsa35_1.cdf
+-,EA_M3_HC,Hippocampus,16 weeks,Male,498307_HILICpos_EA_M3_HC.raw 498307_HILICneg_EA_M3_HC.raw 498307_CSHpos_EA_M3_HC.raw 498307_CSHneg_EA_M3_HC.raw 191213alvsa36_1.cdf
+-,EA_M4_HC,Hippocampus,16 weeks,Male,498307_HILICpos_EA_M4_HC.raw 498307_HILICneg_EA_M4_HC.raw 498307_CSHpos_EA_M4_HC.raw 498307_CSHneg_EA_M4_HC.raw 191210alvsa38_1.cdf
+-,EA_M5_HC,Hippocampus,16 weeks,Male,498307_HILICpos_EA_M5_HC.raw 498307_HILICneg_EA_M5_HC.raw 498307_CSHpos_EA_M5_HC.raw 498307_CSHneg_EA_M5_HC.raw 191213alvsa38_1.cdf
+-,EA_M6_HC,Hippocampus,16 weeks,Male,498307_HILICpos_EA_M6_HC.raw 498307_HILICneg_EA_M6_HC.raw 498307_CSHpos_EA_M6_HC.raw 498307_CSHneg_EA_M6_HC.raw 191209alvsa48_1.cdf
+-,EA_M7_HC,Hippocampus,16 weeks,Male,498307_HILICpos_EA_M7_HC.raw 498307_HILICneg_EA_M7_HC.raw 498307_CSHpos_EA_M7_HC.raw 498307_CSHneg_EA_M7_HC.raw 191213alvsa03_1.cdf
+-,EA_M8_HC,Hippocampus,16 weeks,Male,498307_HILICpos_EA_M8_HC.raw 498307_HILICneg_EA_M8_HC.raw 498307_CSHpos_EA_M8_HC.raw 498307_CSHneg_EA_M8_HC.raw 191209alvsa12_1.cdf
+-,LA_F1_HC,Hippocampus,59 weeks,Female,498307_HILICpos_LA_F1_HC.raw 498307_HILICneg_LA_F1_HC.raw 498307_CSHpos_LA_F1_HC.raw 498307_CSHneg_LA_F1_HC.raw 191214alvsa08_2.cdf
+-,LA_F2_HC,Hippocampus,59 weeks,Female,498307_HILICpos_LA_F2_HC.raw 498307_HILICneg_LA_F2_HC.raw 498307_CSHpos_LA_F2_HC.raw 498307_CSHneg_LA_F2_HC.raw 191217alvsa49_1.cdf
+-,LA_F3_HC,Hippocampus,59 weeks,Female,498307_HILICpos_LA_F3_HC.raw 498307_HILICneg_LA_F3_HC.raw 498307_CSHpos_LA_F3_HC.raw 498307_CSHneg_LA_F3_HC.raw 191217alvsa04_1.cdf
+-,LA_F4_HC,Hippocampus,59 weeks,Female,498307_HILICpos_LA_F4_HC.raw 498307_HILICneg_LA_F4_HC.raw 498307_CSHpos_LA_F4_HC.raw 498307_CSHneg_LA_F4_HC.raw 191210alvsa32_1.cdf
+-,LA_F5_HC,Hippocampus,59 weeks,Female,498307_HILICpos_LA_F5_HC.raw 498307_HILICneg_LA_F5_HC.raw 498307_CSHpos_LA_F5_HC.raw 498307_CSHneg_LA_F5_HC.raw 191210alvsa45_1.cdf
+-,LA_F6_HC,Hippocampus,59 weeks,Female,498307_HILICpos_LA_F6_HC.raw 498307_HILICneg_LA_F6_HC.raw 498307_CSHpos_LA_F6_HC.raw 498307_CSHneg_LA_F6_HC.raw 191217alvsa45_1.cdf
+-,LA_F7_HC,Hippocampus,59 weeks,Female,498307_HILICpos_LA_F7_HC.raw 498307_HILICneg_LA_F7_HC.raw 498307_CSHpos_LA_F7_HC.raw 498307_CSHneg_LA_F7_HC.raw 191217alvsa12_1.cdf
+-,LA_F8_HC,Hippocampus,59 weeks,Female,498307_HILICpos_LA_F8_HC.raw 498307_HILICneg_LA_F8_HC.raw 498307_CSHpos_LA_F8_HC.raw 498307_CSHneg_LA_F8_HC.raw 191215alvsa37_1.cdf
+-,LA_M1_HC,Hippocampus,59 weeks,Male,498307_HILICpos_LA_M1_HC.raw 498307_HILICneg_LA_M1_HC.raw 498307_CSHpos_LA_M1_HC.raw 498307_CSHneg_LA_M1_HC.raw 191213alvsa39_1.cdf
+-,LA_M2_HC,Hippocampus,59 weeks,Male,498307_HILICpos_LA_M2_HC.raw 498307_HILICneg_LA_M2_HC.raw 498307_CSHpos_LA_M2_HC.raw 498307_CSHneg_LA_M2_HC.raw 191210alvsa10_1.cdf
+-,LA_M3_HC,Hippocampus,59 weeks,Male,498307_HILICpos_LA_M3_HC.raw 498307_HILICneg_LA_M3_HC.raw 498307_CSHpos_LA_M3_HC.raw 498307_CSHneg_LA_M3_HC.raw 191215alvsa14_1.cdf
+-,LA_M4_HC,Hippocampus,59 weeks,Male,498307_HILICpos_LA_M4_HC.raw 498307_HILICneg_LA_M4_HC.raw 498307_CSHpos_LA_M4_HC.raw 498307_CSHneg_LA_M4_HC.raw 191210alvsa16_1.cdf
+-,LA_M5_HC,Hippocampus,59 weeks,Male,498307_HILICpos_LA_M5_HC.raw 498307_HILICneg_LA_M5_HC.raw 498307_CSHpos_LA_M5_HC.raw 498307_CSHneg_LA_M5_HC.raw 191209alvsa20_1.cdf
+-,LA_M6_HC,Hippocampus,59 weeks,Male,498307_HILICpos_LA_M6_HC.raw 498307_HILICneg_LA_M6_HC.raw 498307_CSHpos_LA_M6_HC.raw 498307_CSHneg_LA_M6_HC.raw 191214alvsa32_2.cdf
+-,LA_M7_HC,Hippocampus,59 weeks,Male,498307_HILICpos_LA_M7_HC.raw 498307_HILICneg_LA_M7_HC.raw 498307_CSHpos_LA_M7_HC.raw 498307_CSHneg_LA_M7_HC.raw 191214alvsa24_2.cdf
+-,LA_M8_HC,Hippocampus,59 weeks,Male,498307_HILICpos_LA_M8_HC.raw 498307_HILICneg_LA_M8_HC.raw 498307_CSHpos_LA_M8_HC.raw 498307_CSHneg_LA_M8_HC.raw 191212alvsa34_1.cdf
+-,AD_F1_HT,Hypothalamus,3 weeks,Female,498307_HILICpos_AD_F1_HT.raw 498307_HILICneg_AD_F1_HT.raw 498307_CSHpos_AD_F1_HT.raw 498307_CSHneg_AD_F1_HT.raw 191214alvsa16_2.cdf
+-,AD_F2_HT,Hypothalamus,3 weeks,Female,498307_HILICpos_AD_F2_HT.raw 498307_HILICneg_AD_F2_HT.raw 498307_CSHpos_AD_F2_HT.raw 498307_CSHneg_AD_F2_HT.raw 191217alvsa05_1.cdf
+-,AD_F3_HT,Hypothalamus,3 weeks,Female,498307_HILICpos_AD_F3_HT.raw 498307_HILICneg_AD_F3_HT.raw 498307_CSHpos_AD_F3_HT.raw 498307_CSHneg_AD_F3_HT.raw 191209alvsa16_1.cdf
+-,AD_F4_HT,Hypothalamus,3 weeks,Female,498307_HILICpos_AD_F4_HT.raw 498307_HILICneg_AD_F4_HT.raw 498307_CSHpos_AD_F4_HT.raw 498307_CSHneg_AD_F4_HT.raw 191211alvsa10_1.cdf
+-,AD_F5_HT,Hypothalamus,3 weeks,Female,498307_HILICpos_AD_F5_HT.raw 498307_HILICneg_AD_F5_HT.raw 498307_CSHpos_AD_F5_HT.raw 498307_CSHneg_AD_F5_HT.raw 191210alvsa12_1.cdf
+-,AD_F6_HT,Hypothalamus,3 weeks,Female,498307_HILICpos_AD_F6_HT.raw 498307_HILICneg_AD_F6_HT.raw 498307_CSHpos_AD_F6_HT.raw 498307_CSHneg_AD_F6_HT.raw 191214alvsa17_2.cdf
+-,AD_F7_HT,Hypothalamus,3 weeks,Female,498307_HILICpos_AD_F7_HT.raw 498307_HILICneg_AD_F7_HT.raw 498307_CSHpos_AD_F7_HT.raw 498307_CSHneg_AD_F7_HT.raw 191215alvsa38_1.cdf
+-,AD_F8_HT,Hypothalamus,3 weeks,Female,498307_HILICpos_AD_F8_HT.raw 498307_HILICneg_AD_F8_HT.raw 498307_CSHpos_AD_F8_HT.raw 498307_CSHneg_AD_F8_HT.raw 191212alvsa15_1.cdf
+-,AD_M1_HT,Hypothalamus,3 weeks,Male,498307_HILICpos_AD_M1_HT.raw 498307_HILICneg_AD_M1_HT.raw 498307_CSHpos_AD_M1_HT.raw 498307_CSHneg_AD_M1_HT.raw 191211alvsa47_1.cdf
+-,AD_M2_HT,Hypothalamus,3 weeks,Male,498307_HILICpos_AD_M2_HT.raw 498307_HILICneg_AD_M2_HT.raw 498307_CSHpos_AD_M2_HT.raw 498307_CSHneg_AD_M2_HT.raw 191217alvsa03_1.cdf
+-,AD_M3_HT,Hypothalamus,3 weeks,Male,498307_HILICpos_AD_M3_HT.raw 498307_HILICneg_AD_M3_HT.raw 498307_CSHpos_AD_M3_HT.raw 498307_CSHneg_AD_M3_HT.raw 191213alvsa28_1.cdf
+-,AD_M4_HT,Hypothalamus,3 weeks,Male,498307_HILICpos_AD_M4_HT.raw 498307_HILICneg_AD_M4_HT.raw 498307_CSHpos_AD_M4_HT.raw 498307_CSHneg_AD_M4_HT.raw 191216alvsa22_1.cdf
+-,AD_M5_HT,Hypothalamus,3 weeks,Male,498307_HILICpos_AD_M5_HT.raw 498307_HILICneg_AD_M5_HT.raw 498307_CSHpos_AD_M5_HT.raw 498307_CSHneg_AD_M5_HT.raw 191209alvsa17_1.cdf
+-,AD_M6_HT,Hypothalamus,3 weeks,Male,498307_HILICpos_AD_M6_HT.raw 498307_HILICneg_AD_M6_HT.raw 498307_CSHpos_AD_M6_HT.raw 498307_CSHneg_AD_M6_HT.raw 191213alvsa44_2.cdf
+-,AD_M7_HT,Hypothalamus,3 weeks,Male,498307_HILICpos_AD_M7_HT.raw 498307_HILICneg_AD_M7_HT.raw 498307_CSHpos_AD_M7_HT.raw 498307_CSHneg_AD_M7_HT.raw 191209alvsa47_1.cdf
+-,AD_M8_HT,Hypothalamus,3 weeks,Male,498307_HILICpos_AD_M8_HT.raw 498307_HILICneg_AD_M8_HT.raw 498307_CSHpos_AD_M8_HT.raw 498307_CSHneg_AD_M8_HT.raw 191215alvsa41_1.cdf
+-,EA_F1_HT,Hypothalamus,16 weeks,Female,498307_HILICpos_EA_F1_HT.raw 498307_HILICneg_EA_F1_HT.raw 498307_CSHpos_EA_F1_HT.raw 498307_CSHneg_EA_F1_HT.raw 191213alvsa11_1.cdf
+-,EA_F2_HT,Hypothalamus,16 weeks,Female,498307_HILICpos_EA_F2_HT.raw 498307_HILICneg_EA_F2_HT.raw 498307_CSHpos_EA_F2_HT.raw 498307_CSHneg_EA_F2_HT.raw 191216alvsa18_1.cdf
+-,EA_F3_HT,Hypothalamus,16 weeks,Female,498307_HILICpos_EA_F3_HT.raw 498307_HILICneg_EA_F3_HT.raw 498307_CSHpos_EA_F3_HT.raw 498307_CSHneg_EA_F3_HT.raw 191210alvsa20_1.cdf
+-,EA_F4_HT,Hypothalamus,16 weeks,Female,498307_HILICpos_EA_F4_HT.raw 498307_HILICneg_EA_F4_HT.raw 498307_CSHpos_EA_F4_HT.raw 498307_CSHneg_EA_F4_HT.raw 191212alvsa31_1.cdf
+-,EA_F5_HT,Hypothalamus,16 weeks,Female,498307_HILICpos_EA_F5_HT.raw 498307_HILICneg_EA_F5_HT.raw 498307_CSHpos_EA_F5_HT.raw 498307_CSHneg_EA_F5_HT.raw 191213alvsa15_1.cdf
+-,EA_F6_HT,Hypothalamus,16 weeks,Female,498307_HILICpos_EA_F6_HT.raw 498307_HILICneg_EA_F6_HT.raw 498307_CSHpos_EA_F6_HT.raw 498307_CSHneg_EA_F6_HT.raw 191211alvsa49_1.cdf
+-,EA_F7_HT,Hypothalamus,16 weeks,Female,498307_HILICpos_EA_F7_HT.raw 498307_HILICneg_EA_F7_HT.raw 498307_CSHpos_EA_F7_HT.raw 498307_CSHneg_EA_F7_HT.raw 191216alvsa06_1.cdf
+-,EA_F8_HT,Hypothalamus,16 weeks,Female,498307_HILICpos_EA_F8_HT.raw 498307_HILICneg_EA_F8_HT.raw 498307_CSHpos_EA_F8_HT.raw 498307_CSHneg_EA_F8_HT.raw 191211alvsa35_1.cdf
+-,EA_M1_HT,Hypothalamus,16 weeks,Male,498307_HILICpos_EA_M1_HT.raw 498307_HILICneg_EA_M1_HT.raw 498307_CSHpos_EA_M1_HT.raw 498307_CSHneg_EA_M1_HT.raw 191213alvsa18_1.cdf
+-,EA_M2_HT,Hypothalamus,16 weeks,Male,498307_HILICpos_EA_M2_HT.raw 498307_HILICneg_EA_M2_HT.raw 498307_CSHpos_EA_M2_HT.raw 498307_CSHneg_EA_M2_HT.raw 191216alvsa20_1.cdf
+-,EA_M3_HT,Hypothalamus,16 weeks,Male,498307_HILICpos_EA_M3_HT.raw 498307_HILICneg_EA_M3_HT.raw 498307_CSHpos_EA_M3_HT.raw 498307_CSHneg_EA_M3_HT.raw 191209alvsa50_1.cdf
+-,EA_M4_HT,Hypothalamus,16 weeks,Male,498307_HILICpos_EA_M4_HT.raw 498307_HILICneg_EA_M4_HT.raw 498307_CSHpos_EA_M4_HT.raw 498307_CSHneg_EA_M4_HT.raw 191213alvsa05_1.cdf
+-,EA_M5_HT,Hypothalamus,16 weeks,Male,498307_HILICpos_EA_M5_HT.raw 498307_HILICneg_EA_M5_HT.raw 498307_CSHpos_EA_M5_HT.raw 498307_CSHneg_EA_M5_HT.raw 191217alvsa33_2.cdf
+-,EA_M6_HT,Hypothalamus,16 weeks,Male,498307_HILICpos_EA_M6_HT.raw 498307_HILICneg_EA_M6_HT.raw 498307_CSHpos_EA_M6_HT.raw 498307_CSHneg_EA_M6_HT.raw 191214alvsa49_2.cdf
+-,EA_M7_HT,Hypothalamus,16 weeks,Male,498307_HILICpos_EA_M7_HT.raw 498307_HILICneg_EA_M7_HT.raw 498307_CSHpos_EA_M7_HT.raw 498307_CSHneg_EA_M7_HT.raw 191212alvsa43_1.cdf
+-,EA_M8_HT,Hypothalamus,16 weeks,Male,498307_HILICpos_EA_M8_HT.raw 498307_HILICneg_EA_M8_HT.raw 498307_CSHpos_EA_M8_HT.raw 498307_CSHneg_EA_M8_HT.raw 191212alvsa10_1.cdf
+-,LA_F1_HT,Hypothalamus,59 weeks,Female,498307_HILICpos_LA_F1_HT.raw 498307_HILICneg_LA_F1_HT.raw 498307_CSHpos_LA_F1_HT.raw 498307_CSHneg_LA_F1_HT.raw 191216alvsa47_1.cdf
+-,LA_F2_HT,Hypothalamus,59 weeks,Female,498307_HILICpos_LA_F2_HT.raw 498307_HILICneg_LA_F2_HT.raw 498307_CSHpos_LA_F2_HT.raw 498307_CSHneg_LA_F2_HT.raw 191212alvsa08_1.cdf
+-,LA_F3_HT,Hypothalamus,59 weeks,Female,498307_HILICpos_LA_F3_HT.raw 498307_HILICneg_LA_F3_HT.raw 498307_CSHpos_LA_F3_HT.raw 498307_CSHneg_LA_F3_HT.raw 191210alvsa48_1.cdf
+-,LA_F4_HT,Hypothalamus,59 weeks,Female,498307_HILICpos_LA_F4_HT.raw 498307_HILICneg_LA_F4_HT.raw 498307_CSHpos_LA_F4_HT.raw 498307_CSHneg_LA_F4_HT.raw 191215alvsa02_1.cdf
+-,LA_F5_HT,Hypothalamus,59 weeks,Female,498307_HILICpos_LA_F5_HT.raw 498307_HILICneg_LA_F5_HT.raw 498307_CSHpos_LA_F5_HT.raw 498307_CSHneg_LA_F5_HT.raw 191210alvsa26_1.cdf
+-,LA_F6_HT,Hypothalamus,59 weeks,Female,498307_HILICpos_LA_F6_HT.raw 498307_HILICneg_LA_F6_HT.raw 498307_CSHpos_LA_F6_HT.raw 498307_CSHneg_LA_F6_HT.raw 191214alvsa02_2.cdf
+-,LA_F7_HT,Hypothalamus,59 weeks,Female,498307_HILICpos_LA_F7_HT.raw 498307_HILICneg_LA_F7_HT.raw 498307_CSHpos_LA_F7_HT.raw 498307_CSHneg_LA_F7_HT.raw 191214alvsa35_2.cdf
+-,LA_F8_HT,Hypothalamus,59 weeks,Female,498307_HILICpos_LA_F8_HT.raw 498307_HILICneg_LA_F8_HT.raw 498307_CSHpos_LA_F8_HT.raw 498307_CSHneg_LA_F8_HT.raw 191213alvsa08_1.cdf
+-,LA_M1_HT,Hypothalamus,59 weeks,Male,498307_HILICpos_LA_M1_HT.raw 498307_HILICneg_LA_M1_HT.raw 498307_CSHpos_LA_M1_HT.raw 498307_CSHneg_LA_M1_HT.raw 191209alvsa43_1.cdf
+-,LA_M2_HT,Hypothalamus,59 weeks,Male,498307_HILICpos_LA_M2_HT.raw 498307_HILICneg_LA_M2_HT.raw 498307_CSHpos_LA_M2_HT.raw 498307_CSHneg_LA_M2_HT.raw 191213alvsa37_1.cdf
+-,LA_M3_HT,Hypothalamus,59 weeks,Male,498307_HILICpos_LA_M3_HT.raw 498307_HILICneg_LA_M3_HT.raw 498307_CSHpos_LA_M3_HT.raw 498307_CSHneg_LA_M3_HT.raw 191214alvsa30_2.cdf
+-,LA_M4_HT,Hypothalamus,59 weeks,Male,498307_HILICpos_LA_M4_HT.raw 498307_HILICneg_LA_M4_HT.raw 498307_CSHpos_LA_M4_HT.raw 498307_CSHneg_LA_M4_HT.raw 191215alvsa34_1.cdf
+-,LA_M5_HT,Hypothalamus,59 weeks,Male,498307_HILICpos_LA_M5_HT.raw 498307_HILICneg_LA_M5_HT.raw 498307_CSHpos_LA_M5_HT.raw 498307_CSHneg_LA_M5_HT.raw 191217alvsa09_1.cdf
+-,LA_M6_HT,Hypothalamus,59 weeks,Male,498307_HILICpos_LA_M6_HT.raw 498307_HILICneg_LA_M6_HT.raw 498307_CSHpos_LA_M6_HT.raw 498307_CSHneg_LA_M6_HT.raw 191212alvsa14_1.cdf
+-,LA_M7_HT,Hypothalamus,59 weeks,Male,498307_HILICpos_LA_M7_HT.raw 498307_HILICneg_LA_M7_HT.raw 498307_CSHpos_LA_M7_HT.raw 498307_CSHneg_LA_M7_HT.raw 191213alvsa31_1.cdf
+-,LA_M8_HT,Hypothalamus,59 weeks,Male,498307_HILICpos_LA_M8_HT.raw 498307_HILICneg_LA_M8_HT.raw 498307_CSHpos_LA_M8_HT.raw 498307_CSHneg_LA_M8_HT.raw 191216alvsa05_1.cdf
+-,AD_F1_MD,Medulla,3 weeks,Female,498307_HILICpos_AD_F1_MD.raw 498307_HILICneg_AD_F1_MD.raw 498307_CSHpos_AD_F1_MD.raw 498307_CSHneg_AD_F1_MD.raw 191217alvsa01_1.cdf
+-,AD_F2_MD,Medulla,3 weeks,Female,498307_HILICpos_AD_F2_MD.raw 498307_HILICneg_AD_F2_MD.raw 498307_CSHpos_AD_F2_MD.raw 498307_CSHneg_AD_F2_MD.raw 191212alvsa02_1.cdf
+-,AD_F3_MD,Medulla,3 weeks,Female,498307_HILICpos_AD_F3_MD.raw 498307_HILICneg_AD_F3_MD.raw 498307_CSHpos_AD_F3_MD.raw 498307_CSHneg_AD_F3_MD.raw 191212alvsa46_1.cdf
+-,AD_F4_MD,Medulla,3 weeks,Female,498307_HILICpos_AD_F4_MD.raw 498307_HILICneg_AD_F4_MD.raw 498307_CSHpos_AD_F4_MD.raw 498307_CSHneg_AD_F4_MD.raw 191214alvsa23_3.cdf
+-,AD_F5_MD,Medulla,3 weeks,Female,498307_HILICpos_AD_F5_MD.raw 498307_HILICneg_AD_F5_MD.raw 498307_CSHpos_AD_F5_MD.raw 498307_CSHneg_AD_F5_MD.raw 191210alvsa28_1.cdf
+-,AD_F6_MD,Medulla,3 weeks,Female,498307_HILICpos_AD_F6_MD.raw 498307_HILICneg_AD_F6_MD.raw 498307_CSHpos_AD_F6_MD.raw 498307_CSHneg_AD_F6_MD.raw 191217alvsa31_2.cdf
+-,AD_F7_MD,Medulla,3 weeks,Female,498307_HILICpos_AD_F7_MD.raw 498307_HILICneg_AD_F7_MD.raw 498307_CSHpos_AD_F7_MD.raw 498307_CSHneg_AD_F7_MD.raw 191216alvsa11_1.cdf
+-,AD_F8_MD,Medulla,3 weeks,Female,498307_HILICpos_AD_F8_MD.raw 498307_HILICneg_AD_F8_MD.raw 498307_CSHpos_AD_F8_MD.raw 498307_CSHneg_AD_F8_MD.raw 191210alvsa37_1.cdf
+-,AD_M1_MD,Medulla,3 weeks,Male,498307_HILICpos_AD_M1_MD.raw 498307_HILICneg_AD_M1_MD.raw 498307_CSHpos_AD_M1_MD.raw 498307_CSHneg_AD_M1_MD.raw 191212alvsa32_1.cdf
+-,AD_M2_MD,Medulla,3 weeks,Male,498307_HILICpos_AD_M2_MD.raw 498307_HILICneg_AD_M2_MD.raw 498307_CSHpos_AD_M2_MD.raw 498307_CSHneg_AD_M2_MD.raw 191218alvsa18_1.cdf
+-,AD_M3_MD,Medulla,3 weeks,Male,498307_HILICpos_AD_M3_MD.raw 498307_HILICneg_AD_M3_MD.raw 498307_CSHpos_AD_M3_MD.raw 498307_CSHneg_AD_M3_MD.raw 191213alvsa21_1.cdf
+-,AD_M4_MD,Medulla,3 weeks,Male,498307_HILICpos_AD_M4_MD.raw 498307_HILICneg_AD_M4_MD.raw 498307_CSHpos_AD_M4_MD.raw 498307_CSHneg_AD_M4_MD.raw 191213alvsa02_1.cdf
+-,AD_M5_MD,Medulla,3 weeks,Male,498307_HILICpos_AD_M5_MD.raw 498307_HILICneg_AD_M5_MD.raw 498307_CSHpos_AD_M5_MD.raw 498307_CSHneg_AD_M5_MD.raw 191214alvsa47_2.cdf
+-,AD_M6_MD,Medulla,3 weeks,Male,498307_HILICpos_AD_M6_MD.raw 498307_HILICneg_AD_M6_MD.raw 498307_CSHpos_AD_M6_MD.raw 498307_CSHneg_AD_M6_MD.raw 191216alvsa25_1.cdf
+-,AD_M7_MD,Medulla,3 weeks,Male,498307_HILICpos_AD_M7_MD.raw 498307_HILICneg_AD_M7_MD.raw 498307_CSHpos_AD_M7_MD.raw 498307_CSHneg_AD_M7_MD.raw 191217alvsa18_1.cdf
+-,AD_M8_MD,Medulla,3 weeks,Male,498307_HILICpos_AD_M8_MD.raw 498307_HILICneg_AD_M8_MD.raw 498307_CSHpos_AD_M8_MD.raw 498307_CSHneg_AD_M8_MD.raw 191211alvsa39_1.cdf
+-,EA_F1_MD,Medulla,16 weeks,Female,498307_HILICpos_EA_F1_MD.raw 498307_HILICneg_EA_F1_MD.raw 498307_CSHpos_EA_F1_MD.raw 498307_CSHneg_EA_F1_MD_002.raw 191212alvsa48_1.cdf
+-,EA_F2_MD,Medulla,16 weeks,Female,498307_HILICpos_EA_F2_MD.raw 498307_HILICneg_EA_F2_MD.raw 498307_CSHpos_EA_F2_MD.raw 498307_CSHneg_EA_F2_MD.raw 191215alvsa07_1.cdf
+-,EA_F3_MD,Medulla,16 weeks,Female,498307_HILICpos_EA_F3_MD.raw 498307_HILICneg_EA_F3_MD.raw 498307_CSHpos_EA_F3_MD.raw 498307_CSHneg_EA_F3_MD_BU.raw 191211alvsa36_1.cdf
+-,EA_F4_MD,Medulla,16 weeks,Female,498307_HILICpos_EA_F4_MD.raw 498307_HILICneg_EA_F4_MD.raw 498307_CSHpos_EA_F4_MD.raw 498307_CSHneg_EA_F4_MD_002.raw 191214alvsa10_2.cdf
+-,EA_F5_MD,Medulla,16 weeks,Female,498307_HILICpos_EA_F5_MD.raw 498307_HILICneg_EA_F5_MD.raw 498307_CSHpos_EA_F5_MD.raw 498307_CSHneg_EA_F5_MD.raw 191211alvsa08_1.cdf
+-,EA_F6_MD,Medulla,16 weeks,Female,498307_HILICpos_EA_F6_MD.raw 498307_HILICneg_EA_F6_MD.raw 498307_CSHpos_EA_F6_MD.raw 498307_CSHneg_EA_F6_MD_002.raw 191216alvsa48_1.cdf
+-,EA_F7_MD,Medulla,16 weeks,Female,498307_HILICpos_EA_F7_MD.raw 498307_HILICneg_EA_F7_MD.raw 498307_CSHpos_EA_F7_MD.raw 498307_CSHneg_EA_F7_MD.raw 191214alvsa44_2.cdf
+-,EA_F8_MD,Medulla,16 weeks,Female,498307_HILICpos_EA_F8_MD.raw 498307_HILICneg_EA_F8_MD.raw 498307_CSHpos_EA_F8_MD_002.raw 498307_CSHneg_EA_F8_MD_002_191224152823.raw 191216alvsa44_1.cdf
+-,EA_M1_MD,Medulla,16 weeks,Male,498307_HILICpos_EA_M1_MD.raw 498307_HILICneg_EA_M1_MD.raw 498307_CSHpos_EA_M1_MD.raw 498307_CSHneg_EA_M1_MD.raw 191216alvsa16_1.cdf
+-,EA_M2_MD,Medulla,16 weeks,Male,498307_HILICpos_EA_M2_MD.raw 498307_HILICneg_EA_M2_MD.raw 498307_CSHpos_EA_M2_MD.raw 498307_CSHneg_EA_M2_MD.raw 191212alvsa45_1.cdf
+-,EA_M3_MD,Medulla,16 weeks,Male,498307_HILICpos_EA_M3_MD.raw 498307_HILICneg_EA_M3_MD.raw 498307_CSHpos_EA_M3_MD.raw 498307_CSHneg_EA_M3_MD.raw 191217alvsa19_1.cdf
+-,EA_M4_MD,Medulla,16 weeks,Male,498307_HILICpos_EA_M4_MD.raw 498307_HILICneg_EA_M4_MD.raw 498307_CSHpos_EA_M4_MD.raw 498307_CSHneg_EA_M4_MD.raw 191215alvsa44_1.cdf
+-,EA_M5_MD,Medulla,16 weeks,Male,498307_HILICpos_EA_M5_MD.raw 498307_HILICneg_EA_M5_MD.raw 498307_CSHpos_EA_M5_MD_02.raw 498307_CSHneg_EA_M5_MD.raw 191215alvsa04_1.cdf
+-,EA_M6_MD,Medulla,16 weeks,Male,498307_HILICpos_EA_M6_MD.raw 498307_HILICneg_EA_M6_MD.raw 498307_CSHpos_EA_M6_MD.raw 498307_CSHneg_EA_M6_MD.raw 191209alvsa19_1.cdf
+-,EA_M7_MD,Medulla,16 weeks,Male,498307_HILICpos_EA_M7_MD.raw 498307_HILICneg_EA_M7_MD.raw 498307_CSHpos_EA_M7_MD.raw 498307_CSHneg_EA_M7_MD_002.raw 191211alvsa43_1.cdf
+-,EA_M8_MD,Medulla,16 weeks,Male,498307_HILICpos_EA_M8_MD.raw 498307_HILICneg_EA_M8_MD.raw 498307_CSHpos_EA_M8_MD.raw 498307_CSHneg_EA_M8_MD.raw 191214alvsa29_2.cdf
+-,LA_F1_MD,Medulla,59 weeks,Female,498307_HILICpos_LA_F1_MD.raw 498307_HILICneg_LA_F1_MD.raw 498307_CSHpos_LA_F1_MD.raw 498307_CSHneg_LA_F1_MD.raw 191218alvsa07_1.cdf
+-,LA_F2_MD,Medulla,59 weeks,Female,498307_HILICpos_LA_F2_MD.raw 498307_HILICneg_LA_F2_MD.raw 498307_CSHpos_LA_F2_MD.raw 498307_CSHneg_LA_F2_MD.raw 191215alvsa03_1.cdf
+-,LA_F3_MD,Medulla,59 weeks,Female,498307_HILICpos_LA_F3_MD.raw 498307_HILICneg_LA_F3_MD.raw 498307_CSHpos_LA_F3_MD.raw 498307_CSHneg_LA_F3_MD.raw 191217alvsa07_1.cdf
+-,LA_F4_MD,Medulla,59 weeks,Female,498307_HILICpos_LA_F4_MD.raw 498307_HILICneg_LA_F4_MD.raw 498307_CSHpos_LA_F4_MD.raw 498307_CSHneg_LA_F4_MD.raw 191215alvsa05_1.cdf
+-,LA_F5_MD,Medulla,59 weeks,Female,498307_HILICpos_LA_F5_MD.raw 498307_HILICneg_LA_F5_MD.raw 498307_CSHpos_LA_F5_MD.raw 498307_CSHneg_LA_F5_MD.raw 191213alvsa23_1.cdf
+-,LA_F6_MD,Medulla,59 weeks,Female,498307_HILICpos_LA_F6_MD.raw 498307_HILICneg_LA_F6_MD.raw 498307_CSHpos_LA_F6_MD.raw 498307_CSHneg_LA_F6_MD.raw 191210alvsa15_1.cdf
+-,LA_F7_MD,Medulla,59 weeks,Female,498307_HILICpos_LA_F7_MD.raw 498307_HILICneg_LA_F7_MD.raw 498307_CSHpos_LA_F7_MD.raw 498307_CSHneg_LA_F7_MD.raw 191214alvsa27_2.cdf
+-,LA_F8_MD,Medulla,59 weeks,Female,498307_HILICpos_LA_F8_MD.raw 498307_HILICneg_LA_F8_MD.raw 498307_CSHpos_LA_F8_MD.raw 498307_CSHneg_LA_F8_MD.raw 191215alvsa17_1.cdf
+-,LA_M1_MD,Medulla,59 weeks,Male,498307_HILICpos_LA_M1_MD.raw 498307_HILICneg_LA_M1_MD.raw 498307_CSHpos_LA_M1_MD.raw 498307_CSHneg_LA_M1_MD.raw 191213alvsa40_1.cdf
+-,LA_M2_MD,Medulla,59 weeks,Male,498307_HILICpos_LA_M2_MD.raw 498307_HILICneg_LA_M2_MD.raw 498307_CSHpos_LA_M2_MD.raw 498307_CSHneg_LA_M2_MD.raw 191217alvsa27_2.cdf
+-,LA_M3_MD,Medulla,59 weeks,Male,498307_HILICpos_LA_M3_MD.raw 498307_HILICneg_LA_M3_MD.raw 498307_CSHpos_LA_M3_MD.raw 498307_CSHneg_LA_M3_MD.raw 191213alvsa35_1.cdf
+-,LA_M4_MD,Medulla,59 weeks,Male,498307_HILICpos_LA_M4_MD.raw 498307_HILICneg_LA_M4_MD.raw 498307_CSHpos_LA_M4_MD.raw 498307_CSHneg_LA_M4_MD.raw 191213alvsa13_1.cdf
+-,LA_M5_MD,Medulla,59 weeks,Male,498307_HILICpos_LA_M5_MD.raw 498307_HILICneg_LA_M5_MD.raw 498307_CSHpos_LA_M5_MD_02.raw 498307_CSHneg_LA_M5_MD.raw 191215alvsa33_2.cdf
+-,LA_M6_MD,Medulla,59 weeks,Male,498307_HILICpos_LA_M6_MD.raw 498307_HILICneg_LA_M6_MD.raw 498307_CSHpos_LA_M6_MD.raw 498307_CSHneg_LA_M6_MD.raw 191214alvsa45_2.cdf
+-,LA_M7_MD,Medulla,59 weeks,Male,498307_HILICpos_LA_M7_MD.raw 498307_HILICneg_LA_M7_MD.raw 498307_CSHpos_LA_M7_MD.raw 498307_CSHneg_LA_M7_MD_BU_003.raw 191217alvsa26_2.cdf
+-,LA_M8_MD,Medulla,59 weeks,Male,498307_HILICpos_LA_M8_MD.raw 498307_HILICneg_LA_M8_MD.raw 498307_CSHpos_LA_M8_MD.raw 498307_CSHneg_LA_M8_MD.raw 191211alvsa26_1.cdf
+-,AD_F1_MB,Midbrain,3 weeks,Female,498307_HILICpos_AD_F1_MB.raw 498307_HILICneg_AD_F1_MB.raw 498307_CSHpos_AD_F1_MB.raw 498307_CSHneg_AD_F1_MB.raw 191209alvsa10_1.cdf
+-,AD_F2_MB,Midbrain,3 weeks,Female,498307_HILICpos_AD_F2_MB.raw 498307_HILICneg_AD_F2_MB.raw 498307_CSHpos_AD_F2_MB.raw 498307_CSHneg_AD_F2_MB.raw 191216alvsa35_1.cdf
+-,AD_F3_MB,Midbrain,3 weeks,Female,498307_HILICpos_AD_F3_MB.raw 498307_HILICneg_AD_F3_MB.raw 498307_CSHpos_AD_F3_MB.raw 498307_CSHneg_AD_F3_MB.raw 191214alvsa25_2.cdf
+-,AD_F4_MB,Midbrain,3 weeks,Female,498307_HILICpos_AD_F4_MB.raw 498307_HILICneg_AD_F4_MB.raw 498307_CSHpos_AD_F4_MB.raw 498307_CSHneg_AD_F4_MB.raw 191210alvsa31_1.cdf
+-,AD_F5_MB,Midbrain,3 weeks,Female,498307_HILICpos_AD_F5_MB.raw 498307_HILICneg_AD_F5_MB.raw 498307_CSHpos_AD_F5_MB.raw 498307_CSHneg_AD_F5_MB.raw 191217alvsa38_1.cdf
+-,AD_F6_MB,Midbrain,3 weeks,Female,498307_HILICpos_AD_F6_MB.raw 498307_HILICneg_AD_F6_MB.raw 498307_CSHpos_AD_F6_MB.raw 498307_CSHneg_AD_F6_MB.raw 191213alvsa04_1.cdf
+-,AD_F7_MB,Midbrain,3 weeks,Female,498307_HILICpos_AD_F7_MB.raw 498307_HILICneg_AD_F7_MB.raw 498307_CSHpos_AD_F7_MB.raw 498307_CSHneg_AD_F7_MB.raw 191217alvsa29_2.cdf
+-,AD_F8_MB,Midbrain,3 weeks,Female,498307_HILICpos_AD_F8_MB.raw 498307_HILICneg_AD_F8_MB.raw 498307_CSHpos_AD_F8_MB.raw 498307_CSHneg_AD_F8_MB.raw 191210alvsa46_1.cdf
+-,AD_M1_MB,Midbrain,3 weeks,Male,498307_HILICpos_AD_M1_MB.raw 498307_HILICneg_AD_M1_MB.raw 498307_CSHpos_AD_M1_MB.raw 498307_CSHneg_AD_M1_MB.raw 191211alvsa41_1.cdf
+-,AD_M2_MB,Midbrain,3 weeks,Male,498307_HILICpos_AD_M2_MB.raw 498307_HILICneg_AD_M2_MB.raw 498307_CSHpos_AD_M2_MB.raw 498307_CSHneg_AD_M2_MB.raw 191212alvsa12_1.cdf
+-,AD_M3_MB,Midbrain,3 weeks,Male,498307_HILICpos_AD_M3_MB.raw 498307_HILICneg_AD_M3_MB.raw 498307_CSHpos_AD_M3_MB.raw 498307_CSHneg_AD_M3_MB.raw 191209alvsa42_1.cdf
+-,AD_M4_MB,Midbrain,3 weeks,Male,498307_HILICpos_AD_M4_MB.raw 498307_HILICneg_AD_M4_MB.raw 498307_CSHpos_AD_M4_MB.raw 498307_CSHneg_AD_M4_MB.raw 191218alvsa12_1.cdf
+-,AD_M5_MB,Midbrain,3 weeks,Male,498307_HILICpos_AD_M5_MB.raw 498307_HILICneg_AD_M5_MB.raw 498307_CSHpos_AD_M5_MB.raw 498307_CSHneg_AD_M5_MB.raw 191209alvsa49_1.cdf
+-,AD_M6_MB,Midbrain,3 weeks,Male,498307_HILICpos_AD_M6_MB.raw 498307_HILICneg_AD_M6_MB.raw 498307_CSHpos_AD_M6_MB.raw 498307_CSHneg_AD_M6_MB.raw 191217alvsa47_1.cdf
+-,AD_M7_MB,Midbrain,3 weeks,Male,498307_HILICpos_AD_M7_MB.raw 498307_HILICneg_AD_M7_MB.raw 498307_CSHpos_AD_M7_MB.raw 498307_CSHneg_AD_M7_MB.raw 191210alvsa27_1.cdf
+-,AD_M8_MB,Midbrain,3 weeks,Male,498307_HILICpos_AD_M8_MB.raw 498307_HILICneg_AD_M8_MB.raw 498307_CSHpos_AD_M8_MB.raw 498307_CSHneg_AD_M8_MB.raw 191218alvsa02_1.cdf
+-,EA_F1_MB,Midbrain,16 weeks,Female,498307_HILICpos_EA_F1_MB.raw 498307_HILICneg_EA_F1_MB.raw 498307_CSHpos_EA_F1_MB.raw 498307_CSHneg_EA_F1_MB.raw 191217alvsa48_1.cdf
+-,EA_F2_MB,Midbrain,16 weeks,Female,498307_HILICpos_EA_F2_MB.raw 498307_HILICneg_EA_F2_MB.raw 498307_CSHpos_EA_F2_MB.raw 498307_CSHneg_EA_F2_MB.raw 191212alvsa07_1.cdf
+-,EA_F3_MB,Midbrain,16 weeks,Female,498307_HILICpos_EA_F3_MB.raw 498307_HILICneg_EA_F3_MB.raw 498307_CSHpos_EA_F3_MB.raw 498307_CSHneg_EA_F3_MB.raw 191215alvsa46_1.cdf
+-,EA_F4_MB,Midbrain,16 weeks,Female,498307_HILICpos_EA_F4_MB.raw 498307_HILICneg_EA_F4_MB.raw 498307_CSHpos_EA_F4_MB.raw 498307_CSHneg_EA_F4_MB.raw 191215alvsa20_1.cdf
+-,EA_F5_MB,Midbrain,16 weeks,Female,498307_HILICpos_EA_F5_MB.raw 498307_HILICneg_EA_F5_MB.raw 498307_CSHpos_EA_F5_MB.raw 498307_CSHneg_EA_F5_MB.raw 191215alvsa29_1.cdf
+-,EA_F6_MB,Midbrain,16 weeks,Female,498307_HILICpos_EA_F6_MB.raw 498307_HILICneg_EA_F6_MB.raw 498307_CSHpos_EA_F6_MB.raw 498307_CSHneg_EA_F6_MB.raw 191218alvsa05_1.cdf
+-,EA_F7_MB,Midbrain,16 weeks,Female,498307_HILICpos_EA_F7_MB.raw 498307_HILICneg_EA_F7_MB.raw 498307_CSHpos_EA_F7_MB.raw 498307_CSHneg_EA_F7_MB.raw 191210alvsa25_1.cdf
+-,EA_F8_MB,Midbrain,16 weeks,Female,498307_HILICpos_EA_F8_MB.raw 498307_HILICneg_EA_F8_MB.raw 498307_CSHpos_EA_F8_MB.raw 498307_CSHneg_EA_F8_MB.raw 191210alvsa11_1.cdf
+-,EA_M1_MB,Midbrain,16 weeks,Male,498307_HILICpos_EA_M1_MB.raw 498307_HILICneg_EA_M1_MB.raw 498307_CSHpos_EA_M1_MB.raw 498307_CSHneg_EA_M1_MB.raw 191215alvsa23_1.cdf
+-,EA_M2_MB,Midbrain,16 weeks,Male,498307_HILICpos_EA_M2_MB.raw 498307_HILICneg_EA_M2_MB.raw 498307_CSHpos_EA_M2_MB.raw 498307_CSHneg_EA_M2_MB.raw 191216alvsa01_1.cdf
+-,EA_M3_MB,Midbrain,16 weeks,Male,498307_HILICpos_EA_M3_MB.raw 498307_HILICneg_EA_M3_MB.raw 498307_CSHpos_EA_M3_MB.raw 498307_CSHneg_EA_M3_MB.raw 191213alvsa07_1.cdf
+-,EA_M4_MB,Midbrain,16 weeks,Male,498307_HILICpos_EA_M4_MB.raw 498307_HILICneg_EA_M4_MB.raw 498307_CSHpos_EA_M4_MB.raw 498307_CSHneg_EA_M4_MB.raw 191218alvsa20_1.cdf
+-,EA_M5_MB,Midbrain,16 weeks,Male,498307_HILICpos_EA_M5_MB.raw 498307_HILICneg_EA_M5_MB.raw 498307_CSHpos_EA_M5_MB.raw 498307_CSHneg_EA_M5_MB.raw 191218alvsa25_1.cdf
+-,EA_M6_MB,Midbrain,16 weeks,Male,498307_HILICpos_EA_M6_MB.raw 498307_HILICneg_EA_M6_MB.raw 498307_CSHpos_EA_M6_MB.raw 498307_CSHneg_EA_M6_MB.raw 191213alvsa26_1.cdf
+-,EA_M7_MB,Midbrain,16 weeks,Male,498307_HILICpos_EA_M7_MB.raw 498307_HILICneg_EA_M7_MB.raw 498307_CSHpos_EA_M7_MB.raw 498307_CSHneg_EA_M7_MB.raw 191215alvsa25_1.cdf
+-,EA_M8_MB,Midbrain,16 weeks,Male,498307_HILICpos_EA_M8_MB.raw 498307_HILICneg_EA_M8_MB.raw 498307_CSHpos_EA_M8_MB.raw 498307_CSHneg_EA_M8_MB.raw 191217alvsa41_1.cdf
+-,LA_F1_MB,Midbrain,59 weeks,Female,498307_HILICpos_LA_F1_MB.raw 498307_HILICneg_LA_F1_MB.raw 498307_CSHpos_LA_F1_MB.raw 498307_CSHneg_LA_F1_MB.raw 191211alvsa40_1.cdf
+-,LA_F2_MB,Midbrain,59 weeks,Female,498307_HILICpos_LA_F2_MB.raw 498307_HILICneg_LA_F2_MB.raw 498307_CSHpos_LA_F2_MB.raw 498307_CSHneg_LA_F2_MB.raw 191218alvsa19_1.cdf
+-,LA_F3_MB,Midbrain,59 weeks,Female,498307_HILICpos_LA_F3_MB.raw 498307_HILICneg_LA_F3_MB.raw 498307_CSHpos_LA_F3_MB.raw 498307_CSHneg_LA_F3_MB.raw 191212alvsa47_1.cdf
+-,LA_F4_MB,Midbrain,59 weeks,Female,498307_HILICpos_LA_F4_MB.raw 498307_HILICneg_LA_F4_MB.raw 498307_CSHpos_LA_F4_MB.raw 498307_CSHneg_LA_F4_MB.raw 191216alvsa21_1.cdf
+-,LA_F5_MB,Midbrain,59 weeks,Female,498307_HILICpos_LA_F5_MB.raw 498307_HILICneg_LA_F5_MB.raw 498307_CSHpos_LA_F5_MB.raw 498307_CSHneg_LA_F5_MB.raw 191216alvsa14_1.cdf
+-,LA_F6_MB,Midbrain,59 weeks,Female,498307_HILICpos_LA_F6_MB.raw 498307_HILICneg_LA_F6_MB.raw 498307_CSHpos_LA_F6_MB.raw 498307_CSHneg_LA_F6_MB.raw 191212alvsa28_1.cdf
+-,LA_F7_MB,Midbrain,59 weeks,Female,498307_HILICpos_LA_F7_MB.raw 498307_HILICneg_LA_F7_MB.raw 498307_CSHpos_LA_F7_MB.raw 498307_CSHneg_LA_F7_MB.raw 191213alvsa43_2.cdf
+-,LA_F8_MB,Midbrain,59 weeks,Female,498307_HILICpos_LA_F8_MB.raw 498307_HILICneg_LA_F8_MB.raw 498307_CSHpos_LA_F8_MB.raw 498307_CSHneg_LA_F8_MB.raw 191212alvsa37_1.cdf
+-,LA_M1_MB,Midbrain,59 weeks,Male,498307_HILICpos_LA_M1_MB.raw 498307_HILICneg_LA_M1_MB.raw 498307_CSHpos_LA_M1_MB.raw 498307_CSHneg_LA_M1_MB.raw 191211alvsa30_1.cdf
+-,LA_M2_MB,Midbrain,59 weeks,Male,498307_HILICpos_LA_M2_MB.raw 498307_HILICneg_LA_M2_MB.raw 498307_CSHpos_LA_M2_MB.raw 498307_CSHneg_LA_M2_MB.raw 191210alvsa30_1.cdf
+-,LA_M3_MB,Midbrain,59 weeks,Male,498307_HILICpos_LA_M3_MB.raw 498307_HILICneg_LA_M3_MB.raw 498307_CSHpos_LA_M3_MB.raw 498307_CSHneg_LA_M3_MB.raw 191210alvsa36_1.cdf
+-,LA_M4_MB,Midbrain,59 weeks,Male,498307_HILICpos_LA_M4_MB.raw 498307_HILICneg_LA_M4_MB.raw 498307_CSHpos_LA_M4_MB.raw 498307_CSHneg_LA_M4_MB.raw 191215alvsa22_1.cdf
+-,LA_M5_MB,Midbrain,59 weeks,Male,498307_HILICpos_LA_M5_MB.raw 498307_HILICneg_LA_M5_MB.raw 498307_CSHpos_LA_M5_MB.raw 498307_CSHneg_LA_M5_MB.raw 191216alvsa15_1.cdf
+-,LA_M6_MB,Midbrain,59 weeks,Male,498307_HILICpos_LA_M6_MB.raw 498307_HILICneg_LA_M6_MB.raw 498307_CSHpos_LA_M6_MB.raw 498307_CSHneg_LA_M6_MB.raw 191211alvsa14_1.cdf
+-,LA_M7_MB,Midbrain,59 weeks,Male,498307_HILICpos_LA_M7_MB.raw 498307_HILICneg_LA_M7_MB.raw 498307_CSHpos_LA_M7_MB.raw 498307_CSHneg_LA_M7_MB.raw 191216alvsa03_1.cdf
+-,LA_M8_MB,Midbrain,59 weeks,Male,498307_HILICpos_LA_M8_MB.raw 498307_HILICneg_LA_M8_MB.raw 498307_CSHpos_LA_M8_MB.raw 498307_CSHneg_LA_M8_MB.raw 191210alvsa23_1.cdf
+-,AD_F1_OB,Olfactory bulb,3 weeks,Female,498307_HILICpos_AD_F1_OB.raw 498307_HILICneg_AD_F1_OB.raw 498307_CSHpos_AD_F1_OB.raw 498307_CSHneg_AD_F1_OB.raw 191215alvsa24_1.cdf
+-,AD_F2_OB,Olfactory bulb,3 weeks,Female,498307_HILICpos_AD_F2_OB.raw 498307_HILICneg_AD_F2_OB.raw 498307_CSHpos_AD_F2_OB.raw 498307_CSHneg_AD_F2_OB.raw 191209alvsa05_1.cdf
+-,AD_F3_OB,Olfactory bulb,3 weeks,Female,498307_HILICpos_AD_F3_OB.raw 498307_HILICneg_AD_F3_OB.raw 498307_CSHpos_AD_F3_OB.raw 498307_CSHneg_AD_F3_OB.raw 191216alvsa12_1.cdf
+-,AD_F4_OB,Olfactory bulb,3 weeks,Female,498307_HILICpos_AD_F4_OB.raw 498307_HILICneg_AD_F4_OB.raw 498307_CSHpos_AD_F4_OB.raw 498307_CSHneg_AD_F4_OB.raw 191210alvsa35_1.cdf
+-,AD_F5_OB,Olfactory bulb,3 weeks,Female,498307_HILICpos_AD_F5_OB.raw 498307_HILICneg_AD_F5_OB.raw 498307_CSHpos_AD_F5_OB.raw 498307_CSHneg_AD_F5_OB.raw 191212alvsa19_1.cdf
+-,AD_F6_OB,Olfactory bulb,3 weeks,Female,498307_HILICpos_AD_F6_OB.raw 498307_HILICneg_AD_F6_OB.raw 498307_CSHpos_AD_F6_OB.raw 498307_CSHneg_AD_F6_OB.raw 191211alvsa16_1.cdf
+-,AD_F7_OB,Olfactory bulb,3 weeks,Female,498307_HILICpos_AD_F7_OB.raw 498307_HILICneg_AD_F7_OB.raw 498307_CSHpos_AD_F7_OB.raw 498307_CSHneg_AD_F7_OB.raw 191211alvsa28_1.cdf
+-,AD_F8_OB,Olfactory bulb,3 weeks,Female,498307_HILICpos_AD_F8_OB.raw 498307_HILICneg_AD_F8_OB.raw 498307_CSHpos_AD_F8_OB.raw 498307_CSHneg_AD_F8_OB.raw 191213alvsa25_1.cdf
+-,AD_M1_OB,Olfactory bulb,3 weeks,Male,498307_HILICpos_AD_M1_OB.raw 498307_HILICneg_AD_M1_OB.raw 498307_CSHpos_AD_M1_OB.raw 498307_CSHneg_AD_M1_OB.raw 191216alvsa46_1.cdf
+-,AD_M2_OB,Olfactory bulb,3 weeks,Male,498307_HILICpos_AD_M2_OB.raw 498307_HILICneg_AD_M2_OB.raw 498307_CSHpos_AD_M2_OB.raw 498307_CSHneg_AD_M2_OB.raw 191209alvsa23_1.cdf
+-,AD_M3_OB,Olfactory bulb,3 weeks,Male,498307_HILICpos_AD_M3_OB.raw 498307_HILICneg_AD_M3_OB.raw 498307_CSHpos_AD_M3_OB.raw 498307_CSHneg_AD_M3_OB.raw 191209alvsa26_1.cdf
+-,AD_M4_OB,Olfactory bulb,3 weeks,Male,498307_HILICpos_AD_M4_OB.raw 498307_HILICneg_AD_M4_OB.raw 498307_CSHpos_AD_M4_OB.raw 498307_CSHneg_AD_M4_OB.raw 191216alvsa42_1.cdf
+-,AD_M5_OB,Olfactory bulb,3 weeks,Male,498307_HILICpos_AD_M5_OB.raw 498307_HILICneg_AD_M5_OB.raw 498307_CSHpos_AD_M5_OB.raw 498307_CSHneg_AD_M5_OB.raw 191215alvsa36_1.cdf
+-,AD_M6_OB,Olfactory bulb,3 weeks,Male,498307_HILICpos_AD_M6_OB.raw 498307_HILICneg_AD_M6_OB.raw 498307_CSHpos_AD_M6_OB.raw 498307_CSHneg_AD_M6_OB.raw 191214alvsa21_2.cdf
+-,AD_M7_OB,Olfactory bulb,3 weeks,Male,498307_HILICpos_AD_M7_OB.raw 498307_HILICneg_AD_M7_OB.raw 498307_CSHpos_AD_M7_OB.raw 498307_CSHneg_AD_M7_OB.raw 191213alvsa09_1.cdf
+-,AD_M8_OB,Olfactory bulb,3 weeks,Male,498307_HILICpos_AD_M8_OB.raw 498307_HILICneg_AD_M8_OB.raw 498307_CSHpos_AD_M8_OB.raw 498307_CSHneg_AD_M8_OB.raw 191215alvsa31_1.cdf
+-,EA_F1_OB,Olfactory bulb,16 weeks,Female,498307_HILICpos_EA_F1_OB.raw 498307_HILICneg_EA_F1_OB.raw 498307_CSHpos_EA_F1_OB.raw 498307_CSHneg_EA_F1_OB.raw 191213alvsa20_1.cdf
+-,EA_F2_OB,Olfactory bulb,16 weeks,Female,498307_HILICpos_EA_F2_OB.raw 498307_HILICneg_EA_F2_OB.raw 498307_CSHpos_EA_F2_OB.raw 498307_CSHneg_EA_F2_OB.raw 191214alvsa26_2.cdf
+-,EA_F3_OB,Olfactory bulb,16 weeks,Female,498307_HILICpos_EA_F3_OB.raw 498307_HILICneg_EA_F3_OB.raw 498307_CSHpos_EA_F3_OB.raw 498307_CSHneg_EA_F3_OB.raw 191216alvsa02_1.cdf
+-,EA_F4_OB,Olfactory bulb,16 weeks,Female,498307_HILICpos_EA_F4_OB.raw 498307_HILICneg_EA_F4_OB.raw 498307_CSHpos_EA_F4_OB.raw 498307_CSHneg_EA_F4_OB.raw 191213alvsa12_1.cdf
+-,EA_F5_OB,Olfactory bulb,16 weeks,Female,498307_HILICpos_EA_F5_OB.raw 498307_HILICneg_EA_F5_OB.raw 498307_CSHpos_EA_F5_OB.raw 498307_CSHneg_EA_F5_OB.raw 191216alvsa07_1.cdf
+-,EA_F6_OB,Olfactory bulb,16 weeks,Female,498307_HILICpos_EA_F6_OB.raw 498307_HILICneg_EA_F6_OB.raw 498307_CSHpos_EA_F6_OB.raw 498307_CSHneg_EA_F6_OB.raw 191215alvsa47_1.cdf
+-,EA_F7_OB,Olfactory bulb,16 weeks,Female,498307_HILICpos_EA_F7_OB.raw 498307_HILICneg_EA_F7_OB.raw 498307_CSHpos_EA_F7_OB.raw 498307_CSHneg_EA_F7_OB.raw 191209alvsa41_1.cdf
+-,EA_F8_OB,Olfactory bulb,16 weeks,Female,498307_HILICpos_EA_F8_OB.raw 498307_HILICneg_EA_F8_OB.raw 498307_CSHpos_EA_F8_OB.raw 498307_CSHneg_EA_F8_OB.raw 191216alvsa43_1.cdf
+-,EA_M1_OB,Olfactory bulb,16 weeks,Male,498307_HILICpos_EA_M1_OB.raw 498307_HILICneg_EA_M1_OB.raw 498307_CSHpos_EA_M1_OB.raw 498307_CSHneg_EA_M1_OB.raw 191217alvsa34_2.cdf
+-,EA_M2_OB,Olfactory bulb,16 weeks,Male,498307_HILICpos_EA_M2_OB.raw 498307_HILICneg_EA_M2_OB.raw 498307_CSHpos_EA_M2_OB.raw 498307_CSHneg_EA_M2_OB.raw 191212alvsa39_1.cdf
+-,EA_M3_OB,Olfactory bulb,16 weeks,Male,498307_HILICpos_EA_M3_OB.raw 498307_HILICneg_EA_M3_OB.raw 498307_CSHpos_EA_M3_OB.raw 498307_CSHneg_EA_M3_OB.raw 191216alvsa24_1.cdf
+-,EA_M4_OB,Olfactory bulb,16 weeks,Male,498307_HILICpos_EA_M4_OB.raw 498307_HILICneg_EA_M4_OB.raw 498307_CSHpos_EA_M4_OB.raw 498307_CSHneg_EA_M4_OB.raw 191209alvsa03_1.cdf
+-,EA_M5_OB,Olfactory bulb,16 weeks,Male,498307_HILICpos_EA_M5_OB.raw 498307_HILICneg_EA_M5_OB.raw 498307_CSHpos_EA_M5_OB.raw 498307_CSHneg_EA_M5_OB.raw 191212alvsa36_1.cdf
+-,EA_M6_OB,Olfactory bulb,16 weeks,Male,498307_HILICpos_EA_M6_OB.raw 498307_HILICneg_EA_M6_OB.raw 498307_CSHpos_EA_M6_OB.raw 498307_CSHneg_EA_M6_OB.raw 191210alvsa17_1.cdf
+-,EA_M7_OB,Olfactory bulb,16 weeks,Male,498307_HILICpos_EA_M7_OB.raw 498307_HILICneg_EA_M7_OB.raw 498307_CSHpos_EA_M7_OB.raw 498307_CSHneg_EA_M7_OB.raw 191216alvsa33_1.cdf
+-,EA_M8_OB,Olfactory bulb,16 weeks,Male,498307_HILICpos_EA_M8_OB.raw 498307_HILICneg_EA_M8_OB.raw 498307_CSHpos_EA_M8_OB.raw 498307_CSHneg_EA_M8_OB.raw 191214alvsa48_2.cdf
+-,LA_F1_OB,Olfactory bulb,59 weeks,Female,498307_HILICpos_LA_F1_OB.raw 498307_HILICneg_LA_F1_OB.raw 498307_CSHpos_LA_F1_OB.raw 498307_CSHneg_LA_F1_OB.raw 191215alvsa18_1.cdf
+-,LA_F2_OB,Olfactory bulb,59 weeks,Female,498307_HILICpos_LA_F2_OB.raw 498307_HILICneg_LA_F2_OB.raw 498307_CSHpos_LA_F2_OB.raw 498307_CSHneg_LA_F2_OB.raw 191210alvsa41_1.cdf
+-,LA_F3_OB,Olfactory bulb,59 weeks,Female,498307_HILICpos_LA_F3_OB.raw 498307_HILICneg_LA_F3_OB.raw 498307_CSHpos_LA_F3_OB.raw 498307_CSHneg_LA_F3_OB.raw 191209alvsa46_1.cdf
+-,LA_F4_OB,Olfactory bulb,59 weeks,Female,498307_HILICpos_LA_F4_OB.raw 498307_HILICneg_LA_F4_OB.raw 498307_CSHpos_LA_F4_OB.raw 498307_CSHneg_LA_F4_OB.raw 191217alvsa30_2.cdf
+-,LA_F5_OB,Olfactory bulb,59 weeks,Female,498307_HILICpos_LA_F5_OB.raw 498307_HILICneg_LA_F5_OB.raw 498307_CSHpos_LA_F5_OB.raw 498307_CSHneg_LA_F5_OB.raw 191213alvsa48_2.cdf
+-,LA_F6_OB,Olfactory bulb,59 weeks,Female,498307_HILICpos_LA_F6_OB.raw 498307_HILICneg_LA_F6_OB.raw 498307_CSHpos_LA_F6_OB.raw 498307_CSHneg_LA_F6_OB.raw 191211alvsa06_1.cdf
+-,LA_F7_OB,Olfactory bulb,59 weeks,Female,498307_HILICpos_LA_F7_OB.raw 498307_HILICneg_LA_F7_OB.raw 498307_CSHpos_LA_F7_OB.raw 498307_CSHneg_LA_F7_OB.raw 191214alvsa11_2.cdf
+-,LA_F8_OB,Olfactory bulb,59 weeks,Female,498307_HILICpos_LA_F8_OB.raw 498307_HILICneg_LA_F8_OB.raw 498307_CSHpos_LA_F8_OB.raw 498307_CSHneg_LA_F8_OB.raw 191213alvsa19_1.cdf
+-,LA_M1_OB,Olfactory bulb,59 weeks,Male,498307_HILICpos_LA_M1_OB.raw 498307_HILICneg_LA_M1_OB.raw 498307_CSHpos_LA_M1_OB.raw 498307_CSHneg_LA_M1_OB.raw 191214alvsa18_2.cdf
+-,LA_M2_OB,Olfactory bulb,59 weeks,Male,498307_HILICpos_LA_M2_OB.raw 498307_HILICneg_LA_M2_OB.raw 498307_CSHpos_LA_M2_OB.raw 498307_CSHneg_LA_M2_OB.raw 191217alvsa32_2.cdf
+-,LA_M3_OB,Olfactory bulb,59 weeks,Male,498307_HILICpos_LA_M3_OB.raw 498307_HILICneg_LA_M3_OB.raw 498307_CSHpos_LA_M3_OB.raw 498307_CSHneg_LA_M3_OB.raw 191217alvsa42_1.cdf
+-,LA_M4_OB,Olfactory bulb,59 weeks,Male,498307_HILICpos_LA_M4_OB.raw 498307_HILICneg_LA_M4_OB.raw 498307_CSHpos_LA_M4_OB.raw 498307_CSHneg_LA_M4_OB.raw 191215alvsa48_1.cdf
+-,LA_M5_OB,Olfactory bulb,59 weeks,Male,498307_HILICpos_LA_M5_OB.raw 498307_HILICneg_LA_M5_OB.raw 498307_CSHpos_LA_M5_OB.raw 498307_CSHneg_LA_M5_OB.raw 191217alvsa23_2.cdf
+-,LA_M6_OB,Olfactory bulb,59 weeks,Male,498307_HILICpos_LA_M6_OB.raw 498307_HILICneg_LA_M6_OB.raw 498307_CSHpos_LA_M6_OB.raw 498307_CSHneg_LA_M6_OB.raw 191214alvsa28_2.cdf
+-,LA_M7_OB,Olfactory bulb,59 weeks,Male,498307_HILICpos_LA_M7_OB.raw 498307_HILICneg_LA_M7_OB.raw 498307_CSHpos_LA_M7_OB.raw 498307_CSHneg_LA_M7_OB.raw 191210alvsa50_1.cdf
+-,LA_M8_OB,Olfactory bulb,59 weeks,Male,498307_HILICpos_LA_M8_OB.raw 498307_HILICneg_LA_M8_OB.raw 498307_CSHpos_LA_M8_OB.raw 498307_CSHneg_LA_M8_OB.raw 191214alvsa50_2.cdf
+-,AD_F1_PON,Pons,3 weeks,Female,498307_HILICpos_AD_F1_PON.raw 498307_HILICneg_AD_F1_PON.raw 498307_CSHpos_AD_F1_PON.raw 498307_CSHneg_AD_F1_PON.raw 191215alvsa01_1.cdf
+-,AD_F2_PON,Pons,3 weeks,Female,498307_HILICpos_AD_F2_PON.raw 498307_HILICneg_AD_F2_PON.raw 498307_CSHpos_AD_F2_PON.raw 498307_CSHneg_AD_F2_PON.raw 191209alvsa37_1.cdf
+-,AD_F3_PON,Pons,3 weeks,Female,498307_HILICpos_AD_F3_PON.raw 498307_HILICneg_AD_F3_PON.raw 498307_CSHpos_AD_F3_PON.raw 498307_CSHneg_AD_F3_PON.raw 191217alvsa24_2.cdf
+-,AD_F4_PON,Pons,3 weeks,Female,498307_HILICpos_AD_F4_PON.raw 498307_HILICneg_AD_F4_PON.raw 498307_CSHpos_AD_F4_PON.raw 498307_CSHneg_AD_F4_PON.raw 191214alvsa46_2.cdf
+-,AD_F5_PON,Pons,3 weeks,Female,498307_HILICpos_AD_F5_PON.raw 498307_HILICneg_AD_F5_PON.raw 498307_CSHpos_AD_F5_PON.raw 498307_CSHneg_AD_F5_PON.raw 191211alvsa01_1.cdf
+-,AD_F6_PON,Pons,3 weeks,Female,498307_HILICpos_AD_F6_PON.raw 498307_HILICneg_AD_F6_PON.raw 498307_CSHpos_AD_F6_PON.raw 498307_CSHneg_AD_F6_PON.raw 191210alvsa24_1.cdf
+-,AD_F7_PON,Pons,3 weeks,Female,498307_HILICpos_AD_F7_PON.raw 498307_HILICneg_AD_F7_PON.raw 498307_CSHpos_AD_F7_PON.raw 498307_CSHneg_AD_F7_PON.raw 191211alvsa31_1.cdf
+-,AD_F8_PON,Pons,3 weeks,Female,498307_HILICpos_AD_F8_PON.raw 498307_HILICneg_AD_F8_PON.raw 498307_CSHpos_AD_F8_PON.raw 498307_CSHneg_AD_F8_PON.raw 191212alvsa50_1.cdf
+-,AD_M1_PON,Pons,3 weeks,Male,498307_HILICpos_AD_M1_PON.raw 498307_HILICneg_AD_M1_PON.raw 498307_CSHpos_AD_M1_PON.raw 498307_CSHneg_AD_M1_PON.raw 191214alvsa03_2.cdf
+-,AD_M2_PON,Pons,3 weeks,Male,498307_HILICpos_AD_M2_PON.raw 498307_HILICneg_AD_M2_PON.raw 498307_CSHpos_AD_M2_PON.raw 498307_CSHneg_AD_M2_PON.raw 191215alvsa42_1.cdf
+-,AD_M3_PON,Pons,3 weeks,Male,498307_HILICpos_AD_M3_PON.raw 498307_HILICneg_AD_M3_PON.raw 498307_CSHpos_AD_M3_PON.raw 498307_CSHneg_AD_M3_PON.raw 191210alvsa08_1.cdf
+-,AD_M4_PON,Pons,3 weeks,Male,498307_HILICpos_AD_M4_PON.raw 498307_HILICneg_AD_M4_PON.raw 498307_CSHpos_AD_M4_PON.raw 498307_CSHneg_AD_M4_PON.raw 191209alvsa39_1.cdf
+-,AD_M5_PON,Pons,3 weeks,Male,498307_HILICpos_AD_M5_PON.raw 498307_HILICneg_AD_M5_PON.raw 498307_CSHpos_AD_M5_PON.raw 498307_CSHneg_AD_M5_PON.raw 191215alvsa15_1.cdf
+-,AD_M6_PON,Pons,3 weeks,Male,498307_HILICpos_AD_M6_PON.raw 498307_HILICneg_AD_M6_PON.raw 498307_CSHpos_AD_M6_PON.raw 498307_CSHneg_AD_M6_PON.raw 191212alvsa41_1.cdf
+-,AD_M7_PON,Pons,3 weeks,Male,498307_HILICpos_AD_M7_PON.raw 498307_HILICneg_AD_M7_PON.raw 498307_CSHpos_AD_M7_PON.raw 498307_CSHneg_AD_M7_PON.raw 191211alvsa33_1.cdf
+-,AD_M8_PON,Pons,3 weeks,Male,498307_HILICpos_AD_M8_PON.raw 498307_HILICneg_AD_M8_PON.raw 498307_CSHpos_AD_M8_PON.raw 498307_CSHneg_AD_M8_PON.raw 191217alvsa02_2.cdf
+-,EA_F1_PON,Pons,16 weeks,Female,498307_HILICpos_EA_F1_PON.raw 498307_HILICneg_EA_F1_PON.raw 498307_CSHpos_EA_F1_PON.raw 498307_CSHneg_EA_F1_PON.raw 191215alvsa40_1.cdf
+-,EA_F2_PON,Pons,16 weeks,Female,498307_HILICpos_EA_F2_PON.raw 498307_HILICneg_EA_F2_PON.raw 498307_CSHpos_EA_F2_PON.raw 498307_CSHneg_EA_F2_PON.raw 191217alvsa14_1.cdf
+-,EA_F3_PON,Pons,16 weeks,Female,498307_HILICpos_EA_F3_PON.raw 498307_HILICneg_EA_F3_PON.raw 498307_CSHpos_EA_F3_PON.raw 498307_CSHneg_EA_F3_PON.raw 191210alvsa33_1.cdf
+-,EA_F4_PON,Pons,16 weeks,Female,498307_HILICpos_EA_F4_PON.raw 498307_HILICneg_EA_F4_PON.raw 498307_CSHpos_EA_F4_PON.raw 498307_CSHneg_EA_F4_PON.raw 191216alvsa27_1.cdf
+-,EA_F5_PON,Pons,16 weeks,Female,498307_HILICpos_EA_F5_PON.raw 498307_HILICneg_EA_F5_PON.raw 498307_CSHpos_EA_F5_PON.raw 498307_CSHneg_EA_F5_PON.raw 191209alvsa13_1.cdf
+-,EA_F6_PON,Pons,16 weeks,Female,498307_HILICpos_EA_F6_PON.raw 498307_HILICneg_EA_F6_PON.raw 498307_CSHpos_EA_F6_PON.raw 498307_CSHneg_EA_F6_PON.raw 191214alvsa15_2.cdf
+-,EA_F7_PON,Pons,16 weeks,Female,498307_HILICpos_EA_F7_PON.raw 498307_HILICneg_EA_F7_PON.raw 498307_CSHpos_EA_F7_PON.raw 498307_CSHneg_EA_F7_PON.raw 191213alvsa17_1.cdf
+-,EA_F8_PON,Pons,16 weeks,Female,498307_HILICpos_EA_F8_PON.raw 498307_HILICneg_EA_F8_PON.raw 498307_CSHpos_EA_F8_PON.raw 498307_CSHneg_EA_F8_PON.raw 191209alvsa34_1.cdf
+-,EA_M1_PON,Pons,16 weeks,Male,498307_HILICpos_EA_M1_PON.raw 498307_HILICneg_EA_M1_PON.raw 498307_CSHpos_EA_M1_PON.raw 498307_CSHneg_EA_M1_PON.raw 191214alvsa38_2.cdf
+-,EA_M2_PON,Pons,16 weeks,Male,498307_HILICpos_EA_M2_PON.raw 498307_HILICneg_EA_M2_PON.raw 498307_CSHpos_EA_M2_PON.raw 498307_CSHneg_EA_M2_PON.raw 191218alvsa10_1.cdf
+-,EA_M3_PON,Pons,16 weeks,Male,498307_HILICpos_EA_M3_PON.raw 498307_HILICneg_EA_M3_PON.raw 498307_CSHpos_EA_M3_PON.raw 498307_CSHneg_EA_M3_PON.raw 191212alvsa40_1.cdf
+-,EA_M4_PON,Pons,16 weeks,Male,498307_HILICpos_EA_M4_PON.raw 498307_HILICneg_EA_M4_PON.raw 498307_CSHpos_EA_M4_PON.raw 498307_CSHneg_EA_M4_PON.raw 191217alvsa39_1.cdf
+-,EA_M5_PON,Pons,16 weeks,Male,498307_HILICpos_EA_M5_PON.raw 498307_HILICneg_EA_M5_PON.raw 498307_CSHpos_EA_M5_PON.raw 498307_CSHneg_EA_M5_PON.raw 191215alvsa30_1.cdf
+-,EA_M6_PON,Pons,16 weeks,Male,498307_HILICpos_EA_M6_PON.raw 498307_HILICneg_EA_M6_PON.raw 498307_CSHpos_EA_M6_PON.raw 498307_CSHneg_EA_M6_PON.raw 191217alvsa50_1.cdf
+-,EA_M7_PON,Pons,16 weeks,Male,498307_HILICpos_EA_M7_PON.raw 498307_HILICneg_EA_M7_PON.raw 498307_CSHpos_EA_M7_PON.raw 498307_CSHneg_EA_M7_PON.raw 191209alvsa38_1.cdf
+-,EA_M8_PON,Pons,16 weeks,Male,498307_HILICpos_EA_M8_PON.raw 498307_HILICneg_EA_M8_PON.raw 498307_CSHpos_EA_M8_PON.raw 498307_CSHneg_EA_M8_PON.raw 191209alvsa32_2.cdf
+-,LA_F1_PON,Pons,59 weeks,Female,498307_HILICpos_LA_F1_PON.raw 498307_HILICneg_LA_F1_PON.raw 498307_CSHpos_LA_F1_PON.raw 498307_CSHneg_LA_F1_PON.raw 191218alvsa28_1.cdf
+-,LA_F2_PON,Pons,59 weeks,Female,498307_HILICpos_LA_F2_PON.raw 498307_HILICneg_LA_F2_PON.raw 498307_CSHpos_LA_F2_PON.raw 498307_CSHneg_LA_F2_PON_002.raw 191214alvsa40_2.cdf
+-,LA_F3_PON,Pons,59 weeks,Female,498307_HILICpos_LA_F3_PON.raw 498307_HILICneg_LA_F3_PON.raw 498307_CSHpos_LA_F3_PON.raw 498307_CSHneg_LA_F3_PON.raw 191213alvsa49_2.cdf
+-,LA_F4_PON,Pons,59 weeks,Female,498307_HILICpos_LA_F4_PON.raw 498307_HILICneg_LA_F4_PON.raw 498307_CSHpos_LA_F4_PON.raw 498307_CSHneg_LA_F4_PON.raw 191211alvsa15_1.cdf
+-,LA_F5_PON,Pons,59 weeks,Female,498307_HILICpos_LA_F5_PON.raw 498307_HILICneg_LA_F5_PON.raw 498307_CSHpos_LA_F5_PON.raw 498307_CSHneg_LA_F5_PON.raw 191215alvsa49_1.cdf
+-,LA_F6_PON,Pons,59 weeks,Female,498307_HILICpos_LA_F6_PON.raw 498307_HILICneg_LA_F6_PON.raw 498307_CSHpos_LA_F6_PON.raw 498307_CSHneg_LA_F6_PON.raw 191217alvsa36_1.cdf
+-,LA_F7_PON,Pons,59 weeks,Female,498307_HILICpos_LA_F7_PON.raw 498307_HILICneg_LA_F7_PON.raw 498307_CSHpos_LA_F7_PON.raw 498307_CSHneg_LA_F7_PON.raw 191214alvsa31_2.cdf
+-,LA_F8_PON,Pons,59 weeks,Female,498307_HILICpos_LA_F8_PON.raw 498307_HILICneg_LA_F8_PON.raw 498307_CSHpos_LA_F8_PON.raw 498307_CSHneg_LA_F8_PON.raw 191211alvsa37_1.cdf
+-,LA_M1_PON,Pons,59 weeks,Male,498307_HILICpos_LA_M1_PON.raw 498307_HILICneg_LA_M1_PON.raw 498307_CSHpos_LA_M1_PON.raw 498307_CSHneg_LA_M1_PON_002.raw 191210alvsa07_1.cdf
+-,LA_M2_PON,Pons,59 weeks,Male,498307_HILICpos_LA_M2_PON.raw 498307_HILICneg_LA_M2_PON.raw 498307_CSHpos_LA_M2_PON.raw 498307_CSHneg_LA_M2_PON.raw 191216alvsa39_1.cdf
+-,LA_M3_PON,Pons,59 weeks,Male,498307_HILICpos_LA_M3_PON.raw 498307_HILICneg_LA_M3_PON.raw 498307_CSHpos_LA_M3_PON.raw 498307_CSHneg_LA_M3_PON.raw 191214alvsa41_2.cdf
+-,LA_M4_PON,Pons,59 weeks,Male,498307_HILICpos_LA_M4_PON.raw 498307_HILICneg_LA_M4_PON.raw 498307_CSHpos_LA_M4_PON.raw 498307_CSHneg_LA_M4_PON.raw 191218alvsa06_1.cdf
+-,LA_M5_PON,Pons,59 weeks,Male,498307_HILICpos_LA_M5_PON.raw 498307_HILICneg_LA_M5_PON.raw 498307_CSHpos_LA_M5_PON.raw 498307_CSHneg_LA_M5_PON.raw 191217alvsa13_1.cdf
+-,LA_M6_PON,Pons,59 weeks,Male,498307_HILICpos_LA_M6_PON.raw 498307_HILICneg_LA_M6_PON.raw 498307_CSHpos_LA_M6_PON_002.raw 498307_CSHneg_LA_M6_PON_BU_003.raw 191218alvsa08_1.cdf
+-,LA_M7_PON,Pons,59 weeks,Male,498307_HILICpos_LA_M7_PON.raw 498307_HILICneg_LA_M7_PON.raw 498307_CSHpos_LA_M7_PON.raw 498307_CSHneg_LA_M7_PON_002.raw 191211alvsa18_1.cdf
+-,LA_M8_PON,Pons,59 weeks,Male,498307_HILICpos_LA_M8_PON.raw 498307_HILICneg_LA_M8_PON.raw 498307_CSHpos_LA_M8_PON.raw 498307_CSHneg_LA_M8_PON.raw 191212alvsa23_1.cdf
+-,AD_F1_TL,Thalamus,3 weeks,Female,498307_HILICpos_AD_F1_TL.raw 498307_HILICneg_AD_F1_TL.raw 498307_CSHpos_AD_F1_TL.raw 498307_CSHneg_AD_F1_TL.raw 191211alvsa09_1.cdf
+-,AD_F2_TL,Thalamus,3 weeks,Female,498307_HILICpos_AD_F2_TL.raw 498307_HILICneg_AD_F2_TL.raw 498307_CSHpos_AD_F2_TL.raw 498307_CSHneg_AD_F2_TL.raw 191209alvsa29_1.cdf
+-,AD_F3_TL,Thalamus,3 weeks,Female,498307_HILICpos_AD_F3_TL.raw 498307_HILICneg_AD_F3_TL.raw 498307_CSHpos_AD_F3_TL.raw 498307_CSHneg_AD_F3_TL.raw 191217alvsa08_1.cdf
+-,AD_F4_TL,Thalamus,3 weeks,Female,498307_HILICpos_AD_F4_TL.raw 498307_HILICneg_AD_F4_TL.raw 498307_CSHpos_AD_F4_TL.raw 498307_CSHneg_AD_F4_TL.raw 191215alvsa16_1.cdf
+-,AD_F5_TL,Thalamus,3 weeks,Female,498307_HILICpos_AD_F5_TL.raw 498307_HILICneg_AD_F5_TL.raw 498307_CSHpos_AD_F5_TL.raw 498307_CSHneg_AD_F5_TL.raw 191211alvsa22_1.cdf
+-,AD_F6_TL,Thalamus,3 weeks,Female,498307_HILICpos_AD_F6_TL.raw 498307_HILICneg_AD_F6_TL.raw 498307_CSHpos_AD_F6_TL.raw 498307_CSHneg_AD_F6_TL.raw 191210alvsa21_1.cdf
+-,AD_F7_TL,Thalamus,3 weeks,Female,498307_HILICpos_AD_F7_TL.raw 498307_HILICneg_AD_F7_TL.raw 498307_CSHpos_AD_F7_TL.raw 498307_CSHneg_AD_F7_TL.raw 191211alvsa34_1.cdf
+-,AD_F8_TL,Thalamus,3 weeks,Female,498307_HILICpos_AD_F8_TL.raw 498307_HILICneg_AD_F8_TL.raw 498307_CSHpos_AD_F8_TL.raw 498307_CSHneg_AD_F8_TL.raw 191212alvsa09_1.cdf
+-,AD_M1_TL,Thalamus,3 weeks,Male,498307_HILICpos_AD_M1_TL.raw 498307_HILICneg_AD_M1_TL.raw 498307_CSHpos_AD_M1_TL.raw 498307_CSHneg_AD_M1_TL.raw 191211alvsa11_1.cdf
+-,AD_M2_TL,Thalamus,3 weeks,Male,498307_HILICpos_AD_M2_TL.raw 498307_HILICneg_AD_M2_TL.raw 498307_CSHpos_AD_M2_TL.raw 498307_CSHneg_AD_M2_TL.raw 191209alvsa25_1.cdf
+-,AD_M3_TL,Thalamus,3 weeks,Male,498307_HILICpos_AD_M3_TL.raw 498307_HILICneg_AD_M3_TL.raw 498307_CSHpos_AD_M3_TL.raw 498307_CSHneg_AD_M3_TL.raw 191209alvsa07_1.cdf
+-,AD_M4_TL,Thalamus,3 weeks,Male,498307_HILICpos_AD_M4_TL.raw 498307_HILICneg_AD_M4_TL.raw 498307_CSHpos_AD_M4_TL.raw 498307_CSHneg_AD_M4_TL.raw 191218alvsa11_1.cdf
+-,AD_M5_TL,Thalamus,3 weeks,Male,498307_HILICpos_AD_M5_TL.raw 498307_HILICneg_AD_M5_TL.raw 498307_CSHpos_AD_M5_TL.raw 498307_CSHneg_AD_M5_TL.raw 191210alvsa06_1.cdf
+-,AD_M6_TL,Thalamus,3 weeks,Male,498307_HILICpos_AD_M6_TL.raw 498307_HILICneg_AD_M6_TL.raw 498307_CSHpos_AD_M6_TL.raw 498307_CSHneg_AD_M6_TL.raw 191210alvsa43_1.cdf
+-,AD_M7_TL,Thalamus,3 weeks,Male,498307_HILICpos_AD_M7_TL.raw 498307_HILICneg_AD_M7_TL.raw 498307_CSHpos_AD_M7_TL.raw 498307_CSHneg_AD_M7_TL.raw 191215alvsa10_1.cdf
+-,AD_M8_TL,Thalamus,3 weeks,Male,498307_HILICpos_AD_M8_TL.raw 498307_HILICneg_AD_M8_TL.raw 498307_CSHpos_AD_M8_TL.raw 498307_CSHneg_AD_M8_TL.raw 191211alvsa23_1.cdf
+-,EA_F1_TL,Thalamus,16 weeks,Female,498307_HILICpos_EA_F1_TL.raw 498307_HILICneg_EA_F1_TL.raw 498307_CSHpos_EA_F1_TL.raw 498307_CSHneg_EA_F1_TL.raw 191209alvsa45_1.cdf
+-,EA_F2_TL,Thalamus,16 weeks,Female,498307_HILICpos_EA_F2_TL.raw 498307_HILICneg_EA_F2_TL.raw 498307_CSHpos_EA_F2_TL.raw 498307_CSHneg_EA_F2_TL.raw 191218alvsa21_1.cdf
+-,EA_F3_TL,Thalamus,16 weeks,Female,498307_HILICpos_EA_F3_TL.raw 498307_HILICneg_EA_F3_TL.raw 498307_CSHpos_EA_F3_TL.raw 498307_CSHneg_EA_F3_TL.raw 191215alvsa43_1.cdf
+-,EA_F4_TL,Thalamus,16 weeks,Female,498307_HILICpos_EA_F4_TL.raw 498307_HILICneg_EA_F4_TL.raw 498307_CSHpos_EA_F4_TL.raw 498307_CSHneg_EA_F4_TL.raw 191211alvsa20_1.cdf
+-,EA_F5_TL,Thalamus,16 weeks,Female,498307_HILICpos_EA_F5_TL.raw 498307_HILICneg_EA_F5_TL.raw 498307_CSHpos_EA_F5_TL.raw 498307_CSHneg_EA_F5_TL.raw 191213alvsa34_1.cdf
+-,EA_F6_TL,Thalamus,16 weeks,Female,498307_HILICpos_EA_F6_TL.raw 498307_HILICneg_EA_F6_TL.raw 498307_CSHpos_EA_F6_TL.raw 498307_CSHneg_EA_F6_TL.raw 191218alvsa15_1.cdf
+-,EA_F7_TL,Thalamus,16 weeks,Female,498307_HILICpos_EA_F7_TL.raw 498307_HILICneg_EA_F7_TL.raw 498307_CSHpos_EA_F7_TL.raw 498307_CSHneg_EA_F7_TL.raw 191214alvsa36_2.cdf
+-,EA_F8_TL,Thalamus,16 weeks,Female,498307_HILICpos_EA_F8_TL.raw 498307_HILICneg_EA_F8_TL.raw 498307_CSHpos_EA_F8_TL.raw 498307_CSHneg_EA_F8_TL.raw 191209alvsa04_1.cdf
+-,EA_M1_TL,Thalamus,16 weeks,Male,498307_HILICpos_EA_M1_TL.raw 498307_HILICneg_EA_M1_TL.raw 498307_CSHpos_EA_M1_TL.raw 498307_CSHneg_EA_M1_TL.raw 191218alvsa04_1.cdf
+-,EA_M2_TL,Thalamus,16 weeks,Male,498307_HILICpos_EA_M2_TL.raw 498307_HILICneg_EA_M2_TL.raw 498307_CSHpos_EA_M2_TL.raw 498307_CSHneg_EA_M2_TL.raw 191214alvsa42_2.cdf
+-,EA_M3_TL,Thalamus,16 weeks,Male,498307_HILICpos_EA_M3_TL.raw 498307_HILICneg_EA_M3_TL.raw 498307_CSHpos_EA_M3_TL.raw 498307_CSHneg_EA_M3_TL_002.raw 191209alvsa11_1.cdf
+-,EA_M4_TL,Thalamus,16 weeks,Male,498307_HILICpos_EA_M4_TL.raw 498307_HILICneg_EA_M4_TL.raw 498307_CSHpos_EA_M4_TL.raw 498307_CSHneg_EA_M4_TL.raw 191214alvsa37_2.cdf
+-,EA_M5_TL,Thalamus,16 weeks,Male,498307_HILICpos_EA_M5_TL.raw 498307_HILICneg_EA_M5_TL.raw 498307_CSHpos_EA_M5_TL_02.raw 498307_CSHneg_EA_M5_TL.raw 191218alvsa16_1.cdf
+-,EA_M6_TL,Thalamus,16 weeks,Male,498307_HILICpos_EA_M6_TL.raw 498307_HILICneg_EA_M6_TL.raw 498307_CSHpos_EA_M6_TL.raw 498307_CSHneg_EA_M6_TL_002.raw 191216alvsa32_1.cdf
+-,EA_M7_TL,Thalamus,16 weeks,Male,498307_HILICpos_EA_M7_TL.raw 498307_HILICneg_EA_M7_TL.raw 498307_CSHpos_EA_M7_TL.raw 498307_CSHneg_EA_M7_TL.raw 191215alvsa06_1.cdf
+-,EA_M8_TL,Thalamus,16 weeks,Male,498307_HILICpos_EA_M8_TL.raw 498307_HILICneg_EA_M8_TL.raw 498307_CSHpos_EA_M8_TL.raw 498307_CSHneg_EA_M8_TL.raw 191213alvsa06_1.cdf
+-,LA_F1_TL,Thalamus,59 weeks,Female,498307_HILICpos_LA_F1_TL.raw 498307_HILICneg_LA_F1_TL.raw 498307_CSHpos_LA_F1_TL.raw 498307_CSHneg_LA_F1_TL.raw 191217alvsa21_2.cdf
+-,LA_F2_TL,Thalamus,59 weeks,Female,498307_HILICpos_LA_F2_TL.raw 498307_HILICneg_LA_F2_TL.raw 498307_CSHpos_LA_F2_TL.raw 498307_CSHneg_LA_F2_TL.raw 191214alvsa19_2.cdf
+-,LA_F3_TL,Thalamus,59 weeks,Female,498307_HILICpos_LA_F3_TL.raw 498307_HILICneg_LA_F3_TL.raw 498307_CSHpos_LA_F3_TL.raw 498307_CSHneg_LA_F3_TL.raw 191212alvsa22_1.cdf
+-,LA_F4_TL,Thalamus,59 weeks,Female,498307_HILICpos_LA_F4_TL.raw 498307_HILICneg_LA_F4_TL.raw 498307_CSHpos_LA_F4_TL.raw 498307_CSHneg_LA_F4_TL.raw 191211alvsa38_2.cdf
+-,LA_F5_TL,Thalamus,59 weeks,Female,498307_HILICpos_LA_F5_TL.raw 498307_HILICneg_LA_F5_TL.raw 498307_CSHpos_LA_F5_TL.raw 498307_CSHneg_LA_F5_TL.raw 191215alvsa19_1.cdf
+-,LA_F6_TL,Thalamus,59 weeks,Female,498307_HILICpos_LA_F6_TL.raw 498307_HILICneg_LA_F6_TL.raw 498307_CSHpos_LA_F6_TL.raw 498307_CSHneg_LA_F6_TL.raw 191211alvsa46_1.cdf
+-,LA_F7_TL,Thalamus,59 weeks,Female,498307_HILICpos_LA_F7_TL.raw 498307_HILICneg_LA_F7_TL.raw 498307_CSHpos_LA_F7_TL.raw 498307_CSHneg_LA_F7_TL_002.raw 191209alvsa22_1.cdf
+-,LA_F8_TL,Thalamus,59 weeks,Female,498307_HILICpos_LA_F8_TL.raw 498307_HILICneg_LA_F8_TL.raw 498307_CSHpos_LA_F8_TL.raw 498307_CSHneg_LA_F8_TL.raw 191209alvsa28_1.cdf
+-,LA_M1_TL,Thalamus,59 weeks,Male,498307_HILICpos_LA_M1_TL.raw 498307_HILICneg_LA_M1_TL.raw 498307_CSHpos_LA_M1_TL.raw 498307_CSHneg_LA_M1_TL.raw 191210alvsa05_1.cdf
+-,LA_M2_TL,Thalamus,59 weeks,Male,498307_HILICpos_LA_M2_TL.raw 498307_HILICneg_LA_M2_TL.raw 498307_CSHpos_LA_M2_TL.raw 498307_CSHneg_LA_M2_TL.raw 191218alvsa17_1.cdf
+-,LA_M3_TL,Thalamus,59 weeks,Male,498307_HILICpos_LA_M3_TL.raw 498307_HILICneg_LA_M3_TL.raw 498307_CSHpos_LA_M3_TL.raw 498307_CSHneg_LA_M3_TL.raw 191216alvsa36_1.cdf
+-,LA_M4_TL,Thalamus,59 weeks,Male,498307_HILICpos_LA_M4_TL.raw 498307_HILICneg_LA_M4_TL.raw 498307_CSHpos_LA_M4_TL.raw 498307_CSHneg_LA_M4_TL.raw 191214alvsa13_2.cdf
+-,LA_M5_TL,Thalamus,59 weeks,Male,498307_HILICpos_LA_M5_TL.raw 498307_HILICneg_LA_M5_TL.raw 498307_CSHpos_LA_M5_TL.raw 498307_CSHneg_LA_M5_TL.raw 191209alvsa36_1.cdf
+-,LA_M6_TL,Thalamus,59 weeks,Male,498307_HILICpos_LA_M6_TL.raw 498307_HILICneg_LA_M6_TL.raw 498307_CSHpos_LA_M6_TL.raw 498307_CSHneg_LA_M6_TL.raw 191210alvsa02_1.cdf
+-,LA_M7_TL,Thalamus,59 weeks,Male,498307_HILICpos_LA_M7_TL.raw 498307_HILICneg_LA_M7_TL.raw 498307_CSHpos_LA_M7_TL.raw 498307_CSHneg_LA_M7_TL.raw 191217alvsa06_1.cdf
+-,LA_M8_TL,Thalamus,59 weeks,Male,498307_HILICpos_LA_M8_TL.raw 498307_HILICneg_LA_M8_TL.raw 498307_CSHpos_LA_M8_TL.raw 498307_CSHneg_LA_M8_TL.raw 191211alvsa25_1.cdf
+-,Mtdblk_001,NA,NA,NA,498307_HILICpos_Mtdblk_001.raw 498307_HILICneg_Mtdblk_001.raw 498307_CSHpos_Mtdblk_001.raw 498307_CSHneg_Mtdblk_001.raw NA
+-,Mtdblk_002,NA,NA,NA,498307_HILICpos_Mtdblk_002.raw 498307_HILICneg_Mtdblk_002.raw 498307_CSHpos_Mtdblk_002.raw 498307_CSHneg_Mtdblk_002.raw NA
+-,poolQC_001,NA,NA,NA,498307_HILICpos_poolQC_001.raw 498307_HILICneg_poolQC_001.raw 498307_CSHpos_poolQC_001.raw 498307_CSHneg_poolQC_001.raw 191218alvsa31_1.cdf
+-,poolQC_002,NA,NA,NA,498307_HILICpos_poolQC_002.raw 498307_HILICneg_poolQC_002.raw 498307_CSHpos_poolQC_002.raw 498307_CSHneg_poolQC_002.raw 191218alvsa32_1.cdf
+-,poolQC_003,NA,NA,NA,498307_HILICpos_poolQC_003.raw 498307_HILICneg_poolQC_003.raw 498307_CSHpos_poolQC_003.raw 498307_CSHneg_poolQC_003.raw 191218alvsa33_1.cdf
+-,poolQC_004,NA,NA,NA,498307_HILICpos_poolQC_004.raw 498307_HILICneg_poolQC_004.raw 498307_CSHpos_poolQC_004.raw 498307_CSHneg_poolQC_004.raw 191218alvsa34_1.cdf
+-,poolQC_005,NA,NA,NA,498307_HILICpos_poolQC_005.raw 498307_HILICneg_poolQC_005.raw 498307_CSHpos_poolQC_005.raw 498307_CSHneg_poolQC_005.raw 191218alvsa35_1.cdf
+-,poolQC_006,NA,NA,NA,498307_HILICpos_poolQC_006.raw 498307_HILICneg_poolQC_006.raw 498307_CSHpos_poolQC_006.raw 498307_CSHneg_poolQC_006.raw 191218alvsa36_1.cdf
+-,poolQC_007,NA,NA,NA,498307_HILICpos_poolQC_007.raw 498307_HILICneg_poolQC_007.raw 498307_CSHpos_poolQC_007.raw 498307_CSHneg_poolQC_007.raw 191218alvsa37_1.cdf
+-,poolQC_008,NA,NA,NA,498307_HILICpos_poolQC_008.raw 498307_HILICneg_poolQC_008.raw 498307_CSHpos_poolQC_008.raw 498307_CSHneg_poolQC_008.raw 191218alvsa38_1.cdf
+-,poolQC_009,NA,NA,NA,498307_HILICpos_poolQC_009.raw 498307_HILICneg_poolQC_009.raw 498307_CSHpos_poolQC_009.raw 498307_CSHneg_poolQC_009.raw 191218alvsa39_1.cdf
+-,poolQC_010,NA,NA,NA,498307_HILICpos_poolQC_010.raw 498307_HILICneg_poolQC_010.raw 498307_CSHpos_poolQC_010.raw 498307_CSHneg_poolQC_010.raw 191218alvsa40_1.cdf
+-,poolQC_011,NA,NA,NA,498307_HILICpos_poolQC_011.raw 498307_HILICneg_poolQC_011.raw 498307_CSHpos_poolQC_011.raw 498307_CSHneg_poolQC_011.raw 191218alvsa41_1.cdf
+-,poolQC_012,NA,NA,NA,498307_HILICpos_poolQC_012.raw 498307_HILICneg_poolQC_012.raw 498307_CSHpos_poolQC_012.raw 498307_CSHneg_poolQC_012.raw 191218alvsa42_1.cdf
+-,poolQC_013,NA,NA,NA,498307_HILICpos_poolQC_013.raw 498307_HILICneg_poolQC_013.raw 498307_CSHpos_poolQC_013.raw 498307_CSHneg_poolQC_013.raw 191218alvsa43_1.cdf
+-,poolQC_014,NA,NA,NA,498307_HILICpos_poolQC_014.raw 498307_HILICneg_poolQC_014.raw 498307_CSHpos_poolQC_014.raw 498307_CSHneg_poolQC_014.raw 191218alvsa44_1.cdf
+-,poolQC_015,NA,NA,NA,498307_HILICpos_poolQC_015.raw 498307_HILICneg_poolQC_015.raw 498307_CSHpos_poolQC_015.raw 498307_CSHneg_poolQC_015.raw 191218alvsa45_1.cdf
+-,poolQC_016,NA,NA,NA,498307_HILICpos_poolQC_016.raw 498307_HILICneg_poolQC_016.raw 498307_CSHpos_poolQC_016.raw 498307_CSHneg_poolQC_016.raw 191218alvsa46_1.cdf
+-,poolQC_017,NA,NA,NA,498307_HILICpos_poolQC_017.raw 498307_HILICneg_poolQC_017.raw 498307_CSHpos_poolQC_017.raw 498307_CSHneg_poolQC_017.raw 191218alvsa47_1.cdf
+-,poolQC_018,NA,NA,NA,498307_HILICpos_poolQC_018.raw 498307_HILICneg_poolQC_018.raw 498307_CSHpos_poolQC_018.raw 498307_CSHneg_poolQC_018.raw 191218alvsa48_1.cdf
+-,poolQC_019,NA,NA,NA,498307_HILICpos_poolQC_019.raw 498307_HILICneg_poolQC_019.raw 498307_CSHpos_poolQC_019.raw 498307_CSHneg_poolQC_019.raw 191218alvsa49_1.cdf
+-,poolQC_020,NA,NA,NA,498307_HILICpos_poolQC_020.raw 498307_HILICneg_poolQC_020.raw 498307_CSHpos_poolQC_020.raw 498307_CSHneg_poolQC_020.raw 191218alvsa50_1.cdf
+-,poolQC_021,NA,NA,NA,498307_HILICpos_poolQC_021.raw 498307_HILICneg_poolQC_021.raw 498307_CSHpos_poolQC_021.raw 498307_CSHneg_poolQC_021.raw 191219alvsa01_1.cdf
+-,poolQC_022,NA,NA,NA,498307_HILICpos_poolQC_022.raw 498307_HILICneg_poolQC_022.raw 498307_CSHpos_poolQC_022.raw 498307_CSHneg_poolQC_022.raw 191219alvsa02_1.cdf
+-,poolQC_023,NA,NA,NA,498307_HILICpos_poolQC_023.raw 498307_HILICneg_poolQC_023.raw 498307_CSHpos_poolQC_023.raw 498307_CSHneg_poolQC_023.raw 191219alvsa03_1.cdf
+-,poolQC_024,NA,NA,NA,498307_HILICpos_poolQC_024.raw 498307_HILICneg_poolQC_024.raw 498307_CSHpos_poolQC_024.raw 498307_CSHneg_poolQC_024.raw 191219alvsa04_1.cdf
+-,poolQC_025,NA,NA,NA,498307_HILICpos_poolQC_025.raw 498307_HILICneg_poolQC_025.raw 498307_CSHpos_poolQC_025.raw 498307_CSHneg_poolQC_025.raw 191219alvsa05_2.cdf
+-,poolQC_026,NA,NA,NA,498307_HILICpos_poolQC_026.raw 498307_HILICneg_poolQC_026.raw 498307_CSHpos_poolQC_026.raw 498307_CSHneg_poolQC_026.raw 191219alvsa06_2.cdf
+-,poolQC_027,NA,NA,NA,498307_HILICpos_poolQC_027.raw 498307_HILICneg_poolQC_027.raw 498307_CSHpos_poolQC_027.raw 498307_CSHneg_poolQC_027.raw 191219alvsa07_2.cdf
+-,poolQC_028,NA,NA,NA,498307_HILICpos_poolQC_028.raw 498307_HILICneg_poolQC_028.raw 498307_CSHpos_poolQC_028.raw 498307_CSHneg_poolQC_028.raw 191219alvsa08_2.cdf
+-,poolQC_029,NA,NA,NA,498307_HILICpos_poolQC_029.raw 498307_HILICneg_poolQC_029.raw 498307_CSHpos_poolQC_029.raw 498307_CSHneg_poolQC_029.raw 191219alvsa09_2.cdf
+-,poolQC_030,NA,NA,NA,498307_HILICpos_poolQC_030.raw 498307_HILICneg_poolQC_030.raw 498307_CSHpos_poolQC_030.raw 498307_CSHneg_poolQC_030.raw 191219alvsa10_2.cdf
+-,poolQC_031,NA,NA,NA,498307_HILICpos_poolQC_031.raw 498307_HILICneg_poolQC_031.raw 498307_CSHpos_poolQC_031.raw 498307_CSHneg_poolQC_031.raw 191219alvsa11_2.cdf
+-,poolQC_032,NA,NA,NA,498307_HILICpos_poolQC_032.raw 498307_HILICneg_poolQC_032.raw 498307_CSHpos_poolQC_032.raw 498307_CSHneg_poolQC_032.raw 191219alvsa12_1.cdf
+-,poolQC_034,NA,NA,NA,498307_HILICpos_poolQC_034.raw 498307_HILICneg_poolQC_034.raw 498307_CSHpos_poolQC_034.raw 498307_CSHneg_poolQC_034.raw 191219alvsa14_1.cdf
+-,poolQC_035,NA,NA,NA,498307_HILICpos_poolQC_035.raw 498307_HILICneg_poolQC_035.raw 498307_CSHpos_poolQC_035.raw 498307_CSHneg_poolQC_035.raw 191219alvsa15_1.cdf
+-,poolQC_042,NA,NA,NA,498307_HILICpos_poolQC_042.raw 498307_HILICneg_poolQC_042.raw 498307_CSHpos_poolQC_042.raw 498307_CSHneg_poolQC_042.raw 191219alvsa22_1.cdf
+-,poolQC_043,NA,NA,NA,498307_HILICpos_poolQC_043.raw 498307_HILICneg_poolQC_043.raw 498307_CSHpos_poolQC_043.raw 498307_CSHneg_poolQC_043.raw 191219alvsa23_2.cdf
+-,poolQC_044,NA,NA,NA,498307_HILICpos_poolQC_044.raw 498307_HILICneg_poolQC_044.raw 498307_CSHpos_poolQC_044.raw 498307_CSHneg_poolQC_044.raw 191219alvsa24_1.cdf
+-,poolQC_045,NA,NA,NA,498307_HILICpos_poolQC_045.raw 498307_HILICneg_poolQC_045.raw 498307_CSHpos_poolQC_045.raw 498307_CSHneg_poolQC_045.raw 191219alvsa25_1.cdf
+-,poolQC_046,NA,NA,NA,498307_HILICpos_poolQC_046.raw 498307_HILICneg_poolQC_046.raw 498307_CSHpos_poolQC_046.raw 498307_CSHneg_poolQC_046.raw 191219alvsa26_1.cdf

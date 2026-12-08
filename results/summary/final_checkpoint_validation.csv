@@ -1,0 +1,13 @@
+"dataset","seed","generation","saved_iteration","rng_state_valid","last_state_consistent","latest_matching_valid","helper_fingerprint_valid","bytes"
+"covid",42,"current",5000,TRUE,TRUE,TRUE,TRUE,109499712
+"covid",42,"previous",4950,TRUE,TRUE,TRUE,TRUE,108466885
+"covid",2026,"current",5000,TRUE,TRUE,TRUE,TRUE,109391553
+"covid",2026,"previous",4950,TRUE,TRUE,TRUE,TRUE,108374142
+"hippocampus",42,"current",5000,TRUE,TRUE,TRUE,TRUE,108076970
+"hippocampus",42,"previous",4950,TRUE,TRUE,TRUE,TRUE,107065149
+"hippocampus",2026,"current",5000,TRUE,TRUE,TRUE,TRUE,108064733
+"hippocampus",2026,"previous",4950,TRUE,TRUE,TRUE,TRUE,107061274
+"thalamus",42,"current",5000,TRUE,TRUE,TRUE,TRUE,108043285
+"thalamus",42,"previous",4950,TRUE,TRUE,TRUE,TRUE,107035517
+"thalamus",2026,"current",5000,TRUE,TRUE,TRUE,TRUE,107925919
+"thalamus",2026,"previous",4950,TRUE,TRUE,TRUE,TRUE,106915533

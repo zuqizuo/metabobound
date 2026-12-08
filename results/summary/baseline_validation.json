@@ -1,0 +1,68 @@
+[
+  {
+    "method": "BAUM",
+    "dataset": "standards_pos",
+    "seed": 42,
+    "iterations": 20000,
+    "z_trace_pip_consistency": true,
+    "posterior_rows_sum_to_one": true,
+    "z_sha256": "b63ce338e8f942bdb4ebf1ec380cfe14ef9744ffa5eedacca8a98314f6c53ebd"
+  },
+  {
+    "method": "BAUM",
+    "dataset": "standards_pos",
+    "seed": 2026,
+    "iterations": 20000,
+    "z_trace_pip_consistency": true,
+    "posterior_rows_sum_to_one": true,
+    "z_sha256": "cc53c7b0d7c2343c7d635e34080a1a782396dd00d2078aa28bebefd8a104d37f"
+  },
+  {
+    "method": "BAUM",
+    "dataset": "standards_neg",
+    "seed": 42,
+    "iterations": 5000,
+    "z_trace_pip_consistency": true,
+    "posterior_rows_sum_to_one": true,
+    "z_sha256": "5d27cc8cf4bdb9d526646ec510f64e1b8912b8ef2da2b6261826a0089d5f0c58"
+  },
+  {
+    "method": "BAUM",
+    "dataset": "standards_neg",
+    "seed": 2026,
+    "iterations": 5000,
+    "z_trace_pip_consistency": true,
+    "posterior_rows_sum_to_one": true,
+    "z_sha256": "b78f1372e05749621f2a994534404133bc988c33de9e0d4cac7dcf8b70c89144"
+  },
+  {
+    "method": "metapone1.20 shared-map adapter",
+    "dataset": "standards_pos",
+    "max_observed_weight_discrepancy": 4.884981308350689e-15,
+    "weight_formula_check": true
+  },
+  {
+    "method": "metapone1.20 shared-map adapter",
+    "dataset": "standards_neg",
+    "max_observed_weight_discrepancy": 0.0,
+    "weight_formula_check": true
+  },
+  {
+    "method": "metapone1.20 shared-map adapter",
+    "dataset": "covid",
+    "max_observed_weight_discrepancy": 4.263256414560601e-14,
+    "weight_formula_check": true
+  },
+  {
+    "method": "metapone1.20 shared-map adapter",
+    "dataset": "hippocampus",
+    "max_observed_weight_discrepancy": 5.10702591327572e-15,
+    "weight_formula_check": true
+  },
+  {
+    "method": "metapone1.20 shared-map adapter",
+    "dataset": "thalamus",
+    "max_observed_weight_discrepancy": 5.10702591327572e-15,
+    "weight_formula_check": true
+  }
+]

@@ -1,0 +1,6 @@
+{
+  "transient_lock_retried": true,
+  "persistent_lock_does_not_abort": true,
+  "previous_json_preserved": true,
+  "next_update_recovers": true
+}

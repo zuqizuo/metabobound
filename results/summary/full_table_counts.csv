@@ -1,0 +1,4 @@
+dataset,iterations_per_chain,chains,native_features,native_metabolites,seconds_sum,global_max_rhat,global_min_bulk_ess,global_min_tail_ess,pip_mean_absolute_difference,pip_max_absolute_difference,pip_spearman,variable_pips,constant_pips,variable_pips_rhat_above_101,variable_pips_bulk_ess_below_400,pooled_bfdr_calls,mb_holm_calls,metapone_holm_calls,mummichog_pos_holm_calls,mummichog_neg_holm_calls
+covid,5000,2,1153,2073,531412.61,1.05478342610478,22.09536202225058,78.12730023650424,0.01867149059334298,0.868,0.8733489087024421,2025,48,74,107,128,0,0,0,0
+hippocampus,5000,2,817,2145,550039.6000000001,1.077901252787209,33.09688798700038,88.10307198155496,0.013167179487179487,0.2608,0.7938614131851113,2141,4,6,10,38,3,0,0,0
+thalamus,5000,2,819,2145,548995.8300000001,1.0445965934720491,57.23642026545165,147.34778813861405,0.013305734265734268,0.7412000000000001,0.8130568440414622,2134,11,5,9,49,6,0,0,0

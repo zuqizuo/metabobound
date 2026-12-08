@@ -1,0 +1,29 @@
+group,metabolite,evidence
+Acetyl-choline,C01996,exact_key_to_HMDB_to_KEGG
+4-Imidazoleacrylic acid,C00785,exact_key_to_HMDB_to_KEGG
+5'-Methylthioadenosine,C00170,exact_key_to_HMDB_to_KEGG
+Adenosine,C00212,name_only_unverified
+Asparagine,C00152,exact_key_to_HMDB_to_KEGG
+Betaine,C00719,name_only_unverified
+Carnitine,C00318,exact_key_to_HMDB_to_KEGG
+Carnosine,C00386,exact_key_to_HMDB_to_KEGG
+Choline,C00114,exact_key_to_HMDB_to_KEGG
+Citrulline,C00327,exact_key_to_HMDB_to_KEGG
+Creatine,C00300,exact_key_to_HMDB_to_KEGG
+Dopamine,C03758,exact_key_to_HMDB_to_KEGG
+gamma-Aminobutyric Acid (GABA),C00334,exact_key_to_HMDB_to_KEGG
+Glutamine,C00064,exact_key_to_HMDB_to_KEGG
+Glutathione (reduced),C00051,exact_key_to_HMDB_to_KEGG
+Histamine,C00388,exact_key_to_HMDB_to_KEGG
+Lysine,C00047,name_only_unverified
+Methionine,C00073,exact_key_to_HMDB_to_KEGG
+o-Phosphocolamine,C00346,name_only_unverified
+Ornithine,C00077,exact_key_to_HMDB_to_KEGG
+Proline,C00148,exact_key_to_HMDB_to_KEGG
+Putrescine,C00134,exact_key_to_HMDB_to_KEGG
+Pyridoxamine,C00534,exact_key_to_HMDB_to_KEGG
+S-Adenosyl-homocysteine,C00021,exact_key_to_HMDB_to_KEGG
+S-Adenosyl-methionine,C00019,name_only_unverified
+Serine,C00065,exact_key_to_HMDB_to_KEGG
+Taurine,C00245,exact_key_to_HMDB_to_KEGG
+UMP,C00105,exact_key_to_HMDB_to_KEGG

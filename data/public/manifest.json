@@ -1,0 +1,38 @@
+[
+  {
+    "file": "ST001849_AN002993.txt",
+    "url": "https://www.metabolomicsworkbench.org/data/study_textformat_view.php?ANALYSIS_ID=AN002993&MODE=d&STUDY_ID=ST001849",
+    "bytes": 1865863,
+    "sha256": "ae8e3da2a8d31154eae87fedbaefe8a2366af53a23767bf271576c467682ebca"
+  },
+  {
+    "file": "ST001637_AN002675.txt",
+    "url": "https://www.metabolomicsworkbench.org/data/study_textformat_view.php?ANALYSIS_ID=AN002675&MODE=d&STUDY_ID=ST001637",
+    "bytes": 1182002,
+    "sha256": "b4a59df194421ca599633bd6320ebcf50e8de1241a32a291ddcfd2fa7c284f51"
+  },
+  {
+    "file": "ST001637_AN002676.txt",
+    "url": "https://www.metabolomicsworkbench.org/data/study_textformat_view.php?ANALYSIS_ID=AN002676&MODE=d&STUDY_ID=ST001637",
+    "bytes": 877725,
+    "sha256": "1025ca0e2afde3cddd381dcaa2e69403b67d173db0b17cee32dda32719461bbe"
+  },
+  {
+    "file": "SpikePos.RData",
+    "url": "https://raw.githubusercontent.com/cran/BioMark/master/data/SpikePos.RData",
+    "bytes": 543329,
+    "sha256": "229b3fce81940f9d1b13cf9d3acd0d9748cc368afef8349b2446a3f4c0c87ddf"
+  },
+  {
+    "file": "SpikeNeg.RData",
+    "url": "https://raw.githubusercontent.com/cran/BioMark/master/data/SpikeNeg.RData",
+    "bytes": 332698,
+    "sha256": "1ec5489202a7a98376295e164edea40b880fe88de898483647b16a547b40ebfb"
+  },
+  {
+    "file": "SpikedApple.Rd",
+    "url": "https://raw.githubusercontent.com/cran/BioMark/master/man/SpikedApple.Rd",
+    "bytes": 3975,
+    "sha256": "423aed242a098afa63d40473c5d796f3be92e7b94d98e43fce85e2e16239ddb7"
+  }
+]

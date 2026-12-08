@@ -1,0 +1,18 @@
+Checkpoint validation PASSED
+List of 2
+ $ 42  :List of 7
+  ..$ seed                              : num 42
+  ..$ iterations                        : int 12
+  ..$ uninterrupted_exact               : logi TRUE
+  ..$ interrupted_exact                 : logi TRUE
+  ..$ final_export_resume_exact         : logi TRUE
+  ..$ previous_generation_recovery_exact: logi TRUE
+  ..$ rng_exact                         : logi TRUE
+ $ 2026:List of 7
+  ..$ seed                              : num 2026
+  ..$ iterations                        : int 12
+  ..$ uninterrupted_exact               : logi TRUE
+  ..$ interrupted_exact                 : logi TRUE
+  ..$ final_export_resume_exact         : logi TRUE
+  ..$ previous_generation_recovery_exact: logi TRUE
+  ..$ rng_exact                         : logi TRUE

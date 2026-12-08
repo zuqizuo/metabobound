@@ -1,0 +1,47 @@
+{
+  "arviz_stats_version": "1.3.3",
+  "checks": [
+    {
+      "dataset": "covid",
+      "seed": 42,
+      "z_trace_pip_consistency": true,
+      "matching_rows_sum_to_one": true,
+      "z_sha256": "4dc30363ce81052c28197801159af897a76a0d4272f81e27455f7183d9bc0b88"
+    },
+    {
+      "dataset": "covid",
+      "seed": 2026,
+      "z_trace_pip_consistency": true,
+      "matching_rows_sum_to_one": true,
+      "z_sha256": "94f50086e2ca72eb2f8894c1b1e8915a478e45ff5fde0179bf06fb168f8f28df"
+    },
+    {
+      "dataset": "hippocampus",
+      "seed": 42,
+      "z_trace_pip_consistency": true,
+      "matching_rows_sum_to_one": true,
+      "z_sha256": "5666f82bdf73c915e68579945c4f32a6904e7fe81b59174a49952049c05dd54b"
+    },
+    {
+      "dataset": "hippocampus",
+      "seed": 2026,
+      "z_trace_pip_consistency": true,
+      "matching_rows_sum_to_one": true,
+      "z_sha256": "db2c08da427b18c8f4e9aaef4d3641bb5f068f6fc08e1bf50801f19d01f2dea3"
+    },
+    {
+      "dataset": "thalamus",
+      "seed": 42,
+      "z_trace_pip_consistency": true,
+      "matching_rows_sum_to_one": true,
+      "z_sha256": "f355479a90b1082c7cecb0ce5c52c10217e8503116b6156ab72419aa203beec0"
+    },
+    {
+      "dataset": "thalamus",
+      "seed": 2026,
+      "z_trace_pip_consistency": true,
+      "matching_rows_sum_to_one": true,
+      "z_sha256": "4d3e15a9118c9234b42336527f36e1cfd2ab67c7e882a7bb5450b99d7a1156be"
+    }
+  ]
+}

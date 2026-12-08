@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use MetaboBound, please cite the version archived at Zenodo."
+title: "MetaboBound: coherent annotation bounds for robust pathway inference in LC-MS metabolomics"
+version: 0.2.0
+date-released: 2026-12-08
+license: BSD-3-Clause
+repository-code: "https://github.com/CHANGE-ME/metabobound"
+url: "https://github.com/CHANGE-ME/metabobound"
+keywords:
+  - untargeted metabolomics
+  - annotation uncertainty
+  - partial identification
+  - randomization inference
+  - pathway analysis
+authors:
+  - family-names: Zuo
+    given-names: Zuqi
+    orcid: "https://orcid.org/0009-0001-8260-0805"
+    affiliation: "School of Nursing, Shandong Xiehe University, Jinan, Shandong 250109, China"
+  - family-names: Cui
+    given-names: Yuepu
+    affiliation: "School of Nursing, Shandong Xiehe University, Jinan, Shandong 250109, China"
+  - family-names: Li
+    given-names: Xuande
+    affiliation: "School of Nursing, Shandong Xiehe University, Jinan, Shandong 250109, China"
+  - family-names: Zhang
+    given-names: Jing
+    affiliation: "School of Nursing, Shandong Xiehe University, Jinan, Shandong 250109, China"
+  - family-names: Dong
+    given-names: Hualing
+    affiliation: "School of Nursing, Shandong Xiehe University, Jinan, Shandong 250109, China"
+  - family-names: Cui
+    given-names: Shaohan
+    affiliation: "School of Nursing, Shandong Xiehe University, Jinan, Shandong 250109, China"

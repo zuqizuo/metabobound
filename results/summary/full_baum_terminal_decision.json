@@ -1,0 +1,62 @@
+{
+  "finalized_at": "2026-12-08T11:21:48.009706+08:00",
+  "sampling_complete": true,
+  "chains": 6,
+  "iterations_per_chain": 5000,
+  "burn": 2500,
+  "terminal_sample_audit_passed": true,
+  "two_checkpoint_generations_valid": true,
+  "all_global_convergence_screens_pass": false,
+  "sampling_action": "Fixed 5000-iteration budget completed; no automatic extension",
+  "interpretation": "Residual component-specific mixing limitations; pooled native BAUM counts are exploratory, not a calibrated accuracy comparison",
+  "diagnostics": [
+    {
+      "dataset": "covid",
+      "observed_metabolites": 951,
+      "observed_variable": 903,
+      "observed_constant": 48,
+      "observed_major_mixing_flags": 34,
+      "observed_rhat_above101": 74,
+      "observed_bulk_ess_below400": 107,
+      "observed_mean_pip_difference": 0.026613669821240804,
+      "observed_max_pip_difference": 0.868,
+      "observed_max_mcse": 0.3145320344444664,
+      "global_max_rhat": 1.05478342610478,
+      "global_min_bulk_ess": 22.09536202225058,
+      "global_min_tail_ess": 78.12730023650424,
+      "pooled_bfdr_calls": 128
+    },
+    {
+      "dataset": "hippocampus",
+      "observed_metabolites": 938,
+      "observed_variable": 934,
+      "observed_constant": 4,
+      "observed_major_mixing_flags": 6,
+      "observed_rhat_above101": 6,
+      "observed_bulk_ess_below400": 10,
+      "observed_mean_pip_difference": 0.01514584221748401,
+      "observed_max_pip_difference": 0.2608,
+      "observed_max_mcse": 0.1108779248420368,
+      "global_max_rhat": 1.077901252787209,
+      "global_min_bulk_ess": 33.09688798700038,
+      "global_min_tail_ess": 88.10307198155496,
+      "pooled_bfdr_calls": 38
+    },
+    {
+      "dataset": "thalamus",
+      "observed_metabolites": 938,
+      "observed_variable": 927,
+      "observed_constant": 11,
+      "observed_major_mixing_flags": 2,
+      "observed_rhat_above101": 5,
+      "observed_bulk_ess_below400": 9,
+      "observed_mean_pip_difference": 0.015889125799573564,
+      "observed_max_pip_difference": 0.7412000000000001,
+      "observed_max_mcse": 0.2729629729905907,
+      "global_max_rhat": 1.0445965934720491,
+      "global_min_bulk_ess": 57.23642026545165,
+      "global_min_tail_ess": 147.34778813861405,
+      "pooled_bfdr_calls": 49
+    }
+  ]
+}

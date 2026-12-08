@@ -1,0 +1,13 @@
+{
+  "scope": "Fresh isolated Windows Python environment; frozen wheel and numerical dependencies; not a cold R installation or cross-OS test",
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "package_version": "0.2.0",
+  "imported_from": "C:\\Users\\zuozu\\Documents\\Codex\\2026-12-02\\computational-biology-and-chemistry\\work\\clean_validation\\Lib\\site-packages\\metabobound\\__init__.py",
+  "system_site_packages": false,
+  "isolated_mode": true,
+  "tests_passed": 15,
+  "real_panel": "standards_pos",
+  "permutations": 4999,
+  "cli_matches_audited_results": true,
+  "core_sha256": "ee5fcf81bfce42537b4f8942b759cbd567755a0ca017fffe91ee6d62a8b680f7"
+}

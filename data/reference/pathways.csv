@@ -1,0 +1,4501 @@
+pathway,metabolite
+Vitamin D3 (cholecalciferol) metabolism,CE6026
+Vitamin D3 (cholecalciferol) metabolism,C01561
+Vitamin D3 (cholecalciferol) metabolism,CE5079
+Vitamin D3 (cholecalciferol) metabolism,CE6027
+Vitamin D3 (cholecalciferol) metabolism,C01673
+Vitamin D3 (cholecalciferol) metabolism,C01164
+Vitamin D3 (cholecalciferol) metabolism,C00027
+Vitamin D3 (cholecalciferol) metabolism,C05443
+Vitamin D3 (cholecalciferol) metabolism,CE2206
+Vitamin D3 (cholecalciferol) metabolism,CE2207
+Vitamin D3 (cholecalciferol) metabolism,CE2204
+Vitamin D3 (cholecalciferol) metabolism,CE2205
+Vitamin D3 (cholecalciferol) metabolism,CE2202
+Vitamin D3 (cholecalciferol) metabolism,CE2203
+Vitamin D3 (cholecalciferol) metabolism,CE2201
+Vitamin D3 (cholecalciferol) metabolism,CE1337
+Hyaluronan Metabolism,ha_pre1
+Hyaluronan Metabolism,C00015
+Hyaluronan Metabolism,C00518
+Hyaluronan Metabolism,C00140
+Hyaluronan Metabolism,C00043
+Hyaluronan Metabolism,C00167
+Hyaluronan Metabolism,ha_deg1
+Hyaluronan Metabolism,C00191
+N-Glycan biosynthesis,C00105
+N-Glycan biosynthesis,C04375
+N-Glycan biosynthesis,C00128
+N-Glycan biosynthesis,C00129
+N-Glycan biosynthesis,C00063
+N-Glycan biosynthesis,m8mpdol_U
+N-Glycan biosynthesis,C00325
+N-Glycan biosynthesis,G00003
+N-Glycan biosynthesis,G00002
+N-Glycan biosynthesis,G00001
+N-Glycan biosynthesis,C05882
+N-Glycan biosynthesis,n2m2masn
+N-Glycan biosynthesis,C00110
+N-Glycan biosynthesis,C00621
+N-Glycan biosynthesis,m4masn
+N-Glycan biosynthesis,C05860
+N-Glycan biosynthesis,C00112
+N-Glycan biosynthesis,C05884
+N-Glycan biosynthesis,C00017
+N-Glycan biosynthesis,C04500
+N-Glycan biosynthesis,C01246
+N-Glycan biosynthesis,C00055
+N-Glycan biosynthesis,C00052
+N-Glycan biosynthesis,dolp_L
+N-Glycan biosynthesis,C00096
+N-Glycan biosynthesis,C00159
+N-Glycan biosynthesis,C05864
+N-Glycan biosynthesis,C00035
+N-Glycan biosynthesis,C00015
+N-Glycan biosynthesis,C03862
+N-Glycan biosynthesis,C05861
+N-Glycan biosynthesis,C00029
+N-Glycan biosynthesis,C05868
+N-Glycan biosynthesis,naglc2p_L
+N-Glycan biosynthesis,C04537
+N-Glycan biosynthesis,m7mpdol_U
+N-Glycan biosynthesis,C00031
+N-Glycan biosynthesis,dolmanp_U
+N-Glycan biosynthesis,C00381
+N-Glycan biosynthesis,C00448
+N-Glycan biosynthesis,C00043
+N-Glycan biosynthesis,dolichol_U
+N-Glycan biosynthesis,G10610
+N-Glycan biosynthesis,dolglcp_U
+N-Glycan biosynthesis,C04946
+N-Glycan biosynthesis,C03021
+N-Glycan biosynthesis,G10619
+N-Glycan biosynthesis,dolp_U
+Glycolysis and Gluconeogenesis,C00068
+Glycolysis and Gluconeogenesis,C00027
+Glycolysis and Gluconeogenesis,C00149
+Glycolysis and Gluconeogenesis,C00125
+Glycolysis and Gluconeogenesis,C00126
+Glycolysis and Gluconeogenesis,C00024
+Glycolysis and Gluconeogenesis,C00288
+Glycolysis and Gluconeogenesis,C00035
+Glycolysis and Gluconeogenesis,C00036
+Glycolysis and Gluconeogenesis,C00900
+Glycolysis and Gluconeogenesis,C05378
+Glycolysis and Gluconeogenesis,C00103
+Glycolysis and Gluconeogenesis,C05125
+Glycolysis and Gluconeogenesis,C00022
+Glycolysis and Gluconeogenesis,C00579
+Glycolysis and Gluconeogenesis,C00668
+Glycolysis and Gluconeogenesis,C00092
+Glycolysis and Gluconeogenesis,C00020
+Glycolysis and Gluconeogenesis,C01342
+Glycolysis and Gluconeogenesis,C00236
+Glycolysis and Gluconeogenesis,C00010
+Glycolysis and Gluconeogenesis,C15973
+Glycolysis and Gluconeogenesis,C15972
+Glycolysis and Gluconeogenesis,C00111
+Glycolysis and Gluconeogenesis,C00033
+Glycolysis and Gluconeogenesis,C00031
+Glycolysis and Gluconeogenesis,C00354
+Glycolysis and Gluconeogenesis,C00118
+Glycolysis and Gluconeogenesis,C00074
+Glycolysis and Gluconeogenesis,C00197
+Glycolysis and Gluconeogenesis,C00085
+Glycolysis and Gluconeogenesis,C01136
+Glycolysis and Gluconeogenesis,C00665
+Glycolysis and Gluconeogenesis,C05345
+Glycolysis and Gluconeogenesis,C00227
+Glycolysis and Gluconeogenesis,C01231
+Glycolysis and Gluconeogenesis,C00084
+Glycolysis and Gluconeogenesis,C00631
+Glycolysis and Gluconeogenesis,C00221
+Glycolysis and Gluconeogenesis,C01159
+Glycolysis and Gluconeogenesis,C00248
+Glycolysis and Gluconeogenesis,C01172
+Glycolysis and Gluconeogenesis,C00267
+Glycolysis and Gluconeogenesis,C00469
+Glycolysis and Gluconeogenesis,C00661
+Glycolysis and Gluconeogenesis,C00044
+Glycolysis and Gluconeogenesis,C00186
+Glycolysis and Gluconeogenesis,C05993
+Glycolysis and Gluconeogenesis,C00169
+Glycosphingolipid biosynthesis - ganglioseries,C00124
+Glycosphingolipid biosynthesis - ganglioseries,C01490
+Glycosphingolipid biosynthesis - ganglioseries,C00128
+Glycosphingolipid biosynthesis - ganglioseries,C00585
+Glycosphingolipid biosynthesis - ganglioseries,G00124
+Glycosphingolipid biosynthesis - ganglioseries,C00035
+Glycosphingolipid biosynthesis - ganglioseries,G00123
+Glycosphingolipid biosynthesis - ganglioseries,C00401
+Glycosphingolipid biosynthesis - ganglioseries,C03721
+Glycosphingolipid biosynthesis - ganglioseries,C01582
+Glycosphingolipid biosynthesis - ganglioseries,CE5741
+Glycosphingolipid biosynthesis - ganglioseries,C04911
+Glycosphingolipid biosynthesis - ganglioseries,C06126
+Glycosphingolipid biosynthesis - ganglioseries,G00108
+Glycosphingolipid biosynthesis - ganglioseries,G00109
+Glycosphingolipid biosynthesis - ganglioseries,C06140
+Glycosphingolipid biosynthesis - ganglioseries,C06141
+Glycosphingolipid biosynthesis - ganglioseries,C06127
+Glycosphingolipid biosynthesis - ganglioseries,C15558
+Glycosphingolipid biosynthesis - ganglioseries,G11334
+Glycosphingolipid biosynthesis - ganglioseries,C00054
+Glycosphingolipid biosynthesis - ganglioseries,C00055
+Glycosphingolipid biosynthesis - ganglioseries,C06125
+Glycosphingolipid biosynthesis - ganglioseries,G11122
+Glycosphingolipid biosynthesis - ganglioseries,C00052
+Glycosphingolipid biosynthesis - ganglioseries,C00053
+Glycosphingolipid biosynthesis - ganglioseries,C00195
+Glycosphingolipid biosynthesis - ganglioseries,C04072
+Glycosphingolipid biosynthesis - ganglioseries,C06299
+Glycosphingolipid biosynthesis - ganglioseries,C03405
+Glycosphingolipid biosynthesis - ganglioseries,G10524
+Glycosphingolipid biosynthesis - ganglioseries,CE5738
+Glycosphingolipid biosynthesis - ganglioseries,C00015
+Glycosphingolipid biosynthesis - ganglioseries,G00497
+Glycosphingolipid biosynthesis - ganglioseries,C02834
+Glycosphingolipid biosynthesis - ganglioseries,G00092
+Glycosphingolipid biosynthesis - ganglioseries,C01290
+Glycosphingolipid biosynthesis - ganglioseries,C02440
+Glycosphingolipid biosynthesis - ganglioseries,C00573
+Glycosphingolipid biosynthesis - ganglioseries,C00325
+Glycosphingolipid biosynthesis - ganglioseries,C02686
+Glycosphingolipid biosynthesis - ganglioseries,C01132
+Glycosphingolipid biosynthesis - ganglioseries,C00634
+Glycosphingolipid biosynthesis - ganglioseries,C00635
+Glycosphingolipid biosynthesis - ganglioseries,C04730
+Glycosphingolipid biosynthesis - ganglioseries,G00111
+Glycosphingolipid biosynthesis - ganglioseries,G00110
+Glycosphingolipid biosynthesis - ganglioseries,G00113
+Glycosphingolipid biosynthesis - ganglioseries,C04927
+Glycosphingolipid biosynthesis - ganglioseries,G00115
+Glycosphingolipid biosynthesis - ganglioseries,G00114
+Glycosphingolipid biosynthesis - ganglioseries,G00116
+Glycosphingolipid biosynthesis - ganglioseries,C06135
+Glycosphingolipid biosynthesis - ganglioseries,C06134
+Glycosphingolipid biosynthesis - ganglioseries,C06136
+Glycosphingolipid biosynthesis - ganglioseries,C06133
+Glycosphingolipid biosynthesis - ganglioseries,C04884
+Glycosphingolipid biosynthesis - ganglioseries,C00374
+Glycosphingolipid biosynthesis - ganglioseries,C06139
+Glycosphingolipid biosynthesis - ganglioseries,G11121
+Glycosphingolipid biosynthesis - ganglioseries,C00203
+Glycosphingolipid biosynthesis - ganglioseries,C06138
+R Group Synthesis,C03035
+R Group Synthesis,C00016
+R Group Synthesis,C00154
+R Group Synthesis,C00412
+R Group Synthesis,C01352
+R Group Synthesis,C05272
+R Group Synthesis,C02593
+C5-Branched dibasic acid metabolism,C00010
+C5-Branched dibasic acid metabolism,C00024
+C5-Branched dibasic acid metabolism,C00035
+C5-Branched dibasic acid metabolism,C00022
+C5-Branched dibasic acid metabolism,C00531
+C5-Branched dibasic acid metabolism,C06028
+C5-Branched dibasic acid metabolism,C00490
+C5-Branched dibasic acid metabolism,C01011
+C5-Branched dibasic acid metabolism,C00044
+C5-Branched dibasic acid metabolism,C01732
+Pyruvate Metabolism,C00010
+Pyruvate Metabolism,C02912
+Pyruvate Metabolism,C00149
+Pyruvate Metabolism,C00256
+Pyruvate Metabolism,C00424
+Pyruvate Metabolism,C00024
+Pyruvate Metabolism,C00022
+Pyruvate Metabolism,C00036
+Pyruvate Metabolism,C00288
+Pyruvate Metabolism,C00937
+Pyruvate Metabolism,C00186
+Pyruvate Metabolism,C05235
+Pyruvate Metabolism,C03451
+Pyruvate Metabolism,C00051
+Pyruvate Metabolism,C00546
+Pyruvate Metabolism,C00111
+Pyruvate Metabolism,C00207
+Pyruvate Metabolism,C02917
+Pyruvate Metabolism,C00661
+Pyruvate Metabolism,C00033
+Sialic acid metabolism,C06241
+Sialic acid metabolism,C00140
+Sialic acid metabolism,C05401
+Sialic acid metabolism,C05403
+Sialic acid metabolism,C02737
+Sialic acid metabolism,C00625
+Sialic acid metabolism,C15585
+Sialic acid metabolism,C01582
+Sialic acid metabolism,C06128
+Sialic acid metabolism,C05796
+Sialic acid metabolism,G10621
+Sialic acid metabolism,C04791
+Sialic acid metabolism,C04755
+Sialic acid metabolism,C04750
+Sialic acid metabolism,C01132
+Sialic acid metabolism,C04901
+Sialic acid metabolism,C04907
+Sialic acid metabolism,C00221
+Sialic acid metabolism,C06135
+Sialic acid metabolism,C06134
+Sialic acid metabolism,C06136
+Sialic acid metabolism,C06133
+Sialic acid metabolism,C06139
+Sialic acid metabolism,C06138
+Sialic acid metabolism,G10534
+Sialic acid metabolism,G10531
+Sialic acid metabolism,G06780
+Sialic acid metabolism,C04010
+Sialic acid metabolism,C04257
+Sialic acid metabolism,C04911
+Sialic acid metabolism,C04910
+Sialic acid metabolism,G00108
+Sialic acid metabolism,G00109
+Sialic acid metabolism,G00062
+Sialic acid metabolism,G13032
+Sialic acid metabolism,G13033
+Sialic acid metabolism,C00645
+Sialic acid metabolism,G00094
+Sialic acid metabolism,G11121
+Sialic acid metabolism,G10238
+Sialic acid metabolism,C00074
+Sialic acid metabolism,C04730
+Sialic acid metabolism,C04006
+Sialic acid metabolism,C04737
+Sialic acid metabolism,C02686
+Sialic acid metabolism,C00243
+Sialic acid metabolism,C01674
+Sialic acid metabolism,G00111
+Sialic acid metabolism,C05676
+Sialic acid metabolism,G00113
+Sialic acid metabolism,G00112
+Sialic acid metabolism,G00115
+Sialic acid metabolism,G00114
+Sialic acid metabolism,G00117
+Sialic acid metabolism,G00116
+Sialic acid metabolism,C00165
+Sialic acid metabolism,G10517
+Sialic acid metabolism,C00065
+Sialic acid metabolism,G00124
+Sialic acid metabolism,G00125
+Sialic acid metabolism,G00123
+Sialic acid metabolism,G00047
+Sialic acid metabolism,C00270
+Sialic acid metabolism,C04936
+Sialic acid metabolism,C05394
+Sialic acid metabolism,C05396
+Sialic acid metabolism,C03272
+Sialic acid metabolism,C00116
+Sialic acid metabolism,C04927
+Sialic acid metabolism,C00591
+Sialic acid metabolism,G10504
+Sialic acid metabolism,G08421
+Sialic acid metabolism,C00269
+Sialic acid metabolism,C00267
+Sialic acid metabolism,G00037
+Sialic acid metabolism,C01177
+Sialic acid metabolism,G00110
+Sialic acid metabolism,C04926
+Sialic acid metabolism,C03000
+Sialic acid metabolism,C05674
+Sialic acid metabolism,C00124
+Sialic acid metabolism,C00128
+Sialic acid metabolism,C00686
+Sialic acid metabolism,C06140
+Sialic acid metabolism,C06141
+Sialic acid metabolism,G00024
+Sialic acid metabolism,G00026
+Sialic acid metabolism,C00055
+Sialic acid metabolism,C03546
+Sialic acid metabolism,C01200
+Sialic acid metabolism,G00317
+Sialic acid metabolism,G00098
+Sialic acid metabolism,G00064
+Sialic acid metabolism,C00137
+Sialic acid metabolism,G00097
+Sialic acid metabolism,G10336
+Sialic acid metabolism,G00092
+Sialic acid metabolism,G00093
+Sialic acid metabolism,C01290
+Sialic acid metabolism,C06373
+Sialic acid metabolism,C04683
+Sialic acid metabolism,C04776
+Sialic acid metabolism,C04887
+Sialic acid metabolism,C04885
+Sialic acid metabolism,C04884
+Sialic acid metabolism,C01190
+Sialic acid metabolism,C01194
+Chondroitin sulfate degradation,cs_b_deg1
+Chondroitin sulfate degradation,cs_b_deg3
+Chondroitin sulfate degradation,cs_b_deg2
+Chondroitin sulfate degradation,C00124
+Chondroitin sulfate degradation,cs_e
+Chondroitin sulfate degradation,cs_d
+Chondroitin sulfate degradation,cs_c
+Chondroitin sulfate degradation,cs_b
+Chondroitin sulfate degradation,cs_a
+Chondroitin sulfate degradation,cs_d_deg3
+Chondroitin sulfate degradation,cs_d_deg2
+Chondroitin sulfate degradation,cs_d_deg1
+Chondroitin sulfate degradation,cs_d_deg6
+Chondroitin sulfate degradation,cs_d_deg5
+Chondroitin sulfate degradation,cs_d_deg4
+Chondroitin sulfate degradation,C06472
+Chondroitin sulfate degradation,C00191
+Chondroitin sulfate degradation,C00059
+Chondroitin sulfate degradation,cs_e_deg1
+Chondroitin sulfate degradation,cs_e_deg2
+Chondroitin sulfate degradation,cs_e_deg3
+Chondroitin sulfate degradation,cs_e_deg4
+Chondroitin sulfate degradation,cs_e_deg5
+Chondroitin sulfate degradation,cs_e_deg6
+Chondroitin sulfate degradation,cs_e_deg7
+Chondroitin sulfate degradation,cs_c_deg4
+Chondroitin sulfate degradation,cs_c_deg5
+Chondroitin sulfate degradation,cs_c_deg2
+Chondroitin sulfate degradation,cs_c_deg3
+Chondroitin sulfate degradation,cs_c_deg1
+Chondroitin sulfate degradation,cs_a_deg4
+Chondroitin sulfate degradation,cs_a_deg5
+Chondroitin sulfate degradation,cs_a_deg1
+Chondroitin sulfate degradation,cs_a_deg2
+Chondroitin sulfate degradation,cs_a_deg3
+Chondroitin sulfate degradation,C01132
+Chondroitin sulfate degradation,C00181
+Di-unsaturated fatty acid beta-oxidation,C00024
+Di-unsaturated fatty acid beta-oxidation,CE2424
+Di-unsaturated fatty acid beta-oxidation,CE2422
+Di-unsaturated fatty acid beta-oxidation,CE0713
+Di-unsaturated fatty acid beta-oxidation,CE2420
+Di-unsaturated fatty acid beta-oxidation,CE2421
+Di-unsaturated fatty acid beta-oxidation,C05279
+Di-unsaturated fatty acid beta-oxidation,C02944
+Di-unsaturated fatty acid beta-oxidation,CE0693
+Di-unsaturated fatty acid beta-oxidation,C05275
+Di-unsaturated fatty acid beta-oxidation,C00020
+Di-unsaturated fatty acid beta-oxidation,CE2433
+Di-unsaturated fatty acid beta-oxidation,CE2418
+Di-unsaturated fatty acid beta-oxidation,C00010
+Di-unsaturated fatty acid beta-oxidation,C02050
+Di-unsaturated fatty acid beta-oxidation,CE2435
+Di-unsaturated fatty acid beta-oxidation,CE2434
+Di-unsaturated fatty acid beta-oxidation,CE2431
+Di-unsaturated fatty acid beta-oxidation,C00016
+Di-unsaturated fatty acid beta-oxidation,CE2432
+Di-unsaturated fatty acid beta-oxidation,CE2417
+Di-unsaturated fatty acid beta-oxidation,CE0785
+Di-unsaturated fatty acid beta-oxidation,CE0849
+Di-unsaturated fatty acid beta-oxidation,C01595
+Di-unsaturated fatty acid beta-oxidation,C01352
+Di-unsaturated fatty acid beta-oxidation,C05280
+Putative anti-Inflammatory metabolites formation from EPA,C00025
+Putative anti-Inflammatory metabolites formation from EPA,CE2540
+Putative anti-Inflammatory metabolites formation from EPA,CE7115
+Putative anti-Inflammatory metabolites formation from EPA,CE7114
+Putative anti-Inflammatory metabolites formation from EPA,CE7111
+Putative anti-Inflammatory metabolites formation from EPA,CE7110
+Putative anti-Inflammatory metabolites formation from EPA,CE7113
+Putative anti-Inflammatory metabolites formation from EPA,CE7112
+Putative anti-Inflammatory metabolites formation from EPA,CE7090
+Putative anti-Inflammatory metabolites formation from EPA,CE7091
+Putative anti-Inflammatory metabolites formation from EPA,C06439
+Putative anti-Inflammatory metabolites formation from EPA,C00051
+Putative anti-Inflammatory metabolites formation from EPA,C00030
+Putative anti-Inflammatory metabolites formation from EPA,CE7109
+Putative anti-Inflammatory metabolites formation from EPA,C00028
+Putative anti-Inflammatory metabolites formation from EPA,CE6508
+Putative anti-Inflammatory metabolites formation from EPA,CE7089
+Putative anti-Inflammatory metabolites formation from EPA,CE7088
+Putative anti-Inflammatory metabolites formation from EPA,CE7087
+Putative anti-Inflammatory metabolites formation from EPA,CE7086
+Putative anti-Inflammatory metabolites formation from EPA,CE7085
+Putative anti-Inflammatory metabolites formation from EPA,CE7084
+Putative anti-Inflammatory metabolites formation from EPA,CE7083
+Putative anti-Inflammatory metabolites formation from EPA,CE7082
+Putative anti-Inflammatory metabolites formation from EPA,CE7081
+Putative anti-Inflammatory metabolites formation from EPA,CE7080
+Putative anti-Inflammatory metabolites formation from EPA,CE7079
+Linoleate metabolism,C00127
+Linoleate metabolism,CE2061
+Linoleate metabolism,C04230
+Linoleate metabolism,C00028
+Linoleate metabolism,CE6504
+Linoleate metabolism,CE6415
+Linoleate metabolism,CE2306
+Linoleate metabolism,CE5921
+Linoleate metabolism,C01041
+Linoleate metabolism,CE6506
+Linoleate metabolism,CE2576
+Linoleate metabolism,C04717
+Linoleate metabolism,C08261
+Linoleate metabolism,CE5922
+Linoleate metabolism,CE5920
+Linoleate metabolism,CE5918
+Linoleate metabolism,C00051
+Linoleate metabolism,CE5898
+Linoleate metabolism,CE5899
+Linoleate metabolism,CE2163
+Linoleate metabolism,CE2539
+Linoleate metabolism,CE2006
+Linoleate metabolism,C00015
+Linoleate metabolism,C00030
+Linoleate metabolism,CE2577
+Linoleate metabolism,C00072
+Linoleate metabolism,C00157
+Linoleate metabolism,CE5526
+Linoleate metabolism,C14825
+Linoleate metabolism,C14826
+Linoleate metabolism,C14827
+Linoleate metabolism,CE2047
+Linoleate metabolism,CE2049
+Linoleate metabolism,CE2305
+Linoleate metabolism,CE2304
+Linoleate metabolism,CE2303
+Linoleate metabolism,CE5528
+Linoleate metabolism,CE6502
+Linoleate metabolism,C06426
+Linoleate metabolism,CE5527
+Linoleate metabolism,C14762
+Linoleate metabolism,C01595
+Linoleate metabolism,C14765
+Linoleate metabolism,CE5919
+Linoleate metabolism,C00167
+Linoleate metabolism,C01601
+Hexose phosphorylation,C00159
+Hexose phosphorylation,C05839
+Hexose phosphorylation,C00104
+Hexose phosphorylation,C00329
+Hexose phosphorylation,C00081
+Hexose phosphorylation,C00031
+Hexose phosphorylation,C02965
+Hexose phosphorylation,C00275
+Hexose phosphorylation,C00085
+Hexose phosphorylation,C00131
+Hexose phosphorylation,C00095
+Hexose phosphorylation,C01083
+Hexose phosphorylation,C05838
+Hexose phosphorylation,C00794
+Hexose phosphorylation,C00089
+Hexose phosphorylation,C01096
+Hexose phosphorylation,C00092
+Hexose phosphorylation,C00206
+Hexose phosphorylation,C00738
+Hexose phosphorylation,C00352
+Vitamin B2 (riboflavin) metabolism,C00020
+Vitamin B2 (riboflavin) metabolism,C00016
+Vitamin B2 (riboflavin) metabolism,C00255
+Vitamin B2 (riboflavin) metabolism,C00061
+Vitamin B2 (riboflavin) metabolism,CE5206
+Vitamin B2 (riboflavin) metabolism,C01352
+Vitamin B2 (riboflavin) metabolism,C01847
+Vitamin B2 (riboflavin) metabolism,CE4787
+Squalene and cholesterol biosynthesis,C00024
+Squalene and cholesterol biosynthesis,C00027
+Squalene and cholesterol biosynthesis,C01789
+Squalene and cholesterol biosynthesis,C00341
+Squalene and cholesterol biosynthesis,CE1714
+Squalene and cholesterol biosynthesis,C01802
+Squalene and cholesterol biosynthesis,C02530
+Squalene and cholesterol biosynthesis,C00129
+Squalene and cholesterol biosynthesis,C01164
+Squalene and cholesterol biosynthesis,44mctr
+Squalene and cholesterol biosynthesis,CE2315
+Squalene and cholesterol biosynthesis,C01107
+Squalene and cholesterol biosynthesis,CE2313
+Squalene and cholesterol biosynthesis,C05109
+Squalene and cholesterol biosynthesis,C05107
+Squalene and cholesterol biosynthesis,C00418
+Squalene and cholesterol biosynthesis,C05859
+Squalene and cholesterol biosynthesis,C11356
+Squalene and cholesterol biosynthesis,C03428
+Squalene and cholesterol biosynthesis,C05108
+Squalene and cholesterol biosynthesis,C01143
+Squalene and cholesterol biosynthesis,C01753
+Squalene and cholesterol biosynthesis,C01189
+Squalene and cholesterol biosynthesis,CE2314
+Squalene and cholesterol biosynthesis,C15808
+Squalene and cholesterol biosynthesis,C05439
+Squalene and cholesterol biosynthesis,C03845
+Squalene and cholesterol biosynthesis,C00058
+Squalene and cholesterol biosynthesis,C00235
+Squalene and cholesterol biosynthesis,C15780
+Squalene and cholesterol biosynthesis,C15781
+Squalene and cholesterol biosynthesis,C00010
+Squalene and cholesterol biosynthesis,C15915
+Squalene and cholesterol biosynthesis,C00016
+Squalene and cholesterol biosynthesis,C00356
+Squalene and cholesterol biosynthesis,C00332
+Squalene and cholesterol biosynthesis,C00353
+Squalene and cholesterol biosynthesis,CE2321
+Squalene and cholesterol biosynthesis,C01724
+Squalene and cholesterol biosynthesis,C08821
+Squalene and cholesterol biosynthesis,C05437
+Squalene and cholesterol biosynthesis,C01054
+Squalene and cholesterol biosynthesis,C00751
+Squalene and cholesterol biosynthesis,C15782
+Squalene and cholesterol biosynthesis,C11455
+Squalene and cholesterol biosynthesis,C00381
+Squalene and cholesterol biosynthesis,C00448
+Squalene and cholesterol biosynthesis,C00164
+Squalene and cholesterol biosynthesis,CE5956
+Squalene and cholesterol biosynthesis,C01352
+Squalene and cholesterol biosynthesis,C00996
+Squalene and cholesterol biosynthesis,C15777
+Squalene and cholesterol biosynthesis,C15783
+Squalene and cholesterol biosynthesis,C00187
+Squalene and cholesterol biosynthesis,C00999
+Galactose metabolism,C00104
+Galactose metabolism,C05396
+Galactose metabolism,C00124
+Galactose metabolism,C00103
+Galactose metabolism,C00140
+Galactose metabolism,C00029
+Galactose metabolism,C05400
+Galactose metabolism,C05401
+Galactose metabolism,C05402
+Galactose metabolism,C05403
+Galactose metabolism,C05404
+Galactose metabolism,tag1p-D
+Galactose metabolism,C00577
+Galactose metabolism,C00112
+Galactose metabolism,C00492
+Galactose metabolism,C05394
+Galactose metabolism,C00052
+Galactose metabolism,C05399
+Galactose metabolism,C03785
+Galactose metabolism,C00063
+Galactose metabolism,C01613
+Galactose metabolism,C00159
+Galactose metabolism,C01697
+Galactose metabolism,C00116
+Galactose metabolism,C00111
+Galactose metabolism,C00015
+Galactose metabolism,C00031
+Galactose metabolism,C05796
+Galactose metabolism,C00075
+Galactose metabolism,C00795
+Galactose metabolism,C00794
+Galactose metabolism,C02336
+Galactose metabolism,C00446
+Galactose metabolism,C00243
+Galactose metabolism,C00221
+Galactose metabolism,C00081
+Galactose metabolism,C00267
+Galactose metabolism,C00089
+Galactose metabolism,C00095
+Galactose metabolism,C01097
+Galactose metabolism,C00611
+Keratan sulfate degradation,f1a
+Keratan sulfate degradation,C00124
+Keratan sulfate degradation,ksi_deg23
+Keratan sulfate degradation,ksi_deg14
+Keratan sulfate degradation,ksii_core4
+Keratan sulfate degradation,C00140
+Keratan sulfate degradation,ksi_deg2
+Keratan sulfate degradation,ksi_deg3
+Keratan sulfate degradation,ksi_deg1
+Keratan sulfate degradation,ksi_deg6
+Keratan sulfate degradation,ksi_deg7
+Keratan sulfate degradation,ksi_deg4
+Keratan sulfate degradation,ksi_deg5
+Keratan sulfate degradation,ksi_deg8
+Keratan sulfate degradation,ksi_deg9
+Keratan sulfate degradation,ksi_deg18
+Keratan sulfate degradation,ksi_deg19
+Keratan sulfate degradation,ksi
+Keratan sulfate degradation,ksii_core2_deg9
+Keratan sulfate degradation,ksi_deg10
+Keratan sulfate degradation,ksi_deg11
+Keratan sulfate degradation,ksi_deg12
+Keratan sulfate degradation,ksi_deg13
+Keratan sulfate degradation,C00270
+Keratan sulfate degradation,ksi_deg15
+Keratan sulfate degradation,ksi_deg16
+Keratan sulfate degradation,ksi_deg17
+Keratan sulfate degradation,ksi_deg32
+Keratan sulfate degradation,ksi_deg33
+Keratan sulfate degradation,ksi_deg30
+Keratan sulfate degradation,ksi_deg31
+Keratan sulfate degradation,ksi_deg36
+Keratan sulfate degradation,ksi_deg37
+Keratan sulfate degradation,ksi_deg34
+Keratan sulfate degradation,ksi_deg35
+Keratan sulfate degradation,ksii_core4_deg2
+Keratan sulfate degradation,ksi_deg38
+Keratan sulfate degradation,ksi_deg39
+Keratan sulfate degradation,core6
+Keratan sulfate degradation,C00059
+Keratan sulfate degradation,ksii_core4_deg3
+Keratan sulfate degradation,ksii_core2_deg8
+Keratan sulfate degradation,m2mn
+Keratan sulfate degradation,C00015
+Keratan sulfate degradation,ksi_deg26
+Keratan sulfate degradation,Tn_antigen
+Keratan sulfate degradation,ksii_core2_deg1
+Keratan sulfate degradation,C01019
+Keratan sulfate degradation,ksi_deg41
+Keratan sulfate degradation,ksi_deg40
+Keratan sulfate degradation,C00203
+Keratan sulfate degradation,ksii_core2_deg5
+Keratan sulfate degradation,ksi_deg21
+Keratan sulfate degradation,ksi_deg20
+Keratan sulfate degradation,ksii_core4_deg4
+Keratan sulfate degradation,ksi_deg22
+Keratan sulfate degradation,ksi_deg25
+Keratan sulfate degradation,ksi_deg24
+Keratan sulfate degradation,ksi_deg27
+Keratan sulfate degradation,ksii_core4_deg1
+Keratan sulfate degradation,ksi_deg29
+Keratan sulfate degradation,ksi_deg28
+Keratan sulfate degradation,ksii_core2_deg2
+Keratan sulfate degradation,ksii_core2_deg3
+Keratan sulfate degradation,ksii_core2_deg4
+Keratan sulfate degradation,ksii_core2
+Keratan sulfate degradation,ksii_core2_deg6
+Keratan sulfate degradation,ksii_core2_deg7
+Glycerolipid metabolism,C00681
+Glycerolipid metabolism,C01885
+Carnitine shuttle,tettet6crn
+Carnitine shuttle,ptdcacoa
+Carnitine shuttle,strdnccoa
+Carnitine shuttle,C00100
+Carnitine shuttle,ptdcacrn
+Carnitine shuttle,Rtotalcrn
+Carnitine shuttle,strdnccrn
+Carnitine shuttle,vacccrn
+Carnitine shuttle,dmhptcoa
+Carnitine shuttle,c226coa
+Carnitine shuttle,Rtotal3crn
+Carnitine shuttle,C05272
+Carnitine shuttle,Rtotalcoa
+Carnitine shuttle,lnlncacoa
+Carnitine shuttle,nrvnccrn
+Carnitine shuttle,tetpent3crn
+Carnitine shuttle,C03035
+Carnitine shuttle,arachdcoa
+Carnitine shuttle,dcsptn1coa
+Carnitine shuttle,arachdcrn
+Carnitine shuttle,Rtotal2coa
+Carnitine shuttle,elaidcrn
+Carnitine shuttle,od2coa
+Carnitine shuttle,C00412
+Carnitine shuttle,tetpent3coa
+Carnitine shuttle,clpndcoa
+Carnitine shuttle,c226crn
+Carnitine shuttle,hexccrn
+Carnitine shuttle,nrvnccoa
+Carnitine shuttle,hdcecrn
+Carnitine shuttle,hdcoa
+Carnitine shuttle,C02990
+Carnitine shuttle,C02593
+Carnitine shuttle,dlnlcgcoa
+Carnitine shuttle,vacccoa
+Carnitine shuttle,C00010
+Carnitine shuttle,tetpent6crn
+Carnitine shuttle,tetpent6coa
+Carnitine shuttle,adrncrn
+Carnitine shuttle,pcrn
+Carnitine shuttle,Rtotal2crn
+Carnitine shuttle,adrncoa
+Carnitine shuttle,C00154
+Carnitine shuttle,lneldccoa
+Carnitine shuttle,odecrn
+Carnitine shuttle,lnlncacrn
+Carnitine shuttle,lnlccoa
+Carnitine shuttle,tmndnccrn
+Carnitine shuttle,hexccoa
+Carnitine shuttle,lnlccrn
+Carnitine shuttle,lgnccrn
+Carnitine shuttle,hdd2crn
+Carnitine shuttle,lgnccoa
+Carnitine shuttle,C00318
+Carnitine shuttle,lnlncgcrn
+Carnitine shuttle,eicostetcrn
+Carnitine shuttle,arachcrn
+Carnitine shuttle,dlnlcgcrn
+Carnitine shuttle,odecoa
+Carnitine shuttle,clpndcrn
+Carnitine shuttle,ttdcrn
+Carnitine shuttle,hpdcacoa
+Carnitine shuttle,Rtotal3coa
+Carnitine shuttle,stcrn
+Carnitine shuttle,dcsptn1crn
+Carnitine shuttle,eicostetcoa
+Carnitine shuttle,dmhptcrn
+Carnitine shuttle,lneldccrn
+Carnitine shuttle,hpdcacrn
+Carnitine shuttle,tmndnccoa
+Carnitine shuttle,arachcoa
+Carnitine shuttle,tettet6coa
+3-oxo-10R-octadecatrienoate beta-oxidation,C00024
+3-oxo-10R-octadecatrienoate beta-oxidation,C00027
+3-oxo-10R-octadecatrienoate beta-oxidation,CE5306
+3-oxo-10R-octadecatrienoate beta-oxidation,CE5321
+3-oxo-10R-octadecatrienoate beta-oxidation,CE5322
+3-oxo-10R-octadecatrienoate beta-oxidation,CE5305
+3-oxo-10R-octadecatrienoate beta-oxidation,CE5324
+3-oxo-10R-octadecatrienoate beta-oxidation,CE5325
+3-oxo-10R-octadecatrienoate beta-oxidation,CE5326
+3-oxo-10R-octadecatrienoate beta-oxidation,CE5327
+3-oxo-10R-octadecatrienoate beta-oxidation,CE5328
+3-oxo-10R-octadecatrienoate beta-oxidation,CE5308
+3-oxo-10R-octadecatrienoate beta-oxidation,CE5309
+3-oxo-10R-octadecatrienoate beta-oxidation,C00010
+3-oxo-10R-octadecatrienoate beta-oxidation,CE5320
+3-oxo-10R-octadecatrienoate beta-oxidation,CE5307
+3-oxo-10R-octadecatrienoate beta-oxidation,CE5323
+3-oxo-10R-octadecatrienoate beta-oxidation,CE5315
+3-oxo-10R-octadecatrienoate beta-oxidation,CE5314
+3-oxo-10R-octadecatrienoate beta-oxidation,CE5317
+3-oxo-10R-octadecatrienoate beta-oxidation,CE5316
+3-oxo-10R-octadecatrienoate beta-oxidation,CE5311
+3-oxo-10R-octadecatrienoate beta-oxidation,CE5310
+3-oxo-10R-octadecatrienoate beta-oxidation,CE5313
+3-oxo-10R-octadecatrienoate beta-oxidation,CE5312
+3-oxo-10R-octadecatrienoate beta-oxidation,CE5319
+3-oxo-10R-octadecatrienoate beta-oxidation,CE5318
+Alkaloid biosynthesis II,C00010
+Alkaloid biosynthesis II,C00027
+Alkaloid biosynthesis II,C00020
+Alkaloid biosynthesis II,C02723
+Alkaloid biosynthesis II,C01416
+Alkaloid biosynthesis II,C00132
+Alkaloid biosynthesis II,C06178
+Alkaloid biosynthesis II,egme
+Alkaloid biosynthesis II,C01342
+Alkaloid biosynthesis II,C00180
+Vitamin B1 (thiamin) metabolism,C00010
+Vitamin B1 (thiamin) metabolism,C00024
+Vitamin B1 (thiamin) metabolism,C15972
+Vitamin B1 (thiamin) metabolism,C06157
+Vitamin B1 (thiamin) metabolism,C00020
+Vitamin B1 (thiamin) metabolism,C00068
+Vitamin B1 (thiamin) metabolism,C00322
+Vitamin B1 (thiamin) metabolism,C00454
+Vitamin B1 (thiamin) metabolism,C05125
+Vitamin B1 (thiamin) metabolism,C00022
+Vitamin B1 (thiamin) metabolism,C00378
+Vitamin B1 (thiamin) metabolism,C03028
+Vitamin B1 (thiamin) metabolism,C01081
+Vitamin B1 (thiamin) metabolism,C00026
+Vitamin B1 (thiamin) metabolism,C16255
+Vitamin B1 (thiamin) metabolism,C16254
+Vitamin B1 (thiamin) metabolism,C00091
+Vitamin B1 (thiamin) metabolism,C00201
+Vitamin B1 (thiamin) metabolism,C05381
+Vitamin B1 (thiamin) metabolism,C00527
+Glycosphingolipid biosynthesis - globoseries,C00035
+Glycosphingolipid biosynthesis - globoseries,C00015
+Glycosphingolipid biosynthesis - globoseries,C00055
+Glycosphingolipid biosynthesis - globoseries,G00094
+Glycosphingolipid biosynthesis - globoseries,C04925
+Glycosphingolipid biosynthesis - globoseries,C01290
+Glycosphingolipid biosynthesis - globoseries,C00052
+Glycosphingolipid biosynthesis - globoseries,C00325
+Glycosphingolipid biosynthesis - globoseries,C00128
+Glycosphingolipid biosynthesis - globoseries,C00984
+Glycosphingolipid biosynthesis - globoseries,C01132
+Glycosphingolipid biosynthesis - globoseries,C04737
+Glycosphingolipid biosynthesis - globoseries,G00095
+Glycosphingolipid biosynthesis - globoseries,G00093
+Glycosphingolipid biosynthesis - globoseries,C00203
+Glycosphingolipid biosynthesis - globoseries,C03272
+Histidine metabolism,C00025
+Histidine metabolism,C00024
+Histidine metabolism,C00027
+Histidine metabolism,C00026
+Histidine metabolism,C00021
+Histidine metabolism,C00020
+Histidine metabolism,C00101
+Histidine metabolism,CE7220
+Histidine metabolism,C03680
+Histidine metabolism,C05665
+Histidine metabolism,C05127
+Histidine metabolism,C00439
+Histidine metabolism,C00785
+Histidine metabolism,C00986
+Histidine metabolism,C00099
+Histidine metabolism,C00051
+Histidine metabolism,C00664
+Histidine metabolism,C01342
+Histidine metabolism,C00010
+Histidine metabolism,CE7217
+Histidine metabolism,C05828
+Histidine metabolism,C00014
+Histidine metabolism,C00019
+Histidine metabolism,C00135
+Histidine metabolism,C02835
+Histidine metabolism,C05827
+Histidine metabolism,CE2065
+Histidine metabolism,C05130
+Histidine metabolism,C01643
+Histidine metabolism,C00388
+Histidine metabolism,C00222
+Histidine metabolism,C00386
+Histidine metabolism,C02988
+Vitamin B5 - CoA biosynthesis from pantothenate,C00010
+Vitamin B5 - CoA biosynthesis from pantothenate,C00020
+Vitamin B5 - CoA biosynthesis from pantothenate,C00112
+Vitamin B5 - CoA biosynthesis from pantothenate,C04352
+Vitamin B5 - CoA biosynthesis from pantothenate,C00063
+Vitamin B5 - CoA biosynthesis from pantothenate,C04079
+Vitamin B5 - CoA biosynthesis from pantothenate,C03492
+Vitamin B5 - CoA biosynthesis from pantothenate,C00864
+Vitamin B5 - CoA biosynthesis from pantothenate,C01134
+Vitamin B5 - CoA biosynthesis from pantothenate,C00831
+Vitamin B5 - CoA biosynthesis from pantothenate,C00882
+Vitamin B5 - CoA biosynthesis from pantothenate,C00097
+Glycosylphosphatidylinositol(GPI)-anchor biosynthesis,C00010
+Glycosylphosphatidylinositol(GPI)-anchor biosynthesis,C00110
+Glycosylphosphatidylinositol(GPI)-anchor biosynthesis,C03862
+Glycosylphosphatidylinositol(GPI)-anchor biosynthesis,C00154
+Glycosylphosphatidylinositol(GPI)-anchor biosynthesis,C00350
+Glycosylphosphatidylinositol(GPI)-anchor biosynthesis,C00165
+Glycosphingolipid biosynthesis - lactoseries,C04910
+Glycosphingolipid biosynthesis - lactoseries,C04845
+Glycosphingolipid biosynthesis - lactoseries,C00035
+Glycosphingolipid biosynthesis - lactoseries,C00015
+Glycosphingolipid biosynthesis - lactoseries,C00128
+Glycosphingolipid biosynthesis - lactoseries,G00036
+Glycosphingolipid biosynthesis - lactoseries,G00037
+Glycosphingolipid biosynthesis - lactoseries,G00092
+Glycosphingolipid biosynthesis - lactoseries,C00325
+Glycosphingolipid biosynthesis - lactoseries,C00055
+Glycosphingolipid biosynthesis - lactoseries,C06131
+Glycosphingolipid biosynthesis - lactoseries,C06130
+Glycosphingolipid biosynthesis - lactoseries,C00052
+Glycosphingolipid biosynthesis - lactoseries,C00203
+Bile acid biosynthesis,C15610
+Bile acid biosynthesis,C05463
+Bile acid biosynthesis,CE1279
+Bile acid biosynthesis,C05461
+Bile acid biosynthesis,C05448
+Bile acid biosynthesis,C05449
+Bile acid biosynthesis,C00100
+Bile acid biosynthesis,C05465
+Bile acid biosynthesis,C05444
+Bile acid biosynthesis,C05445
+Bile acid biosynthesis,C05446
+Bile acid biosynthesis,C05447
+Bile acid biosynthesis,C00027
+Bile acid biosynthesis,C05122
+Bile acid biosynthesis,C04722
+Bile acid biosynthesis,C03594
+Bile acid biosynthesis,C15613
+Bile acid biosynthesis,CE5530
+Bile acid biosynthesis,C05460
+Bile acid biosynthesis,C01794
+Bile acid biosynthesis,CE5560
+Bile acid biosynthesis,C05467
+Bile acid biosynthesis,C17346
+Bile acid biosynthesis,C01301
+Bile acid biosynthesis,C01921
+Bile acid biosynthesis,CE5558
+Bile acid biosynthesis,C05337
+Bile acid biosynthesis,cholcoas
+Bile acid biosynthesis,C05462
+Bile acid biosynthesis,C02530
+Bile acid biosynthesis,C04760
+Bile acid biosynthesis,C03990
+Bile acid biosynthesis,C00037
+Bile acid biosynthesis,C00060
+Bile acid biosynthesis,CE4872
+Bile acid biosynthesis,C00020
+Bile acid biosynthesis,C05451
+Bile acid biosynthesis,CE4874
+Bile acid biosynthesis,C00010
+Bile acid biosynthesis,CE1277
+Bile acid biosynthesis,C05458
+Bile acid biosynthesis,CE1272
+Bile acid biosynthesis,C00016
+Bile acid biosynthesis,CE5559
+Bile acid biosynthesis,C05453
+Bile acid biosynthesis,C05452
+Bile acid biosynthesis,C15520
+Bile acid biosynthesis,C05450
+Bile acid biosynthesis,C05457
+Bile acid biosynthesis,CE1589
+Bile acid biosynthesis,C05455
+Bile acid biosynthesis,C05454
+Bile acid biosynthesis,C05466
+Bile acid biosynthesis,C17339
+Bile acid biosynthesis,C04554
+Bile acid biosynthesis,C00695
+Bile acid biosynthesis,C17335
+Bile acid biosynthesis,C00245
+Bile acid biosynthesis,C17337
+Bile acid biosynthesis,C17336
+Bile acid biosynthesis,C17331
+Bile acid biosynthesis,C17333
+Bile acid biosynthesis,C17332
+Bile acid biosynthesis,C15518
+Bile acid biosynthesis,CE1278
+Bile acid biosynthesis,C02528
+Bile acid biosynthesis,C04483
+Bile acid biosynthesis,C17345
+Bile acid biosynthesis,C04644
+Bile acid biosynthesis,C02592
+Bile acid biosynthesis,C01352
+Bile acid biosynthesis,C00040
+Bile acid biosynthesis,C15517
+Bile acid biosynthesis,C15516
+Bile acid biosynthesis,C00163
+Bile acid biosynthesis,C00187
+Bile acid biosynthesis,C15519
+Bile acid biosynthesis,C06341
+Bile acid biosynthesis,C17343
+Bile acid biosynthesis,C13550
+Bile acid biosynthesis,C06340
+Bile acid biosynthesis,CE0232
+Parathio degradation,C00283
+Parathio degradation,C06608
+Parathio degradation,C06607
+Parathio degradation,C06606
+Parathio degradation,C06604
+Parathio degradation,C00870
+Propanoate metabolism,C00024
+Propanoate metabolism,C00020
+Propanoate metabolism,C00100
+Propanoate metabolism,C00109
+Propanoate metabolism,C00683
+Propanoate metabolism,C00804
+Propanoate metabolism,C00036
+Propanoate metabolism,C02557
+Propanoate metabolism,C04253
+Propanoate metabolism,C05983
+Propanoate metabolism,C05668
+Propanoate metabolism,C02225
+Propanoate metabolism,C00091
+Propanoate metabolism,C06002
+Propanoate metabolism,C00010
+Propanoate metabolism,C05984
+Propanoate metabolism,C00016
+Propanoate metabolism,C00332
+Propanoate metabolism,C04225
+Propanoate metabolism,C01013
+Propanoate metabolism,C04570
+Propanoate metabolism,C01213
+Propanoate metabolism,C00083
+Propanoate metabolism,C00222
+Propanoate metabolism,C00164
+Propanoate metabolism,C01352
+Propanoate metabolism,C00894
+Propanoate metabolism,C04593
+Propanoate metabolism,C00163
+Propanoate metabolism,C05985
+Propanoate metabolism,C00207
+Blood Group Biosynthesis,acnacngal14acglcgalgluside_hs
+Blood Group Biosynthesis,fucgalfucgalacglcgalgluside_hs
+Blood Group Biosynthesis,C00128
+Blood Group Biosynthesis,C00325
+Blood Group Biosynthesis,acglcgalacglcgal14acglcgalgluside_hs
+Blood Group Biosynthesis,fucgalacglcgalgluside_hs
+Blood Group Biosynthesis,fuc14galacglcgalgluside_hs
+Blood Group Biosynthesis,fucfucgalacglcgalgluside_hs
+Blood Group Biosynthesis,fucgalacgalfucgalacglcgal14acglcgalgluside_hs
+Blood Group Biosynthesis,galfucgalacglcgalgluside_hs
+Blood Group Biosynthesis,fucgalacgalfuc12gal14acglcgalgluside_hs
+Blood Group Biosynthesis,acgalfucgalacglcgalgluside_hs
+Blood Group Biosynthesis,acglcgalgluside_hs
+Blood Group Biosynthesis,fuc132galacglcgal14acglcgalgluside_hs
+Blood Group Biosynthesis,galacglcgalgluside_hs
+Blood Group Biosynthesis,C00055
+Blood Group Biosynthesis,fucgalacglc13galacglcgal14acglcgalgluside_hs
+Blood Group Biosynthesis,acngal14acglcgalgluside_hs
+Blood Group Biosynthesis,fucfuc132galacglcgal14acglcgalgluside_hs
+Blood Group Biosynthesis,fucfucgalacglc13galacglcgal14acglcgalgluside_hs
+Blood Group Biosynthesis,fucfucfucgalacglc13galacglcgal14acglcgalgluside_hs
+Blood Group Biosynthesis,C00035
+Blood Group Biosynthesis,C00015
+Blood Group Biosynthesis,fucgalacglcgal14acglcgalgluside_hs
+Blood Group Biosynthesis,galacglcgalacglcgal14acglcgalgluside_hs
+Blood Group Biosynthesis,fucacgalfucgalacglcgalgluside_hs
+Blood Group Biosynthesis,fucgal14acglcgalgluside_hs
+Blood Group Biosynthesis,fucfucgalacglcgalacglcgal14acglcgalgluside_hs
+Blood Group Biosynthesis,fucfucfucgalacglcgal14acglcgalgluside_hs
+Blood Group Biosynthesis,fucacngalacglcgalgluside_hs
+Blood Group Biosynthesis,C00052
+Blood Group Biosynthesis,fuc12gal14acglcgalgluside_hs
+Blood Group Biosynthesis,gal14acglcgalgluside_hs
+Blood Group Biosynthesis,acngalacglcgalgluside_hs
+Blood Group Biosynthesis,galacgalfuc12gal14acglcgalgluside_hs
+Blood Group Biosynthesis,fuc13galacglcgal14acglcgalgluside_hs
+Blood Group Biosynthesis,galacglc13galacglcgal14acglcgalgluside_hs
+Blood Group Biosynthesis,C00043
+Blood Group Biosynthesis,galacglcgal14acglcgalgluside_hs
+Blood Group Biosynthesis,fucfucgalacglcgal14acglcgalgluside_hs
+Blood Group Biosynthesis,C00203
+Blood Group Biosynthesis,galacgalfucgalacglcgal14acglcgalgluside_hs
+Blood Group Biosynthesis,fucacngal14acglcgalgluside_hs
+Blood Group Biosynthesis,fucfuc12gal14acglcgalgluside_hs
+Electron transport chain,C00399
+Electron transport chain,C00125
+Electron transport chain,C00126
+Electron transport chain,C00390
+Electron transport chain,C00704
+Electron transport chain,C04570
+Electron transport chain,C04253
+Vitamin H (biotin) metabolism,C00120
+Vitamin H (biotin) metabolism,C00047
+Vitamin H (biotin) metabolism,C05552
+Vitamin H (biotin) metabolism,C00020
+Vitamin H (biotin) metabolism,C05921
+Biopterin metabolism,CE1951
+Biopterin metabolism,C00143
+Biopterin metabolism,CE6511
+Biopterin metabolism,C05923
+Biopterin metabolism,C05922
+Biopterin metabolism,C06148
+Biopterin metabolism,C00536
+Biopterin metabolism,C00272
+Biopterin metabolism,C04895
+Biopterin metabolism,C03684
+Biopterin metabolism,C03279
+Biopterin metabolism,C04874
+Biopterin metabolism,C00058
+Biopterin metabolism,CE2705
+Biopterin metabolism,C00079
+Biopterin metabolism,thbpt4acam
+Biopterin metabolism,C04244
+Biopterin metabolism,CE5236
+Biopterin metabolism,C00268
+Biopterin metabolism,C00082
+Biopterin metabolism,C00440
+Biopterin metabolism,C00044
+Vitamin E metabolism,CE5849
+Vitamin E metabolism,C00024
+Vitamin E metabolism,C00027
+Vitamin E metabolism,CE0812
+Vitamin E metabolism,CE5643
+Vitamin E metabolism,C00020
+Vitamin E metabolism,C00100
+Vitamin E metabolism,CE5848
+Vitamin E metabolism,CE5841
+Vitamin E metabolism,CE5840
+Vitamin E metabolism,CE5843
+Vitamin E metabolism,CE5842
+Vitamin E metabolism,CE5845
+Vitamin E metabolism,CE5721
+Vitamin E metabolism,CE5847
+Vitamin E metabolism,CE5723
+Vitamin E metabolism,CE6000
+Vitamin E metabolism,CE6219
+Vitamin E metabolism,CE5022
+Vitamin E metabolism,C11378
+Vitamin E metabolism,CE5021
+Vitamin E metabolism,CE5844
+Vitamin E metabolism,C02477
+Vitamin E metabolism,CE5838
+Vitamin E metabolism,CE7144
+Vitamin E metabolism,CE7145
+Vitamin E metabolism,C00601
+Vitamin E metabolism,C14153
+Vitamin E metabolism,CE7047
+Vitamin E metabolism,C00010
+Vitamin E metabolism,CE5986
+Vitamin E metabolism,CE5835
+Vitamin E metabolism,CE5837
+Vitamin E metabolism,CE5719
+Vitamin E metabolism,CE5718
+Vitamin E metabolism,CE5850
+Vitamin E metabolism,CE5851
+Vitamin E metabolism,CE5856
+Vitamin E metabolism,CE5855
+Vitamin E metabolism,CE1926
+Vitamin E metabolism,CE5899
+Vitamin E metabolism,CE1924
+Vitamin E metabolism,CE1925
+Vitamin E metabolism,CE5017
+Vitamin E metabolism,CE5846
+Vitamin E metabolism,CE4898
+Vitamin E metabolism,CE1928
+Vitamin E metabolism,CE7101
+Vitamin E metabolism,CE5655
+Vitamin E metabolism,C00088
+Vitamin E metabolism,CE7072
+Vitamin E metabolism,CE7073
+Vitamin E metabolism,CE7074
+Vitamin E metabolism,CE5839
+Androgen and estrogen biosynthesis and metabolism,C15496
+Androgen and estrogen biosynthesis and metabolism,C00027
+Androgen and estrogen biosynthesis and metabolism,C00021
+Androgen and estrogen biosynthesis and metabolism,C05301
+Androgen and estrogen biosynthesis and metabolism,C05300
+Androgen and estrogen biosynthesis and metabolism,C00028
+Androgen and estrogen biosynthesis and metabolism,C01227
+Androgen and estrogen biosynthesis and metabolism,C02538
+Androgen and estrogen biosynthesis and metabolism,C00535
+Androgen and estrogen biosynthesis and metabolism,C18045
+Androgen and estrogen biosynthesis and metabolism,C05294
+Androgen and estrogen biosynthesis and metabolism,C00704
+Androgen and estrogen biosynthesis and metabolism,C05290
+Androgen and estrogen biosynthesis and metabolism,C05293
+Androgen and estrogen biosynthesis and metabolism,C05299
+Androgen and estrogen biosynthesis and metabolism,C05298
+Androgen and estrogen biosynthesis and metabolism,C00015
+Androgen and estrogen biosynthesis and metabolism,C00019
+Androgen and estrogen biosynthesis and metabolism,C00951
+Androgen and estrogen biosynthesis and metabolism,CE2184
+Androgen and estrogen biosynthesis and metabolism,CE2186
+Androgen and estrogen biosynthesis and metabolism,CE2180
+Androgen and estrogen biosynthesis and metabolism,CE2183
+Androgen and estrogen biosynthesis and metabolism,CE2182
+Androgen and estrogen biosynthesis and metabolism,CE2189
+Androgen and estrogen biosynthesis and metabolism,C01335
+Androgen and estrogen biosynthesis and metabolism,C03917
+Androgen and estrogen biosynthesis and metabolism,CE5248
+Androgen and estrogen biosynthesis and metabolism,C05141
+Androgen and estrogen biosynthesis and metabolism,C05140
+Androgen and estrogen biosynthesis and metabolism,CE1356
+Androgen and estrogen biosynthesis and metabolism,C01953
+Androgen and estrogen biosynthesis and metabolism,CE1358
+Androgen and estrogen biosynthesis and metabolism,C18075
+Androgen and estrogen biosynthesis and metabolism,CE4712
+Androgen and estrogen biosynthesis and metabolism,C03772
+Androgen and estrogen biosynthesis and metabolism,C00167
+Androgen and estrogen biosynthesis and metabolism,C00674
+Androgen and estrogen biosynthesis and metabolism,C00069
+Androgen and estrogen biosynthesis and metabolism,C04373
+Androgen and estrogen biosynthesis and metabolism,C15498
+Androgen and estrogen biosynthesis and metabolism,C05504
+Androgen and estrogen biosynthesis and metabolism,C03170
+Androgen and estrogen biosynthesis and metabolism,C16736
+Androgen and estrogen biosynthesis and metabolism,C00667
+Androgen and estrogen biosynthesis and metabolism,C14497
+Androgen and estrogen biosynthesis and metabolism,C00662
+Androgen and estrogen biosynthesis and metabolism,CE5254
+Androgen and estrogen biosynthesis and metabolism,CE5255
+Androgen and estrogen biosynthesis and metabolism,CE5256
+Androgen and estrogen biosynthesis and metabolism,CE5250
+Androgen and estrogen biosynthesis and metabolism,C05302
+Androgen and estrogen biosynthesis and metabolism,CE5252
+Androgen and estrogen biosynthesis and metabolism,CE5253
+Androgen and estrogen biosynthesis and metabolism,C03161
+Androgen and estrogen biosynthesis and metabolism,C00468
+Androgen and estrogen biosynthesis and metabolism,C05503
+Androgen and estrogen biosynthesis and metabolism,C00280
+Androgen and estrogen biosynthesis and metabolism,CE5243
+Androgen and estrogen biosynthesis and metabolism,CE5242
+Androgen and estrogen biosynthesis and metabolism,CE5241
+Androgen and estrogen biosynthesis and metabolism,CE5240
+Androgen and estrogen biosynthesis and metabolism,CE5247
+Androgen and estrogen biosynthesis and metabolism,CE5246
+Androgen and estrogen biosynthesis and metabolism,CE5245
+Androgen and estrogen biosynthesis and metabolism,CE5244
+Androgen and estrogen biosynthesis and metabolism,CE5249
+Androgen and estrogen biosynthesis and metabolism,CE5239
+Androgen and estrogen biosynthesis and metabolism,C11131
+Androgen and estrogen biosynthesis and metabolism,C11133
+Androgen and estrogen biosynthesis and metabolism,C11132
+Androgen and estrogen biosynthesis and metabolism,C11135
+Androgen and estrogen biosynthesis and metabolism,C11134
+Androgen and estrogen biosynthesis and metabolism,C11136
+Androgen and estrogen biosynthesis and metabolism,C02090
+Androgen and estrogen biosynthesis and metabolism,C04295
+Androgen and estrogen biosynthesis and metabolism,C00054
+Androgen and estrogen biosynthesis and metabolism,C00051
+Androgen and estrogen biosynthesis and metabolism,C00053
+Androgen and estrogen biosynthesis and metabolism,C00059
+Androgen and estrogen biosynthesis and metabolism,C00030
+Androgen and estrogen biosynthesis and metabolism,CE6031
+Androgen and estrogen biosynthesis and metabolism,CE6032
+Androgen and estrogen biosynthesis and metabolism,CE2209
+Androgen and estrogen biosynthesis and metabolism,C16663
+Androgen and estrogen biosynthesis and metabolism,C16664
+Androgen and estrogen biosynthesis and metabolism,C18038
+Androgen and estrogen biosynthesis and metabolism,C05139
+Androgen and estrogen biosynthesis and metabolism,C00523
+Androgen and estrogen biosynthesis and metabolism,C05284
+Androgen and estrogen biosynthesis and metabolism,C05285
+Androgen and estrogen biosynthesis and metabolism,CE2179
+Androgen and estrogen biosynthesis and metabolism,C04555
+Androgen and estrogen biosynthesis and metabolism,C03024
+Androgen and estrogen biosynthesis and metabolism,CE5251
+"Glycine, serine, alanine and threonine metabolism",C00025
+"Glycine, serine, alanine and threonine metabolism",C00024
+"Glycine, serine, alanine and threonine metabolism",C00027
+"Glycine, serine, alanine and threonine metabolism",C00026
+"Glycine, serine, alanine and threonine metabolism",C00021
+"Glycine, serine, alanine and threonine metabolism",C00020
+"Glycine, serine, alanine and threonine metabolism",C00022
+"Glycine, serine, alanine and threonine metabolism",C00143
+"Glycine, serine, alanine and threonine metabolism",C00028
+"Glycine, serine, alanine and threonine metabolism",C02249
+"Glycine, serine, alanine and threonine metabolism",C03232
+"Glycine, serine, alanine and threonine metabolism",C01026
+"Glycine, serine, alanine and threonine metabolism",C01342
+"Glycine, serine, alanine and threonine metabolism",C00010
+"Glycine, serine, alanine and threonine metabolism",C00062
+"Glycine, serine, alanine and threonine metabolism",C00014
+"Glycine, serine, alanine and threonine metabolism",C00016
+"Glycine, serine, alanine and threonine metabolism",C00019
+"Glycine, serine, alanine and threonine metabolism",C00155
+"Glycine, serine, alanine and threonine metabolism",C02939
+"Glycine, serine, alanine and threonine metabolism",C00091
+"Glycine, serine, alanine and threonine metabolism",CE2020
+"Glycine, serine, alanine and threonine metabolism",CE2026
+"Glycine, serine, alanine and threonine metabolism",C01033
+"Glycine, serine, alanine and threonine metabolism",CE1554
+"Glycine, serine, alanine and threonine metabolism",C03451
+"Glycine, serine, alanine and threonine metabolism",C00719
+"Glycine, serine, alanine and threonine metabolism",C00546
+"Glycine, serine, alanine and threonine metabolism",C00886
+"Glycine, serine, alanine and threonine metabolism",C01635
+"Glycine, serine, alanine and threonine metabolism",C00256
+"Glycine, serine, alanine and threonine metabolism",C00258
+"Glycine, serine, alanine and threonine metabolism",C03508
+"Glycine, serine, alanine and threonine metabolism",C01005
+"Glycine, serine, alanine and threonine metabolism",CE4970
+"Glycine, serine, alanine and threonine metabolism",C01242
+"Glycine, serine, alanine and threonine metabolism",C00300
+"Glycine, serine, alanine and threonine metabolism",C02051
+"Glycine, serine, alanine and threonine metabolism",C01650
+"Glycine, serine, alanine and threonine metabolism",C00073
+"Glycine, serine, alanine and threonine metabolism",C00430
+"Glycine, serine, alanine and threonine metabolism",C00077
+"Glycine, serine, alanine and threonine metabolism",C01642
+"Glycine, serine, alanine and threonine metabolism",C00084
+"Glycine, serine, alanine and threonine metabolism",C03069
+"Glycine, serine, alanine and threonine metabolism",C00248
+"Glycine, serine, alanine and threonine metabolism",C01888
+"Glycine, serine, alanine and threonine metabolism",C06054
+"Glycine, serine, alanine and threonine metabolism",C06055
+"Glycine, serine, alanine and threonine metabolism",C00160
+"Glycine, serine, alanine and threonine metabolism",CE4969
+"Glycine, serine, alanine and threonine metabolism",CE4968
+"Glycine, serine, alanine and threonine metabolism",C00168
+"Glycine, serine, alanine and threonine metabolism",C00100
+"Glycine, serine, alanine and threonine metabolism",C00101
+"Glycine, serine, alanine and threonine metabolism",alpam
+"Glycine, serine, alanine and threonine metabolism",C00581
+"Glycine, serine, alanine and threonine metabolism",C00065
+"Glycine, serine, alanine and threonine metabolism",C00067
+"Glycine, serine, alanine and threonine metabolism",C00109
+"Glycine, serine, alanine and threonine metabolism",C01651
+"Glycine, serine, alanine and threonine metabolism",C00576
+"Glycine, serine, alanine and threonine metabolism",C01419
+"Glycine, serine, alanine and threonine metabolism",C01146
+"Glycine, serine, alanine and threonine metabolism",C00579
+"Glycine, serine, alanine and threonine metabolism",C02992
+"Glycine, serine, alanine and threonine metabolism",C00988
+"Glycine, serine, alanine and threonine metabolism",C00114
+"Glycine, serine, alanine and threonine metabolism",C05519
+"Glycine, serine, alanine and threonine metabolism",C02972
+"Glycine, serine, alanine and threonine metabolism",CE0469
+"Glycine, serine, alanine and threonine metabolism",C00188
+"Glycine, serine, alanine and threonine metabolism",C02412
+"Glycine, serine, alanine and threonine metabolism",C02553
+"Glycine, serine, alanine and threonine metabolism",C02218
+"Glycine, serine, alanine and threonine metabolism",C01352
+"Glycine, serine, alanine and threonine metabolism",C00051
+"Glycine, serine, alanine and threonine metabolism",C00197
+"Glycine, serine, alanine and threonine metabolism",C02305
+"Glycine, serine, alanine and threonine metabolism",C00213
+"Glycine, serine, alanine and threonine metabolism",C00037
+"Glycine, serine, alanine and threonine metabolism",C00033
+"Glycine, serine, alanine and threonine metabolism",C00030
+"Glycine, serine, alanine and threonine metabolism",C00133
+"Glycine, serine, alanine and threonine metabolism",C00937
+"Glycine, serine, alanine and threonine metabolism",C00630
+"Glycine, serine, alanine and threonine metabolism",C00041
+"Glycine, serine, alanine and threonine metabolism",C00048
+Caffeine metabolism,C13747
+Caffeine metabolism,C16365
+Caffeine metabolism,C16361
+Caffeine metabolism,C16360
+Caffeine metabolism,C16362
+Caffeine metabolism,C16358
+Caffeine metabolism,C16359
+Caffeine metabolism,C16355
+Caffeine metabolism,C16356
+Caffeine metabolism,C07480
+Caffeine metabolism,C16353
+Lipoate metabolism,C05752
+Lipoate metabolism,C00579
+Lipoate metabolism,CE2102
+Lipoate metabolism,C16237
+Lipoate metabolism,C16236
+Lipoate metabolism,C00725
+Lipoate metabolism,C00047
+Lipoate metabolism,C16239
+Heparan sulfate biosynthesis,G00157
+Heparan sulfate biosynthesis,G00162
+Drug metabolism - cytochrome P450,C16582
+Drug metabolism - cytochrome P450,C07572
+Drug metabolism - cytochrome P450,C16659
+Drug metabolism - cytochrome P450,C07888
+Drug metabolism - cytochrome P450,C11583
+Drug metabolism - cytochrome P450,C16578
+Drug metabolism - cytochrome P450,C16604
+Drug metabolism - cytochrome P450,C05011
+Drug metabolism - cytochrome P450,C16553
+Drug metabolism - cytochrome P450,C16550
+Drug metabolism - cytochrome P450,C16551
+Drug metabolism - cytochrome P450,C07108
+Drug metabolism - cytochrome P450,C07646
+Drug metabolism - cytochrome P450,C16610
+Drug metabolism - cytochrome P450,C16591
+Drug metabolism - cytochrome P450,C16596
+Drug metabolism - cytochrome P450,C16595
+Drug metabolism - cytochrome P450,C16601
+Drug metabolism - cytochrome P450,C16576
+Drug metabolism - cytochrome P450,C07047
+Drug metabolism - cytochrome P450,C16577
+Drug metabolism - cytochrome P450,C08012
+Drug metabolism - cytochrome P450,C07163
+Drug metabolism - cytochrome P450,C07643
+Drug metabolism - cytochrome P450,C07644
+Drug metabolism - cytochrome P450,C07645
+Drug metabolism - cytochrome P450,C16561
+Drug metabolism - cytochrome P450,C16560
+Drug metabolism - cytochrome P450,C06754
+Drug metabolism - cytochrome P450,C07501
+Drug metabolism - cytochrome P450,C06868
+Drug metabolism - cytochrome P450,C16549
+Drug metabolism - cytochrome P450,C16548
+Drug metabolism - cytochrome P450,C16545
+Drug metabolism - cytochrome P450,C16544
+Drug metabolism - cytochrome P450,C16547
+Drug metabolism - cytochrome P450,C16546
+Drug metabolism - cytochrome P450,C16612
+Drug metabolism - cytochrome P450,C16660
+Drug metabolism - cytochrome P450,C16661
+Drug metabolism - cytochrome P450,C16662
+Drug metabolism - cytochrome P450,C16609
+Drug metabolism - cytochrome P450,C07073
+Drug metabolism - cytochrome P450,C16643
+Drug metabolism - cytochrome P450,C16602
+Drug metabolism - cytochrome P450,C07030
+Drug metabolism - cytochrome P450,C16584
+Drug metabolism - cytochrome P450,C16587
+Drug metabolism - cytochrome P450,C16586
+Drug metabolism - cytochrome P450,C01516
+Drug metabolism - cytochrome P450,C16608
+Drug metabolism - cytochrome P450,C07496
+Drug metabolism - cytochrome P450,C06174
+Vitamin B9 (folate) metabolism,C00025
+Vitamin B9 (folate) metabolism,C09332
+Vitamin B9 (folate) metabolism,C04376
+Vitamin B9 (folate) metabolism,C00143
+Vitamin B9 (folate) metabolism,C00065
+Vitamin B9 (folate) metabolism,C03838
+Vitamin B9 (folate) metabolism,C01045
+Vitamin B9 (folate) metabolism,10fthf5glu
+Vitamin B9 (folate) metabolism,C00415
+Vitamin B9 (folate) metabolism,C00101
+Vitamin B9 (folate) metabolism,C05929
+Vitamin B9 (folate) metabolism,C05928
+Vitamin B9 (folate) metabolism,C01242
+Vitamin B9 (folate) metabolism,C00664
+Vitamin B9 (folate) metabolism,C00058
+Vitamin B9 (folate) metabolism,C01342
+Vitamin B9 (folate) metabolism,C03541
+Vitamin B9 (folate) metabolism,C00037
+Vitamin B9 (folate) metabolism,C00014
+Vitamin B9 (folate) metabolism,C00016
+Vitamin B9 (folate) metabolism,C02972
+Vitamin B9 (folate) metabolism,5thf
+Vitamin B9 (folate) metabolism,6thf
+Vitamin B9 (folate) metabolism,C00445
+Vitamin B9 (folate) metabolism,C00504
+Vitamin B9 (folate) metabolism,C00440
+Vitamin B9 (folate) metabolism,C00234
+Vitamin B9 (folate) metabolism,C00921
+Vitamin B9 (folate) metabolism,C01352
+Vitamin B9 (folate) metabolism,7thf
+Vitamin B9 (folate) metabolism,C03479
+Vitamin B9 (folate) metabolism,5dhf
+Vitamin B9 (folate) metabolism,C05930
+Tryptophan metabolism,C00025
+Tryptophan metabolism,C00024
+Tryptophan metabolism,C00027
+Tryptophan metabolism,C00026
+Tryptophan metabolism,C00021
+Tryptophan metabolism,C00020
+Tryptophan metabolism,CE2119
+Tryptophan metabolism,C00028
+Tryptophan metabolism,C03722
+Tryptophan metabolism,C05647
+Tryptophan metabolism,C05645
+Tryptophan metabolism,CE1395
+Tryptophan metabolism,C05643
+Tryptophan metabolism,C05640
+Tryptophan metabolism,C00780
+Tryptophan metabolism,C05648
+Tryptophan metabolism,C00704
+Tryptophan metabolism,C01342
+Tryptophan metabolism,C00010
+Tryptophan metabolism,C00014
+Tryptophan metabolism,C00016
+Tryptophan metabolism,C00019
+Tryptophan metabolism,C15605
+Tryptophan metabolism,C00067
+Tryptophan metabolism,thbpt4acam
+Tryptophan metabolism,C05651
+Tryptophan metabolism,C03512
+Tryptophan metabolism,C05653
+Tryptophan metabolism,C02693
+Tryptophan metabolism,C05660
+Tryptophan metabolism,C00398
+Tryptophan metabolism,CE5982
+Tryptophan metabolism,C00643
+Tryptophan metabolism,C02220
+Tryptophan metabolism,C00078
+Tryptophan metabolism,C00978
+Tryptophan metabolism,C00877
+Tryptophan metabolism,C05642
+Tryptophan metabolism,CE5860
+Tryptophan metabolism,C01252
+Tryptophan metabolism,C05637
+Tryptophan metabolism,C02406
+Tryptophan metabolism,C00108
+Tryptophan metabolism,C00272
+Tryptophan metabolism,CE1918
+Tryptophan metabolism,C01652
+Tryptophan metabolism,C02470
+Tryptophan metabolism,C01144
+Tryptophan metabolism,C06212
+Tryptophan metabolism,C06213
+Tryptophan metabolism,CE2949
+Tryptophan metabolism,CE2948
+Tryptophan metabolism,CE3140
+Tryptophan metabolism,CE2122
+Tryptophan metabolism,C00479
+Tryptophan metabolism,CE2947
+Tryptophan metabolism,C01717
+Tryptophan metabolism,CE3092
+Tryptophan metabolism,CE6205
+Tryptophan metabolism,CE5899
+Tryptophan metabolism,C03161
+Tryptophan metabolism,C00268
+Tryptophan metabolism,C00632
+Tryptophan metabolism,CE2152
+Tryptophan metabolism,CE2153
+Tryptophan metabolism,C02700
+Tryptophan metabolism,CE2095
+Tryptophan metabolism,C00328
+Tryptophan metabolism,CE3087
+Tryptophan metabolism,CE3086
+Tryptophan metabolism,C00322
+Tryptophan metabolism,C04409
+Tryptophan metabolism,C01352
+Tryptophan metabolism,C00051
+Tryptophan metabolism,C00058
+Tryptophan metabolism,C00030
+Tryptophan metabolism,C00331
+Tryptophan metabolism,C00332
+Tryptophan metabolism,C00936
+Tryptophan metabolism,C03824
+Tryptophan metabolism,C05636
+Tryptophan metabolism,C05635
+Tryptophan metabolism,C05634
+Tryptophan metabolism,C05639
+Tryptophan metabolism,C05638
+Tryptophan metabolism,C10164
+Tryptophan metabolism,C00637
+Tryptophan metabolism,C03227
+Tryptophan metabolism,C01598
+Tryptophan metabolism,C00525
+Tryptophan metabolism,C00527
+Tryptophan metabolism,C00041
+Tryptophan metabolism,C03024
+Tryptophan metabolism,C00954
+Glyoxylate and Dicarboxylate Metabolism,C00027
+Glyoxylate and Dicarboxylate Metabolism,xu1p-D
+Glyoxylate and Dicarboxylate Metabolism,C00111
+Glyoxylate and Dicarboxylate Metabolism,C00631
+Glyoxylate and Dicarboxylate Metabolism,C00258
+Glyoxylate and Dicarboxylate Metabolism,C00266
+Glyoxylate and Dicarboxylate Metabolism,C00310
+Glyoxylate and Dicarboxylate Metabolism,C00209
+Glyoxylate and Dicarboxylate Metabolism,C00160
+Glyoxylate and Dicarboxylate Metabolism,C00048
+Glyoxylate and Dicarboxylate Metabolism,C00168
+Glyoxylate and Dicarboxylate Metabolism,C00988
+Urea cycle/amino group metabolism,C00025
+Urea cycle/amino group metabolism,C00024
+Urea cycle/amino group metabolism,C00148
+Urea cycle/amino group metabolism,C01586
+Urea cycle/amino group metabolism,C00021
+Urea cycle/amino group metabolism,C00791
+Urea cycle/amino group metabolism,gudac
+Urea cycle/amino group metabolism,C00101
+Urea cycle/amino group metabolism,C00143
+Urea cycle/amino group metabolism,C00062
+Urea cycle/amino group metabolism,C00327
+Urea cycle/amino group metabolism,C05320
+Urea cycle/amino group metabolism,C04133
+Urea cycle/amino group metabolism,C02967
+Urea cycle/amino group metabolism,C03912
+Urea cycle/amino group metabolism,C03702
+Urea cycle/amino group metabolism,C02339
+Urea cycle/amino group metabolism,C02946
+Urea cycle/amino group metabolism,C02415
+Urea cycle/amino group metabolism,C00677
+Urea cycle/amino group metabolism,C00288
+Urea cycle/amino group metabolism,C04441
+Urea cycle/amino group metabolism,C00750
+Urea cycle/amino group metabolism,C04692
+Urea cycle/amino group metabolism,C00437
+Urea cycle/amino group metabolism,C04748
+Urea cycle/amino group metabolism,C04833
+Urea cycle/amino group metabolism,C04311
+Urea cycle/amino group metabolism,C02735
+Urea cycle/amino group metabolism,C00624
+Urea cycle/amino group metabolism,C04506
+Urea cycle/amino group metabolism,C01756
+Urea cycle/amino group metabolism,C05313
+Urea cycle/amino group metabolism,C02031
+Urea cycle/amino group metabolism,C03306
+Urea cycle/amino group metabolism,C00315
+Urea cycle/amino group metabolism,C00073
+Urea cycle/amino group metabolism,C00555
+Urea cycle/amino group metabolism,C00300
+Urea cycle/amino group metabolism,C00179
+Urea cycle/amino group metabolism,C03406
+Urea cycle/amino group metabolism,C00213
+Urea cycle/amino group metabolism,C06410
+Urea cycle/amino group metabolism,C00010
+Urea cycle/amino group metabolism,C00037
+Urea cycle/amino group metabolism,C01972
+Urea cycle/amino group metabolism,C00033
+Urea cycle/amino group metabolism,C00016
+Urea cycle/amino group metabolism,C01977
+Urea cycle/amino group metabolism,C01978
+Urea cycle/amino group metabolism,C00019
+Urea cycle/amino group metabolism,C00134
+Urea cycle/amino group metabolism,C00122
+Urea cycle/amino group metabolism,C00334
+Urea cycle/amino group metabolism,C00039
+Urea cycle/amino group metabolism,C16237
+Urea cycle/amino group metabolism,CE2934
+Urea cycle/amino group metabolism,C03711
+Urea cycle/amino group metabolism,C05198
+Urea cycle/amino group metabolism,C00170
+Urea cycle/amino group metabolism,C00856
+Urea cycle/amino group metabolism,C01137
+Urea cycle/amino group metabolism,C16239
+Urea cycle/amino group metabolism,C00026
+Urea cycle/amino group metabolism,C00087
+Urea cycle/amino group metabolism,C00086
+Urea cycle/amino group metabolism,C05752
+Urea cycle/amino group metabolism,C00242
+Urea cycle/amino group metabolism,C16236
+Urea cycle/amino group metabolism,C05206
+Urea cycle/amino group metabolism,C01165
+Urea cycle/amino group metabolism,C05200
+Urea cycle/amino group metabolism,C03542
+Urea cycle/amino group metabolism,C01449
+Urea cycle/amino group metabolism,C01352
+Urea cycle/amino group metabolism,C03287
+Urea cycle/amino group metabolism,C06409
+Urea cycle/amino group metabolism,C01250
+Urea cycle/amino group metabolism,C00788
+Urea cycle/amino group metabolism,C00547
+Urea cycle/amino group metabolism,C00049
+Urea cycle/amino group metabolism,C01602
+Urea cycle/amino group metabolism,C00169
+Urea cycle/amino group metabolism,C05936
+Urea cycle/amino group metabolism,pcreat
+De novo fatty acid biosynthesis,C00024
+De novo fatty acid biosynthesis,C00020
+De novo fatty acid biosynthesis,C04419
+De novo fatty acid biosynthesis,C03939
+De novo fatty acid biosynthesis,C03035
+De novo fatty acid biosynthesis,C04633
+De novo fatty acid biosynthesis,clpndcoa
+De novo fatty acid biosynthesis,C03688
+De novo fatty acid biosynthesis,C00010
+De novo fatty acid biosynthesis,C01832
+De novo fatty acid biosynthesis,C00154
+De novo fatty acid biosynthesis,C16162
+De novo fatty acid biosynthesis,C16165
+De novo fatty acid biosynthesis,lnlccoa
+De novo fatty acid biosynthesis,C03595
+De novo fatty acid biosynthesis,C16169
+De novo fatty acid biosynthesis,C05756
+De novo fatty acid biosynthesis,C05223
+De novo fatty acid biosynthesis,C00229
+De novo fatty acid biosynthesis,C04620
+De novo fatty acid biosynthesis,C01530
+De novo fatty acid biosynthesis,CE5157
+De novo fatty acid biosynthesis,C00712
+De novo fatty acid biosynthesis,C06249
+De novo fatty acid biosynthesis,CE5162
+De novo fatty acid biosynthesis,CE5161
+De novo fatty acid biosynthesis,C00412
+De novo fatty acid biosynthesis,C02050
+De novo fatty acid biosynthesis,C02593
+De novo fatty acid biosynthesis,C02249
+De novo fatty acid biosynthesis,lneldccoa
+De novo fatty acid biosynthesis,CE2248
+De novo fatty acid biosynthesis,CE2249
+De novo fatty acid biosynthesis,CE2242
+De novo fatty acid biosynthesis,CE2243
+De novo fatty acid biosynthesis,C04246
+De novo fatty acid biosynthesis,CE2246
+De novo fatty acid biosynthesis,CE2247
+De novo fatty acid biosynthesis,CE2244
+De novo fatty acid biosynthesis,CE2245
+De novo fatty acid biosynthesis,C06427
+De novo fatty acid biosynthesis,C06426
+De novo fatty acid biosynthesis,C06425
+De novo fatty acid biosynthesis,C06424
+De novo fatty acid biosynthesis,C00083
+De novo fatty acid biosynthesis,C05921
+De novo fatty acid biosynthesis,C00249
+De novo fatty acid biosynthesis,C06429
+De novo fatty acid biosynthesis,C06428
+De novo fatty acid biosynthesis,CE5158
+De novo fatty acid biosynthesis,C02041
+De novo fatty acid biosynthesis,C08281
+De novo fatty acid biosynthesis,C01944
+De novo fatty acid biosynthesis,CE2547
+De novo fatty acid biosynthesis,CE2254
+De novo fatty acid biosynthesis,CE2257
+De novo fatty acid biosynthesis,CE0852
+De novo fatty acid biosynthesis,C05764
+De novo fatty acid biosynthesis,C05761
+De novo fatty acid biosynthesis,C05760
+De novo fatty acid biosynthesis,C05763
+De novo fatty acid biosynthesis,C05762
+De novo fatty acid biosynthesis,CE5148
+De novo fatty acid biosynthesis,CE0102
+De novo fatty acid biosynthesis,od2coa
+De novo fatty acid biosynthesis,hdcoa
+De novo fatty acid biosynthesis,dlnlcgcoa
+De novo fatty acid biosynthesis,C02679
+De novo fatty acid biosynthesis,C06250
+De novo fatty acid biosynthesis,C05750
+De novo fatty acid biosynthesis,C05751
+De novo fatty acid biosynthesis,C05752
+De novo fatty acid biosynthesis,C05753
+De novo fatty acid biosynthesis,C05754
+De novo fatty acid biosynthesis,C05755
+De novo fatty acid biosynthesis,CE5159
+De novo fatty acid biosynthesis,C05757
+De novo fatty acid biosynthesis,C05758
+De novo fatty acid biosynthesis,C05759
+De novo fatty acid biosynthesis,CE5155
+De novo fatty acid biosynthesis,CE5154
+De novo fatty acid biosynthesis,CE5153
+De novo fatty acid biosynthesis,CE5151
+De novo fatty acid biosynthesis,CE5150
+De novo fatty acid biosynthesis,C03242
+De novo fatty acid biosynthesis,tmndnccoa
+De novo fatty acid biosynthesis,odecoa
+De novo fatty acid biosynthesis,C00288
+De novo fatty acid biosynthesis,C05274
+De novo fatty acid biosynthesis,C00510
+De novo fatty acid biosynthesis,C05749
+De novo fatty acid biosynthesis,C05748
+De novo fatty acid biosynthesis,C05747
+De novo fatty acid biosynthesis,C05746
+De novo fatty acid biosynthesis,C05745
+De novo fatty acid biosynthesis,C05744
+De novo fatty acid biosynthesis,C04618
+De novo fatty acid biosynthesis,C04619
+De novo fatty acid biosynthesis,C00054
+De novo fatty acid biosynthesis,C01209
+De novo fatty acid biosynthesis,C00219
+De novo fatty acid biosynthesis,CE2512
+De novo fatty acid biosynthesis,CE2513
+De novo fatty acid biosynthesis,CE2510
+De novo fatty acid biosynthesis,C04688
+De novo fatty acid biosynthesis,C01595
+Vitamin A (retinol) metabolism,C00027
+Vitamin A (retinol) metabolism,C15492
+Vitamin A (retinol) metabolism,CE6579
+Vitamin A (retinol) metabolism,CE5776
+Vitamin A (retinol) metabolism,CE5594
+Vitamin A (retinol) metabolism,CE2953
+Vitamin A (retinol) metabolism,retnglc
+Vitamin A (retinol) metabolism,C00028
+Vitamin A (retinol) metabolism,CE1617
+Vitamin A (retinol) metabolism,CE5755
+Vitamin A (retinol) metabolism,C16681
+Vitamin A (retinol) metabolism,CE5775
+Vitamin A (retinol) metabolism,CE5747
+Vitamin A (retinol) metabolism,13-cis-retnglc
+Vitamin A (retinol) metabolism,CE5575
+Vitamin A (retinol) metabolism,CE5014
+Vitamin A (retinol) metabolism,C15493
+Vitamin A (retinol) metabolism,C02075
+Vitamin A (retinol) metabolism,CE2961
+Vitamin A (retinol) metabolism,CE2960
+Vitamin A (retinol) metabolism,C16679
+Vitamin A (retinol) metabolism,C16677
+Vitamin A (retinol) metabolism,retinal-11-cis
+Vitamin A (retinol) metabolism,C02094
+Vitamin A (retinol) metabolism,retinol-cis-13
+Vitamin A (retinol) metabolism,retinol-cis-11
+Vitamin A (retinol) metabolism,C00167
+Vitamin A (retinol) metabolism,13-cis-retn
+Vitamin A (retinol) metabolism,C00020
+Vitamin A (retinol) metabolism,C00473
+Vitamin A (retinol) metabolism,Rtotal2coa
+Vitamin A (retinol) metabolism,C00010
+Vitamin A (retinol) metabolism,CE5589
+Vitamin A (retinol) metabolism,C16680
+Vitamin A (retinol) metabolism,C00376
+Vitamin A (retinol) metabolism,C00015
+Vitamin A (retinol) metabolism,C00030
+Vitamin A (retinol) metabolism,retfa
+Vitamin A (retinol) metabolism,C11061
+Vitamin A (retinol) metabolism,C00350
+Vitamin A (retinol) metabolism,caro
+Vitamin A (retinol) metabolism,CE2959
+Vitamin A (retinol) metabolism,CE5016
+Vitamin A (retinol) metabolism,CE5754
+Vitamin A (retinol) metabolism,CE5757
+Vitamin A (retinol) metabolism,CE5756
+Vitamin A (retinol) metabolism,retinal-cis-9
+Vitamin A (retinol) metabolism,CE5013
+Vitamin A (retinol) metabolism,CE5753
+Vitamin A (retinol) metabolism,CE5752
+Vitamin A (retinol) metabolism,CE6585
+Vitamin A (retinol) metabolism,CE6584
+Vitamin A (retinol) metabolism,CE5653
+Vitamin A (retinol) metabolism,CE6583
+Vitamin A (retinol) metabolism,C02110
+Vitamin A (retinol) metabolism,CE5932
+Vitamin A (retinol) metabolism,C03455
+Vitamin A (retinol) metabolism,CE2962
+Vitamin A (retinol) metabolism,CE2958
+Vitamin A (retinol) metabolism,C00040
+Vitamin A (retinol) metabolism,CE1754
+Vitamin A (retinol) metabolism,CE5590
+Vitamin A (retinol) metabolism,CE2952
+Vitamin A (retinol) metabolism,C00899
+Vitamin A (retinol) metabolism,CE2956
+Vitamin A (retinol) metabolism,C00416
+Vitamin A (retinol) metabolism,C00777
+"Valine, leucine and isoleucine degradation",C00025
+"Valine, leucine and isoleucine degradation",C00068
+"Valine, leucine and isoleucine degradation",C00027
+"Valine, leucine and isoleucine degradation",C00026
+"Valine, leucine and isoleucine degradation",C00020
+"Valine, leucine and isoleucine degradation",C00100
+"Valine, leucine and isoleucine degradation",C00024
+"Valine, leucine and isoleucine degradation",C00349
+"Valine, leucine and isoleucine degradation",C00141
+"Valine, leucine and isoleucine degradation",C00288
+"Valine, leucine and isoleucine degradation",C05998
+"Valine, leucine and isoleucine degradation",C04405
+"Valine, leucine and isoleucine degradation",C00123
+"Valine, leucine and isoleucine degradation",C05118
+"Valine, leucine and isoleucine degradation",C00183
+"Valine, leucine and isoleucine degradation",C00014
+"Valine, leucine and isoleucine degradation",C02554
+"Valine, leucine and isoleucine degradation",C15980
+"Valine, leucine and isoleucine degradation",C00164
+"Valine, leucine and isoleucine degradation",C01653
+"Valine, leucine and isoleucine degradation",C00016
+"Valine, leucine and isoleucine degradation",C00042
+"Valine, leucine and isoleucine degradation",C03460
+"Valine, leucine and isoleucine degradation",C01188
+"Valine, leucine and isoleucine degradation",C00704
+"Valine, leucine and isoleucine degradation",C03465
+"Valine, leucine and isoleucine degradation",C00356
+"Valine, leucine and isoleucine degradation",C06001
+"Valine, leucine and isoleucine degradation",C00091
+"Valine, leucine and isoleucine degradation",C00233
+"Valine, leucine and isoleucine degradation",C03345
+"Valine, leucine and isoleucine degradation",C03344
+"Valine, leucine and isoleucine degradation",C00010
+"Valine, leucine and isoleucine degradation",C03231
+"Valine, leucine and isoleucine degradation",C15973
+"Valine, leucine and isoleucine degradation",C15972
+"Valine, leucine and isoleucine degradation",C15975
+"Valine, leucine and isoleucine degradation",C15974
+"Valine, leucine and isoleucine degradation",C15977
+"Valine, leucine and isoleucine degradation",C15976
+"Valine, leucine and isoleucine degradation",C15979
+"Valine, leucine and isoleucine degradation",C15978
+"Valine, leucine and isoleucine degradation",C00332
+"Valine, leucine and isoleucine degradation",C02939
+"Valine, leucine and isoleucine degradation",CE2028
+"Valine, leucine and isoleucine degradation",C06000
+"Valine, leucine and isoleucine degradation",CE5068
+"Valine, leucine and isoleucine degradation",C03127
+"Valine, leucine and isoleucine degradation",C06002
+"Valine, leucine and isoleucine degradation",C00630
+"Valine, leucine and isoleucine degradation",C03069
+"Valine, leucine and isoleucine degradation",C01644
+"Valine, leucine and isoleucine degradation",C01645
+"Valine, leucine and isoleucine degradation",C00248
+"Valine, leucine and isoleucine degradation",C00407
+"Valine, leucine and isoleucine degradation",C00683
+"Valine, leucine and isoleucine degradation",C01033
+"Valine, leucine and isoleucine degradation",C05119
+"Valine, leucine and isoleucine degradation",C03284
+"Valine, leucine and isoleucine degradation",C00671
+"Valine, leucine and isoleucine degradation",C01352
+"Valine, leucine and isoleucine degradation",CE5875
+"Valine, leucine and isoleucine degradation",C01213
+"Valine, leucine and isoleucine degradation",C02170
+"Valine, leucine and isoleucine degradation",C02047
+Fatty Acid Metabolism,C00024
+Fatty Acid Metabolism,C00027
+Fatty Acid Metabolism,C05223
+Fatty Acid Metabolism,ocdcyaACP
+Fatty Acid Metabolism,C01944
+Fatty Acid Metabolism,hdeACP
+Fatty Acid Metabolism,C00798
+Fatty Acid Metabolism,ttccoa
+Fatty Acid Metabolism,C00288
+Fatty Acid Metabolism,lnlcACP
+Fatty Acid Metabolism,C02571
+Fatty Acid Metabolism,C00116
+Fatty Acid Metabolism,acACP
+Fatty Acid Metabolism,C05259
+Fatty Acid Metabolism,C05272
+Fatty Acid Metabolism,C05274
+Fatty Acid Metabolism,lpchol_hs
+Fatty Acid Metabolism,hdcea
+Fatty Acid Metabolism,C05761
+Fatty Acid Metabolism,C05102
+Fatty Acid Metabolism,mag_hs
+Fatty Acid Metabolism,C01607
+Fatty Acid Metabolism,C01209
+Fatty Acid Metabolism,3ohxccoa
+Fatty Acid Metabolism,octeACP
+Fatty Acid Metabolism,C00318
+Fatty Acid Metabolism,C02593
+Fatty Acid Metabolism,C05764
+Fatty Acid Metabolism,C02679
+Fatty Acid Metabolism,C00010
+Fatty Acid Metabolism,xolest2_hs
+Fatty Acid Metabolism,tdeACP
+Fatty Acid Metabolism,ocdcya
+Fatty Acid Metabolism,C01832
+Fatty Acid Metabolism,C00071
+Fatty Acid Metabolism,C00154
+Fatty Acid Metabolism,Rtotal
+Fatty Acid Metabolism,dmnoncoa
+Fatty Acid Metabolism,ocdcaACP
+Fatty Acid Metabolism,C03221
+Fatty Acid Metabolism,pchol_hs
+Fatty Acid Metabolism,C05265
+Fatty Acid Metabolism,lneldc
+Fatty Acid Metabolism,C05261
+Fatty Acid Metabolism,3ohodcoa
+Fatty Acid Metabolism,C05263
+Fatty Acid Metabolism,C00226
+Fatty Acid Metabolism,C06424
+Fatty Acid Metabolism,C00083
+Fatty Acid Metabolism,ttdcea
+Fatty Acid Metabolism,C00249
+Fatty Acid Metabolism,C00058
+Fatty Acid Metabolism,dag_hs
+Fatty Acid Metabolism,C01595
+Fatty Acid Metabolism,Rtotal2
+Fatty Acid Metabolism,C00229
+Fatty Acid Metabolism,ocdcea
+Fatty Acid Metabolism,C01530
+Fatty Acid Metabolism,lneldcACP
+Fatty Acid Metabolism,C00162
+Fatty Acid Metabolism,C00187
+Fatty Acid Metabolism,dd3coa
+Fatty Acid Metabolism,dmnoncrn
+Glycosaminoglycan degradation,G13043
+Glycosaminoglycan degradation,G13038
+Glycosaminoglycan degradation,G13040
+Glycosaminoglycan degradation,G02632
+Glycosaminoglycan degradation,G12336
+Glycosaminoglycan degradation,G09660
+Glycosaminoglycan degradation,G13033
+Glycosaminoglycan degradation,G13031
+Glycosaminoglycan degradation,G13036
+Glycosaminoglycan degradation,G13042
+Glycosaminoglycan degradation,G13041
+Glycosaminoglycan degradation,G13037
+Glycosaminoglycan degradation,G13032
+Glycosaminoglycan degradation,G06780
+Glycosaminoglycan degradation,G13039
+Glycosaminoglycan degradation,G08421
+Glycosaminoglycan degradation,G13034
+Glycosaminoglycan degradation,G13035
+Glycosaminoglycan degradation,G00872
+Fatty acid oxidation,C00024
+Fatty acid oxidation,C00027
+Fatty acid oxidation,strdnccoa
+Fatty acid oxidation,C00100
+Fatty acid oxidation,C01944
+Fatty acid oxidation,q10h2
+Fatty acid oxidation,dmhptcoa
+Fatty acid oxidation,etfrd
+Fatty acid oxidation,C03035
+Fatty acid oxidation,etfox
+Fatty acid oxidation,dmnoncoa
+Fatty acid oxidation,arachdcoa
+Fatty acid oxidation,dcsptn1coa
+Fatty acid oxidation,ptdcacoa
+Fatty acid oxidation,C00412
+Fatty acid oxidation,od2coa
+Fatty acid oxidation,hdcoa
+Fatty acid oxidation,C02593
+Fatty acid oxidation,dlnlcgcoa
+Fatty acid oxidation,vacccoa
+Fatty acid oxidation,C00010
+Fatty acid oxidation,C00016
+Fatty acid oxidation,adrncoa
+Fatty acid oxidation,C00154
+Fatty acid oxidation,lneldccoa
+Fatty acid oxidation,lnlccoa
+Fatty acid oxidation,c226coa
+Fatty acid oxidation,lnlncacoa
+Fatty acid oxidation,C00399
+Fatty acid oxidation,odecoa
+Fatty acid oxidation,hpdcacoa
+Fatty acid oxidation,C01352
+Fatty acid oxidation,eicostetcoa
+Fatty acid oxidation,tmndnccoa
+Fatty acid oxidation,arachcoa
+Fructose and mannose metabolism,C00325
+Fructose and mannose metabolism,C14830
+Fructose and mannose metabolism,C03812
+Fructose and mannose metabolism,C05378
+Fructose and mannose metabolism,C00577
+Fructose and mannose metabolism,C01222
+Fructose and mannose metabolism,C00275
+Fructose and mannose metabolism,C01019
+Fructose and mannose metabolism,C00665
+Fructose and mannose metabolism,C00095
+Fructose and mannose metabolism,C00661
+Fructose and mannose metabolism,C00159
+Fructose and mannose metabolism,C00035
+Fructose and mannose metabolism,C00111
+Fructose and mannose metabolism,C00031
+Fructose and mannose metabolism,CE3074
+Fructose and mannose metabolism,CE3075
+Fructose and mannose metabolism,C00085
+Fructose and mannose metabolism,CE1787
+Fructose and mannose metabolism,C00794
+Fructose and mannose metabolism,C00354
+Fructose and mannose metabolism,C05345
+Fructose and mannose metabolism,C00636
+Fructose and mannose metabolism,C00267
+Fructose and mannose metabolism,CE2848
+Fructose and mannose metabolism,C02976
+Fructose and mannose metabolism,C00096
+Fructose and mannose metabolism,C00044
+Fructose and mannose metabolism,C02985
+Fructose and mannose metabolism,C01094
+Fructose and mannose metabolism,C03693
+Fructose and mannose metabolism,CE2846
+Fructose and mannose metabolism,CE2847
+ROS Detoxification,C00027
+ROS Detoxification,C00704
+Xenobiotics metabolism,C07535
+Xenobiotics metabolism,C05851
+Xenobiotics metabolism,C00054
+Xenobiotics metabolism,C00829
+Xenobiotics metabolism,C06790
+Xenobiotics metabolism,C00051
+Xenobiotics metabolism,C00015
+Xenobiotics metabolism,C00053
+Xenobiotics metabolism,CN0023
+Xenobiotics metabolism,CN0022
+Xenobiotics metabolism,CN0021
+Xenobiotics metabolism,CN0020
+Xenobiotics metabolism,4nphsf
+Xenobiotics metabolism,C14839
+Xenobiotics metabolism,C02617
+Xenobiotics metabolism,C01327
+Xenobiotics metabolism,C14796
+Xenobiotics metabolism,C14797
+Xenobiotics metabolism,C14792
+Xenobiotics metabolism,C14793
+Xenobiotics metabolism,C14790
+Xenobiotics metabolism,C14791
+Xenobiotics metabolism,C06755
+Xenobiotics metabolism,C14798
+Xenobiotics metabolism,C14799
+Xenobiotics metabolism,C00870
+Xenobiotics metabolism,C14856
+Xenobiotics metabolism,C11088
+Xenobiotics metabolism,C14846
+Xenobiotics metabolism,C14847
+Xenobiotics metabolism,C14844
+Xenobiotics metabolism,C06424
+Xenobiotics metabolism,C14842
+Xenobiotics metabolism,C14843
+Xenobiotics metabolism,C14840
+Xenobiotics metabolism,C14841
+Xenobiotics metabolism,C00249
+Xenobiotics metabolism,C14852
+Xenobiotics metabolism,C14848
+Xenobiotics metabolism,C14849
+Xenobiotics metabolism,C11148
+Xenobiotics metabolism,C11149
+Xenobiotics metabolism,C00167
+Xenobiotics metabolism,C11713
+Xenobiotics metabolism,C11714
+Xenobiotics metabolism,C14785
+Xenobiotics metabolism,C14784
+Xenobiotics metabolism,C14787
+Xenobiotics metabolism,C14786
+Xenobiotics metabolism,C14783
+Xenobiotics metabolism,C14789
+Xenobiotics metabolism,C14788
+Xenobiotics metabolism,C14855
+Xenobiotics metabolism,C14854
+Xenobiotics metabolism,C14857
+Xenobiotics metabolism,C06899
+Xenobiotics metabolism,C14851
+Xenobiotics metabolism,C14850
+Xenobiotics metabolism,C14853
+Xenobiotics metabolism,C11150
+Xenobiotics metabolism,C14859
+Xenobiotics metabolism,C14858
+Xenobiotics metabolism,C14556
+Xenobiotics metabolism,C02679
+Xenobiotics metabolism,C14845
+Xenobiotics metabolism,C14860
+Xenobiotics metabolism,C14861
+Xenobiotics metabolism,C14862
+Xenobiotics metabolism,C14863
+Xenobiotics metabolism,C14864
+Xenobiotics metabolism,C14865
+Xenobiotics metabolism,C14866
+Xenobiotics metabolism,C14867
+Xenobiotics metabolism,C14868
+Xenobiotics metabolism,C14869
+Xenobiotics metabolism,C06205
+Xenobiotics metabolism,C11036
+Xenobiotics metabolism,C14039
+Xenobiotics metabolism,C14877
+Xenobiotics metabolism,C14876
+Xenobiotics metabolism,C14875
+Xenobiotics metabolism,C14874
+Xenobiotics metabolism,C14873
+Xenobiotics metabolism,C14872
+Xenobiotics metabolism,C14871
+Xenobiotics metabolism,C14870
+Xenobiotics metabolism,CN0012
+Xenobiotics metabolism,CN0013
+Xenobiotics metabolism,CN0010
+Xenobiotics metabolism,CN0011
+Xenobiotics metabolism,CN0016
+Xenobiotics metabolism,CN0017
+Xenobiotics metabolism,CN0014
+Xenobiotics metabolism,CN0015
+Xenobiotics metabolism,CN0018
+Xenobiotics metabolism,CN0019
+Xenobiotics metabolism,C03012
+Xenobiotics metabolism,C14453
+Xenobiotics metabolism,C00132
+Xenobiotics metabolism,C14802
+Xenobiotics metabolism,C14803
+Xenobiotics metabolism,C14800
+Xenobiotics metabolism,C14801
+Xenobiotics metabolism,C14806
+Xenobiotics metabolism,C14804
+Xenobiotics metabolism,C14805
+Xenobiotics metabolism,C13645
+Xenobiotics metabolism,CN0009
+Xenobiotics metabolism,C07490
+Xenobiotics metabolism,C14040
+Saturated fatty acids beta-oxidation,C01944
+Saturated fatty acids beta-oxidation,C00024
+Saturated fatty acids beta-oxidation,C02990
+Saturated fatty acids beta-oxidation,C05259
+Saturated fatty acids beta-oxidation,C05258
+Saturated fatty acids beta-oxidation,C05273
+Saturated fatty acids beta-oxidation,C05272
+Saturated fatty acids beta-oxidation,C05271
+Saturated fatty acids beta-oxidation,C05270
+Saturated fatty acids beta-oxidation,C05276
+Saturated fatty acids beta-oxidation,C05275
+Saturated fatty acids beta-oxidation,C05274
+Saturated fatty acids beta-oxidation,C01144
+Saturated fatty acids beta-oxidation,C00318
+Saturated fatty acids beta-oxidation,C02593
+Saturated fatty acids beta-oxidation,C00010
+Saturated fatty acids beta-oxidation,C00016
+Saturated fatty acids beta-oxidation,C01832
+Saturated fatty acids beta-oxidation,C00136
+Saturated fatty acids beta-oxidation,C00332
+Saturated fatty acids beta-oxidation,C00154
+Saturated fatty acids beta-oxidation,C05268
+Saturated fatty acids beta-oxidation,C05269
+Saturated fatty acids beta-oxidation,C05264
+Saturated fatty acids beta-oxidation,C05265
+Saturated fatty acids beta-oxidation,C05266
+Saturated fatty acids beta-oxidation,C05267
+Saturated fatty acids beta-oxidation,C05260
+Saturated fatty acids beta-oxidation,C05261
+Saturated fatty acids beta-oxidation,C05262
+Saturated fatty acids beta-oxidation,C05263
+Saturated fatty acids beta-oxidation,C03221
+Saturated fatty acids beta-oxidation,C00249
+Saturated fatty acids beta-oxidation,C00527
+Saturated fatty acids beta-oxidation,C01352
+Saturated fatty acids beta-oxidation,C00877
+CoA Catabolism,C00010
+CoA Catabolism,C01678
+CoA Catabolism,C00020
+CoA Catabolism,C00831
+CoA Catabolism,C00864
+CoA Catabolism,C01134
+CoA Catabolism,C00882
+Omega-3 fatty acid metabolism,CE4828
+Omega-3 fatty acid metabolism,C00024
+Omega-3 fatty acid metabolism,C00027
+Omega-3 fatty acid metabolism,C00020
+Omega-3 fatty acid metabolism,CE4809
+Omega-3 fatty acid metabolism,CE4821
+Omega-3 fatty acid metabolism,CE4822
+Omega-3 fatty acid metabolism,CE4823
+Omega-3 fatty acid metabolism,CE4824
+Omega-3 fatty acid metabolism,CE4825
+Omega-3 fatty acid metabolism,CE4826
+Omega-3 fatty acid metabolism,CE4827
+Omega-3 fatty acid metabolism,C16300
+Omega-3 fatty acid metabolism,CE2540
+Omega-3 fatty acid metabolism,C04785
+Omega-3 fatty acid metabolism,C16328
+Omega-3 fatty acid metabolism,C16327
+Omega-3 fatty acid metabolism,C16321
+Omega-3 fatty acid metabolism,CE4853
+Omega-3 fatty acid metabolism,CE4852
+Omega-3 fatty acid metabolism,CE4855
+Omega-3 fatty acid metabolism,CE4854
+Omega-3 fatty acid metabolism,C00010
+Omega-3 fatty acid metabolism,CE4818
+Omega-3 fatty acid metabolism,CE4815
+Omega-3 fatty acid metabolism,CE4814
+Omega-3 fatty acid metabolism,CE4817
+Omega-3 fatty acid metabolism,CE4816
+Omega-3 fatty acid metabolism,CE4810
+Omega-3 fatty acid metabolism,CE4813
+Omega-3 fatty acid metabolism,CE4812
+Omega-3 fatty acid metabolism,C06427
+Omega-3 fatty acid metabolism,C16336
+Omega-3 fatty acid metabolism,C16335
+Omega-3 fatty acid metabolism,C16332
+Omega-3 fatty acid metabolism,C16331
+Omega-3 fatty acid metabolism,CE4786
+Omega-3 fatty acid metabolism,CE4848
+Omega-3 fatty acid metabolism,CE4849
+Butanoate metabolism,C00025
+Butanoate metabolism,C00024
+Butanoate metabolism,C00026
+Butanoate metabolism,C00020
+Butanoate metabolism,C00022
+Butanoate metabolism,C00068
+Butanoate metabolism,C00109
+Butanoate metabolism,C05548
+Butanoate metabolism,C06144
+Butanoate metabolism,C06145
+Butanoate metabolism,C00431
+Butanoate metabolism,C05125
+Butanoate metabolism,C03087
+Butanoate metabolism,C03561
+Butanoate metabolism,C00356
+Butanoate metabolism,C01089
+Butanoate metabolism,C00232
+Butanoate metabolism,C06006
+Butanoate metabolism,C00010
+Butanoate metabolism,C05984
+Butanoate metabolism,C00033
+Butanoate metabolism,C00016
+Butanoate metabolism,C00136
+Butanoate metabolism,C00332
+Butanoate metabolism,C00334
+Butanoate metabolism,C00877
+Butanoate metabolism,C00091
+Butanoate metabolism,C05116
+Butanoate metabolism,C02727
+Butanoate metabolism,C00246
+Butanoate metabolism,C00164
+Butanoate metabolism,C00042
+Butanoate metabolism,C01352
+Butanoate metabolism,C06010
+Mono-unsaturated fatty acid beta-oxidation,CE2592
+Mono-unsaturated fatty acid beta-oxidation,CE0692
+Mono-unsaturated fatty acid beta-oxidation,CE2591
+Mono-unsaturated fatty acid beta-oxidation,CE2596
+Mono-unsaturated fatty acid beta-oxidation,CE2597
+Mono-unsaturated fatty acid beta-oxidation,C00016
+Mono-unsaturated fatty acid beta-oxidation,C00024
+Mono-unsaturated fatty acid beta-oxidation,CE2594
+Mono-unsaturated fatty acid beta-oxidation,CE0695
+Mono-unsaturated fatty acid beta-oxidation,C01352
+Mono-unsaturated fatty acid beta-oxidation,C02944
+Mono-unsaturated fatty acid beta-oxidation,C00010
+Mono-unsaturated fatty acid beta-oxidation,CE0784
+Mono-unsaturated fatty acid beta-oxidation,CE1102
+Mono-unsaturated fatty acid beta-oxidation,CE0852
+Mono-unsaturated fatty acid beta-oxidation,C00020
+Mono-unsaturated fatty acid beta-oxidation,CE0850
+Mono-unsaturated fatty acid beta-oxidation,CE0853
+Mono-unsaturated fatty acid beta-oxidation,CE0782
+Glycosphingolipid biosynthesis - neolactoseries,G00050
+Glycosphingolipid biosynthesis - neolactoseries,G00066
+Glycosphingolipid biosynthesis - neolactoseries,C00035
+Glycosphingolipid biosynthesis - neolactoseries,C00015
+Glycosphingolipid biosynthesis - neolactoseries,C00128
+Glycosphingolipid biosynthesis - neolactoseries,G00036
+Glycosphingolipid biosynthesis - neolactoseries,C04936
+Glycosphingolipid biosynthesis - neolactoseries,C04922
+Glycosphingolipid biosynthesis - neolactoseries,C00325
+Glycosphingolipid biosynthesis - neolactoseries,C00043
+Glycosphingolipid biosynthesis - neolactoseries,C00055
+Glycosphingolipid biosynthesis - neolactoseries,C04938
+Glycosphingolipid biosynthesis - neolactoseries,G00092
+Glycosphingolipid biosynthesis - neolactoseries,C00052
+Glycosphingolipid biosynthesis - neolactoseries,C06132
+Glycosphingolipid biosynthesis - neolactoseries,C00203
+Vitamin B3 (nicotinate and nicotinamide) metabolism,C00025
+Vitamin B3 (nicotinate and nicotinamide) metabolism,C00027
+Vitamin B3 (nicotinate and nicotinamide) metabolism,C00021
+Vitamin B3 (nicotinate and nicotinamide) metabolism,C00020
+Vitamin B3 (nicotinate and nicotinamide) metabolism,C00062
+Vitamin B3 (nicotinate and nicotinamide) metabolism,C00064
+Vitamin B3 (nicotinate and nicotinamide) metabolism,C03722
+Vitamin B3 (nicotinate and nicotinamide) metabolism,1mncam
+Vitamin B3 (nicotinate and nicotinamide) metabolism,C00253
+Vitamin B3 (nicotinate and nicotinamide) metabolism,C03150
+Vitamin B3 (nicotinate and nicotinamide) metabolism,C01201
+Vitamin B3 (nicotinate and nicotinamide) metabolism,C01185
+Vitamin B3 (nicotinate and nicotinamide) metabolism,C00455
+Vitamin B3 (nicotinate and nicotinamide) metabolism,C05840
+Vitamin B3 (nicotinate and nicotinamide) metabolism,C05841
+Vitamin B3 (nicotinate and nicotinamide) metabolism,C05842
+Vitamin B3 (nicotinate and nicotinamide) metabolism,C05843
+Vitamin B3 (nicotinate and nicotinamide) metabolism,C00019
+Vitamin B3 (nicotinate and nicotinamide) metabolism,C00153
+Vitamin B3 (nicotinate and nicotinamide) metabolism,C02918
+Vitamin B3 (nicotinate and nicotinamide) metabolism,C00119
+Vitamin B3 (nicotinate and nicotinamide) metabolism,C00857
+Vitamin B3 (nicotinate and nicotinamide) metabolism,C00442
+Vitamin B3 (nicotinate and nicotinamide) metabolism,C00996
+Vitamin B3 (nicotinate and nicotinamide) metabolism,C00301
+Vitamin B3 (nicotinate and nicotinamide) metabolism,C00049
+Vitamin B3 (nicotinate and nicotinamide) metabolism,C00999
+Vitamin B3 (nicotinate and nicotinamide) metabolism,C03246
+Ascorbate (Vitamin C) and Aldarate Metabolism,C00027
+Ascorbate (Vitamin C) and Aldarate Metabolism,C00127
+Ascorbate (Vitamin C) and Aldarate Metabolism,C01828
+Ascorbate (Vitamin C) and Aldarate Metabolism,C05409
+Ascorbate (Vitamin C) and Aldarate Metabolism,C00800
+Ascorbate (Vitamin C) and Aldarate Metabolism,C01040
+Ascorbate (Vitamin C) and Aldarate Metabolism,C01041
+Ascorbate (Vitamin C) and Aldarate Metabolism,C02477
+Ascorbate (Vitamin C) and Aldarate Metabolism,CE0573
+Ascorbate (Vitamin C) and Aldarate Metabolism,C00725
+Ascorbate (Vitamin C) and Aldarate Metabolism,C00704
+Ascorbate (Vitamin C) and Aldarate Metabolism,C00051
+Ascorbate (Vitamin C) and Aldarate Metabolism,CE5899
+Ascorbate (Vitamin C) and Aldarate Metabolism,C00601
+Ascorbate (Vitamin C) and Aldarate Metabolism,C14153
+Ascorbate (Vitamin C) and Aldarate Metabolism,C00191
+Ascorbate (Vitamin C) and Aldarate Metabolism,C02147
+Ascorbate (Vitamin C) and Aldarate Metabolism,CE5985
+Ascorbate (Vitamin C) and Aldarate Metabolism,C05412
+Ascorbate (Vitamin C) and Aldarate Metabolism,C05411
+Ascorbate (Vitamin C) and Aldarate Metabolism,C00072
+Ascorbate (Vitamin C) and Aldarate Metabolism,CE7122
+Ascorbate (Vitamin C) and Aldarate Metabolism,glac
+Ascorbate (Vitamin C) and Aldarate Metabolism,C04575
+Ascorbate (Vitamin C) and Aldarate Metabolism,C00818
+Ascorbate (Vitamin C) and Aldarate Metabolism,C00425
+Ascorbate (Vitamin C) and Aldarate Metabolism,C00209
+Ascorbate (Vitamin C) and Aldarate Metabolism,C01620
+Ascorbate (Vitamin C) and Aldarate Metabolism,C02045
+Geraniol degradation,C16471
+Geraniol degradation,C16469
+D4&E4-neuroprostanes formation,CE6432
+D4&E4-neuroprostanes formation,CE6435
+D4&E4-neuroprostanes formation,CE6450
+D4&E4-neuroprostanes formation,CE6446
+D4&E4-neuroprostanes formation,CE6438
+D4&E4-neuroprostanes formation,CE0328
+D4&E4-neuroprostanes formation,CE6459
+D4&E4-neuroprostanes formation,CE6458
+D4&E4-neuroprostanes formation,CE6457
+D4&E4-neuroprostanes formation,CE6456
+D4&E4-neuroprostanes formation,CE6455
+D4&E4-neuroprostanes formation,CE6454
+D4&E4-neuroprostanes formation,CE6453
+D4&E4-neuroprostanes formation,CE6452
+D4&E4-neuroprostanes formation,CE6451
+D4&E4-neuroprostanes formation,C01041
+D4&E4-neuroprostanes formation,C00704
+D4&E4-neuroprostanes formation,CE6441
+D4&E4-neuroprostanes formation,C00072
+D4&E4-neuroprostanes formation,CE6429
+D4&E4-neuroprostanes formation,CE6462
+D4&E4-neuroprostanes formation,CE6463
+D4&E4-neuroprostanes formation,CE6466
+D4&E4-neuroprostanes formation,CE6467
+D4&E4-neuroprostanes formation,CE6464
+D4&E4-neuroprostanes formation,CE6465
+D4&E4-neuroprostanes formation,C00425
+D4&E4-neuroprostanes formation,CE6445
+D4&E4-neuroprostanes formation,CE6460
+D4&E4-neuroprostanes formation,CE6447
+D4&E4-neuroprostanes formation,CE6448
+D4&E4-neuroprostanes formation,CE6449
+D4&E4-neuroprostanes formation,CE6420
+D4&E4-neuroprostanes formation,CE6461
+D4&E4-neuroprostanes formation,CE6426
+D4&E4-neuroprostanes formation,CE6444
+D4&E4-neuroprostanes formation,CE6423
+Vitamin D,C01164
+Dynorphin metabolism,CE2751
+Dynorphin metabolism,CE2891
+Dynorphin metabolism,CE2859
+Dynorphin metabolism,CE2858
+Dynorphin metabolism,CE4754
+Dynorphin metabolism,CE2890
+Dynorphin metabolism,CE4753
+Dynorphin metabolism,CE4716
+Heparan sulfate degradation,hs_deg15
+Heparan sulfate degradation,C00024
+Heparan sulfate degradation,hs_deg17
+Heparan sulfate degradation,hs_deg16
+Heparan sulfate degradation,hs_deg11
+Heparan sulfate degradation,hs_deg10
+Heparan sulfate degradation,hs_deg13
+Heparan sulfate degradation,hs_deg14
+Heparan sulfate degradation,C00140
+Heparan sulfate degradation,hs_deg19
+Heparan sulfate degradation,hs_deg18
+Heparan sulfate degradation,C00124
+Heparan sulfate degradation,hs_deg12
+Heparan sulfate degradation,C06472
+Heparan sulfate degradation,hs_deg25
+Heparan sulfate degradation,C00191
+Heparan sulfate degradation,C00059
+Heparan sulfate degradation,C00010
+Heparan sulfate degradation,hs_deg24
+Heparan sulfate degradation,hs
+Heparan sulfate degradation,hs_deg20
+Heparan sulfate degradation,hs_deg21
+Heparan sulfate degradation,hs_deg22
+Heparan sulfate degradation,hs_deg23
+Heparan sulfate degradation,C00181
+Heparan sulfate degradation,hs_deg9
+Heparan sulfate degradation,hs_deg8
+Heparan sulfate degradation,hs_deg1
+Heparan sulfate degradation,hs_deg3
+Heparan sulfate degradation,hs_deg2
+Heparan sulfate degradation,hs_deg5
+Heparan sulfate degradation,hs_deg4
+Heparan sulfate degradation,hs_deg7
+Heparan sulfate degradation,hs_deg6
+"Fatty acid oxidation, peroxisome",phytcoa
+"Fatty acid oxidation, peroxisome",C00027
+"Fatty acid oxidation, peroxisome",C00026
+"Fatty acid oxidation, peroxisome",strdnccoa
+"Fatty acid oxidation, peroxisome",C00100
+"Fatty acid oxidation, peroxisome",C00024
+"Fatty acid oxidation, peroxisome",tettet6coa
+"Fatty acid oxidation, peroxisome",tethex3coa
+"Fatty acid oxidation, peroxisome",C03035
+"Fatty acid oxidation, peroxisome",arachdcoa
+"Fatty acid oxidation, peroxisome",dcsptn1coa
+"Fatty acid oxidation, peroxisome",C00412
+"Fatty acid oxidation, peroxisome",clpndcoa
+"Fatty acid oxidation, peroxisome",nrvnccoa
+"Fatty acid oxidation, peroxisome",tetpent6coa
+"Fatty acid oxidation, peroxisome",C00010
+"Fatty acid oxidation, peroxisome",C01944
+"Fatty acid oxidation, peroxisome",adrncoa
+"Fatty acid oxidation, peroxisome",C00154
+"Fatty acid oxidation, peroxisome",c226coa
+"Fatty acid oxidation, peroxisome",hexccoa
+"Fatty acid oxidation, peroxisome",tetpent3coa
+"Fatty acid oxidation, peroxisome",lgnccoa
+"Fatty acid oxidation, peroxisome",odecoa
+"Fatty acid oxidation, peroxisome",C00042
+"Fatty acid oxidation, peroxisome",tmndnccoa
+"Fatty acid oxidation, peroxisome",arachcoa
+"Fatty acid oxidation, peroxisome",phyt2ohcoa
+Polyunsaturated fatty acid biosynthesis,C00010
+Polyunsaturated fatty acid biosynthesis,C00024
+Polyunsaturated fatty acid biosynthesis,C04088
+Polyunsaturated fatty acid biosynthesis,C16219
+Polyunsaturated fatty acid biosynthesis,C16218
+Polyunsaturated fatty acid biosynthesis,C16220
+Polyunsaturated fatty acid biosynthesis,C16221
+Polyunsaturated fatty acid biosynthesis,C16217
+Polyunsaturated fatty acid biosynthesis,C00412
+Polyunsaturated fatty acid biosynthesis,C16389
+Polyunsaturated fatty acid biosynthesis,C16163
+Polyunsaturated fatty acid biosynthesis,C16162
+Polyunsaturated fatty acid biosynthesis,C01352
+Polyunsaturated fatty acid biosynthesis,C16376
+Polyunsaturated fatty acid biosynthesis,C16374
+Polyunsaturated fatty acid biosynthesis,C16173
+Polyunsaturated fatty acid biosynthesis,C16387
+Polyunsaturated fatty acid biosynthesis,C01530
+Polyunsaturated fatty acid biosynthesis,C16172
+Polyunsaturated fatty acid biosynthesis,C16168
+Polyunsaturated fatty acid biosynthesis,C16169
+Purine metabolism,C00366
+Purine metabolism,C00025
+Purine metabolism,C00027
+Purine metabolism,C00343
+Purine metabolism,C00362
+Purine metabolism,C00020
+Purine metabolism,C00360
+Purine metabolism,C00361
+Purine metabolism,CE0074
+Purine metabolism,C00342
+Purine metabolism,C00144
+Purine metabolism,C00942
+Purine metabolism,C04677
+Purine metabolism,C07293
+Purine metabolism,C07292
+Purine metabolism,C03838
+Purine metabolism,C00104
+Purine metabolism,C00212
+Purine metabolism,C01041
+Purine metabolism,CE6252
+Purine metabolism,C00121
+Purine metabolism,C04051
+Purine metabolism,C00575
+Purine metabolism,C00101
+Purine metabolism,C00147
+Purine metabolism,C04392
+Purine metabolism,C04640
+Purine metabolism,C01260
+Purine metabolism,C01261
+Purine metabolism,C00559
+Purine metabolism,C11821
+Purine metabolism,CE5899
+Purine metabolism,C00131
+Purine metabolism,C01345
+Purine metabolism,C01344
+Purine metabolism,C00234
+Purine metabolism,C00499
+Purine metabolism,C00122
+Purine metabolism,C05512
+Purine metabolism,C00037
+Purine metabolism,C00294
+Purine metabolism,C00035
+Purine metabolism,C00014
+Purine metabolism,C03090
+Purine metabolism,C00700
+Purine metabolism,C01551
+Purine metabolism,C00330
+Purine metabolism,C00044
+Purine metabolism,C00119
+Purine metabolism,C00074
+Purine metabolism,C00130
+Purine metabolism,C06197
+Purine metabolism,C06196
+Purine metabolism,C01762
+Purine metabolism,C04734
+Purine metabolism,C04751
+Purine metabolism,C00039
+Purine metabolism,C00603
+Purine metabolism,C04376
+Purine metabolism,C00086
+Purine metabolism,C04823
+Purine metabolism,C00242
+Purine metabolism,C00442
+Purine metabolism,C00081
+Purine metabolism,C03373
+Purine metabolism,C00262
+Purine metabolism,C00387
+Purine metabolism,C00286
+Purine metabolism,C01342
+Purine metabolism,C00672
+Purine metabolism,C00655
+Purine metabolism,C00064
+Purine metabolism,C00046
+Purine metabolism,C00385
+Purine metabolism,C00022
+Purine metabolism,C00049
+Purine metabolism,C00206
+Purine metabolism,C00201
+Purine metabolism,C03794
+Purine metabolism,C00072
+Alanine and Aspartate Metabolism,C00025
+Alanine and Aspartate Metabolism,C00024
+Alanine and Aspartate Metabolism,C00027
+Alanine and Aspartate Metabolism,C00026
+Alanine and Aspartate Metabolism,C00020
+Alanine and Aspartate Metabolism,C00022
+Alanine and Aspartate Metabolism,C00062
+Alanine and Aspartate Metabolism,C00122
+Alanine and Aspartate Metabolism,C00940
+Alanine and Aspartate Metabolism,C00064
+Alanine and Aspartate Metabolism,C01042
+Alanine and Aspartate Metabolism,C02362
+Alanine and Aspartate Metabolism,C00099
+Alanine and Aspartate Metabolism,C03303
+Alanine and Aspartate Metabolism,C00010
+Alanine and Aspartate Metabolism,C03406
+Alanine and Aspartate Metabolism,C01342
+Alanine and Aspartate Metabolism,C00036
+Alanine and Aspartate Metabolism,C00037
+Alanine and Aspartate Metabolism,C15973
+Alanine and Aspartate Metabolism,C15972
+Alanine and Aspartate Metabolism,C00033
+Alanine and Aspartate Metabolism,C00152
+Alanine and Aspartate Metabolism,C00133
+Alanine and Aspartate Metabolism,C00327
+Alanine and Aspartate Metabolism,C00402
+Alanine and Aspartate Metabolism,C00041
+Alanine and Aspartate Metabolism,C02179
+Alanine and Aspartate Metabolism,C00049
+Alanine and Aspartate Metabolism,C00048
+Glutathione Metabolism,C01879
+Glutathione Metabolism,C15812
+Glutathione Metabolism,C00027
+Glutathione Metabolism,C16663
+Glutathione Metabolism,C16664
+Glutathione Metabolism,C00025
+Glutathione Metabolism,C00127
+Glutathione Metabolism,C01672
+Glutathione Metabolism,C01419
+Glutathione Metabolism,C03170
+Glutathione Metabolism,C02090
+Glutathione Metabolism,C03740
+Glutathione Metabolism,C00041
+Glutathione Metabolism,C15811
+Glutathione Metabolism,C16565
+Glutathione Metabolism,C00051
+Glutathione Metabolism,C00669
+Glutathione Metabolism,C00037
+Glutathione Metabolism,C00097
+Keratan sulfate biosynthesis,ksi_pre8
+Keratan sulfate biosynthesis,l2fn2m2masn
+Keratan sulfate biosynthesis,C00128
+Keratan sulfate biosynthesis,ksii_core2_pre1
+Keratan sulfate biosynthesis,core2
+Keratan sulfate biosynthesis,ksii_core4_pre9
+Keratan sulfate biosynthesis,ksii_core4_pre8
+Keratan sulfate biosynthesis,ksii_core4_pre7
+Keratan sulfate biosynthesis,ksii_core4_pre6
+Keratan sulfate biosynthesis,ksii_core4_pre5
+Keratan sulfate biosynthesis,ksii_core4_pre4
+Keratan sulfate biosynthesis,ksii_core4_pre3
+Keratan sulfate biosynthesis,ksii_core4_pre2
+Keratan sulfate biosynthesis,ksii_core4_pre1
+Keratan sulfate biosynthesis,ksi_pre7
+Keratan sulfate biosynthesis,ksi_pre6
+Keratan sulfate biosynthesis,ksi_pre5
+Keratan sulfate biosynthesis,ksi_pre4
+Keratan sulfate biosynthesis,ksi_pre3
+Keratan sulfate biosynthesis,ksi_pre2
+Keratan sulfate biosynthesis,ksi_pre1
+Keratan sulfate biosynthesis,C00055
+Keratan sulfate biosynthesis,ksi_pre26
+Keratan sulfate biosynthesis,ksi_pre9
+Keratan sulfate biosynthesis,ksii_core2_pre10
+Keratan sulfate biosynthesis,ksi_pre13
+Keratan sulfate biosynthesis,ksi_pre12
+Keratan sulfate biosynthesis,ksi_pre11
+Keratan sulfate biosynthesis,ksi_pre10
+Keratan sulfate biosynthesis,ksi_pre17
+Keratan sulfate biosynthesis,ksi_pre16
+Keratan sulfate biosynthesis,ksi_pre15
+Keratan sulfate biosynthesis,ksi_pre14
+Keratan sulfate biosynthesis,ksi_pre35
+Keratan sulfate biosynthesis,ksi_pre34
+Keratan sulfate biosynthesis,ksi_pre19
+Keratan sulfate biosynthesis,ksi_pre18
+Keratan sulfate biosynthesis,ksi_pre31
+Keratan sulfate biosynthesis,ksi_pre30
+Keratan sulfate biosynthesis,ksi_pre33
+Keratan sulfate biosynthesis,ksi_pre32
+Keratan sulfate biosynthesis,C00015
+Keratan sulfate biosynthesis,C00054
+Keratan sulfate biosynthesis,core4
+Keratan sulfate biosynthesis,ksi_pre29
+Keratan sulfate biosynthesis,C00052
+Keratan sulfate biosynthesis,ksii_core4_pre10
+Keratan sulfate biosynthesis,ksi_pre27
+Keratan sulfate biosynthesis,ksi_pre36
+Keratan sulfate biosynthesis,C00053
+Keratan sulfate biosynthesis,C00043
+Keratan sulfate biosynthesis,ksi_pre28
+Keratan sulfate biosynthesis,ksii_core2_pre3
+Keratan sulfate biosynthesis,ksii_core2_pre2
+Keratan sulfate biosynthesis,ksii_core2_pre5
+Keratan sulfate biosynthesis,ksii_core2_pre4
+Keratan sulfate biosynthesis,ksii_core2_pre7
+Keratan sulfate biosynthesis,ksii_core2_pre6
+Keratan sulfate biosynthesis,ksii_core2_pre9
+Keratan sulfate biosynthesis,ksii_core2_pre8
+Keratan sulfate biosynthesis,ksi_pre24
+Keratan sulfate biosynthesis,ksi_pre25
+Keratan sulfate biosynthesis,ksi_pre22
+Keratan sulfate biosynthesis,ksi_pre23
+Keratan sulfate biosynthesis,ksi_pre20
+Keratan sulfate biosynthesis,ksi_pre21
+TCA cycle,C00068
+TCA cycle,C00122
+TCA cycle,C00149
+TCA cycle,C00024
+TCA cycle,C00028
+TCA cycle,C00026
+TCA cycle,C00104
+TCA cycle,C05379
+TCA cycle,C01169
+TCA cycle,C00399
+TCA cycle,C00016
+TCA cycle,C00390
+TCA cycle,C00579
+TCA cycle,C00311
+TCA cycle,C00010
+TCA cycle,C00091
+TCA cycle,C00036
+TCA cycle,C00158
+TCA cycle,C15973
+TCA cycle,C15972
+TCA cycle,C00033
+TCA cycle,C00030
+TCA cycle,C00074
+TCA cycle,C00081
+TCA cycle,C00248
+TCA cycle,C00035
+TCA cycle,C00042
+TCA cycle,C01352
+TCA cycle,C00417
+TCA cycle,C00044
+TCA cycle,C05381
+3-Chloroacrylic acid degradation,C06611
+3-Chloroacrylic acid degradation,C06612
+3-Chloroacrylic acid degradation,C06613
+3-Chloroacrylic acid degradation,C06614
+3-Chloroacrylic acid degradation,C06615
+3-Chloroacrylic acid degradation,C16348
+Arachidonic acid metabolism,C00025
+Arachidonic acid metabolism,C00024
+Arachidonic acid metabolism,C00027
+Arachidonic acid metabolism,12harachd
+Arachidonic acid metabolism,C00020
+Arachidonic acid metabolism,CE7228
+Arachidonic acid metabolism,C00028
+Arachidonic acid metabolism,CE7221
+Arachidonic acid metabolism,C14772
+Arachidonic acid metabolism,C05356
+Arachidonic acid metabolism,C06315
+Arachidonic acid metabolism,C06314
+Arachidonic acid metabolism,C04741
+Arachidonic acid metabolism,C04742
+Arachidonic acid metabolism,CE5705
+Arachidonic acid metabolism,C05966
+Arachidonic acid metabolism,C05965
+Arachidonic acid metabolism,C06254
+Arachidonic acid metabolism,C00010
+Arachidonic acid metabolism,C00016
+Arachidonic acid metabolism,C00157
+Arachidonic acid metabolism,CE6248
+Arachidonic acid metabolism,CE6246
+Arachidonic acid metabolism,CE6247
+Arachidonic acid metabolism,C00427
+Arachidonic acid metabolism,C14749
+Arachidonic acid metabolism,C14748
+Arachidonic acid metabolism,leuktrF4
+Arachidonic acid metabolism,CE7231
+Arachidonic acid metabolism,CE7243
+Arachidonic acid metabolism,CE7244
+Arachidonic acid metabolism,CE7096
+Arachidonic acid metabolism,CE7097
+Arachidonic acid metabolism,CE6251
+Arachidonic acid metabolism,CE6250
+Arachidonic acid metabolism,C14778
+Arachidonic acid metabolism,C14779
+Arachidonic acid metabolism,arachd
+Arachidonic acid metabolism,C14774
+Arachidonic acid metabolism,C14775
+Arachidonic acid metabolism,C14770
+Arachidonic acid metabolism,C14771
+Arachidonic acid metabolism,C04654
+Arachidonic acid metabolism,C14773
+Arachidonic acid metabolism,CE5815
+Arachidonic acid metabolism,CE1450
+Arachidonic acid metabolism,C06427
+Arachidonic acid metabolism,C14769
+Arachidonic acid metabolism,C14768
+Arachidonic acid metabolism,C04843
+Arachidonic acid metabolism,C01312
+Arachidonic acid metabolism,CE5178
+Arachidonic acid metabolism,C04849
+Arachidonic acid metabolism,CE2730
+Arachidonic acid metabolism,C02198
+Arachidonic acid metabolism,C14813
+Arachidonic acid metabolism,C14781
+Arachidonic acid metabolism,C14782
+Arachidonic acid metabolism,C00584
+Arachidonic acid metabolism,C14814
+Arachidonic acid metabolism,CE5661
+Arachidonic acid metabolism,CE5663
+Arachidonic acid metabolism,CE5662
+Arachidonic acid metabolism,leuktrC4
+Arachidonic acid metabolism,C00909
+Arachidonic acid metabolism,CE2568
+Arachidonic acid metabolism,CE2725
+Arachidonic acid metabolism,CE2727
+Arachidonic acid metabolism,CE2726
+Arachidonic acid metabolism,CE2084
+Arachidonic acid metabolism,CE2728
+Arachidonic acid metabolism,CE0347
+Arachidonic acid metabolism,C02165
+Arachidonic acid metabolism,C00116
+Arachidonic acid metabolism,CE2729
+Arachidonic acid metabolism,C00696
+Arachidonic acid metabolism,C04820
+Arachidonic acid metabolism,C05951
+Arachidonic acid metabolism,CE7172
+Arachidonic acid metabolism,CE2569
+Arachidonic acid metabolism,C00127
+Arachidonic acid metabolism,CE2567
+Arachidonic acid metabolism,CE2566
+Arachidonic acid metabolism,CE2565
+Arachidonic acid metabolism,CE4922
+Arachidonic acid metabolism,leuktrE4
+Arachidonic acid metabolism,C00051
+Arachidonic acid metabolism,C00219
+Arachidonic acid metabolism,C00037
+Arachidonic acid metabolism,CE7234
+Arachidonic acid metabolism,C00030
+Arachidonic acid metabolism,C00639
+Arachidonic acid metabolism,C04805
+Arachidonic acid metabolism,C01352
+Arachidonic acid metabolism,CE2449
+Sphingolipid metabolism,C00195
+Sphingolipid metabolism,C02686
+Sphingolipid metabolism,C00550
+O-Glycan biosynthesis,C04902
+O-Glycan biosynthesis,T_antigen
+O-Glycan biosynthesis,Tn_antigen
+O-Glycan biosynthesis,C00015
+O-Glycan biosynthesis,C04917
+O-Glycan biosynthesis,C00128
+O-Glycan biosynthesis,G00024
+O-Glycan biosynthesis,G00026
+O-Glycan biosynthesis,C00043
+O-Glycan biosynthesis,C00055
+O-Glycan biosynthesis,C04901
+O-Glycan biosynthesis,C00052
+O-Glycan biosynthesis,C04750
+O-Glycan biosynthesis,C02189
+O-Glycan biosynthesis,C00203
+O-Glycan biosynthesis,C01306
+Glycosphingolipid metabolism,C00024
+Glycosphingolipid metabolism,C00588
+Glycosphingolipid metabolism,C00124
+Glycosphingolipid metabolism,gp1calpha_hs
+Glycosphingolipid metabolism,C00346
+Glycosphingolipid metabolism,C00128
+Glycosphingolipid metabolism,C00060
+Glycosphingolipid metabolism,sgalside_hs
+Glycosphingolipid metabolism,C00029
+Glycosphingolipid metabolism,C00325
+Glycosphingolipid metabolism,C04708
+Glycosphingolipid metabolism,C02960
+Glycosphingolipid metabolism,gluside_hs
+Glycosphingolipid metabolism,fucgalgbside_hs
+Glycosphingolipid metabolism,C00249
+Glycosphingolipid metabolism,C00319
+Glycosphingolipid metabolism,C06126
+Glycosphingolipid metabolism,C01120
+Glycosphingolipid metabolism,C00517
+Glycosphingolipid metabolism,C06127
+Glycosphingolipid metabolism,C00270
+Glycosphingolipid metabolism,C01352
+Glycosphingolipid metabolism,galgbside_hs
+Glycosphingolipid metabolism,C02686
+Glycosphingolipid metabolism,C00054
+Glycosphingolipid metabolism,C00055
+Glycosphingolipid metabolism,C06124
+Glycosphingolipid metabolism,C06125
+Glycosphingolipid metabolism,C00962
+Glycosphingolipid metabolism,C00052
+Glycosphingolipid metabolism,gq1c_hs
+Glycosphingolipid metabolism,C00195
+Glycosphingolipid metabolism,gt3_hs
+Glycosphingolipid metabolism,C00550
+Glycosphingolipid metabolism,C02934
+Glycosphingolipid metabolism,C00010
+Glycosphingolipid metabolism,C00035
+Glycosphingolipid metabolism,C00015
+Glycosphingolipid metabolism,C00016
+Glycosphingolipid metabolism,C00031
+Glycosphingolipid metabolism,C00065
+Glycosphingolipid metabolism,C00053
+Glycosphingolipid metabolism,C00154
+Glycosphingolipid metabolism,crm_hs
+Glycosphingolipid metabolism,gt2_hs
+Glycosphingolipid metabolism,C03823
+Glycosphingolipid metabolism,Rtotal
+Glycosphingolipid metabolism,C06128
+Glycosphingolipid metabolism,gbside_hs
+Glycosphingolipid metabolism,C12126
+Glycosphingolipid metabolism,C01132
+Glycosphingolipid metabolism,C01290
+Glycosphingolipid metabolism,C00836
+Glycosphingolipid metabolism,C12144
+Glycosphingolipid metabolism,C01747
+Glycosphingolipid metabolism,digalside_hs
+Glycosphingolipid metabolism,C00059
+Glycosphingolipid metabolism,C00043
+Glycosphingolipid metabolism,C12145
+Glycosphingolipid metabolism,C02744
+Glycosphingolipid metabolism,C00040
+Glycosphingolipid metabolism,galside_hs
+Glycosphingolipid metabolism,C00162
+Glycosphingolipid metabolism,C01582
+Glycosphingolipid metabolism,C01190
+Glycosphingolipid metabolism,C00203
+Glycosphingolipid metabolism,acgagbside_hs
+Limonene and pinene degradation,t2m26dcoa
+Limonene and pinene degradation,C06306
+Limonene and pinene degradation,3h26dm5coa
+Limonene and pinene degradation,C02452
+Limonene and pinene degradation,peracd
+Limonene and pinene degradation,c2m26dcoa
+Limonene and pinene degradation,C02576
+Limonene and pinene degradation,C06078
+Limonene and pinene degradation,C00964
+Limonene and pinene degradation,C02759
+Arginine and Proline Metabolism,C00025
+Arginine and Proline Metabolism,C00024
+Arginine and Proline Metabolism,C00148
+Arginine and Proline Metabolism,C00026
+Arginine and Proline Metabolism,C00022
+Arginine and Proline Metabolism,C00062
+Arginine and Proline Metabolism,C00327
+Arginine and Proline Metabolism,C03912
+Arginine and Proline Metabolism,C00036
+Arginine and Proline Metabolism,C02946
+Arginine and Proline Metabolism,C01127
+Arginine and Proline Metabolism,C05947
+Arginine and Proline Metabolism,C00533
+Arginine and Proline Metabolism,C03564
+Arginine and Proline Metabolism,C00170
+Arginine and Proline Metabolism,C04582
+Arginine and Proline Metabolism,C00073
+Arginine and Proline Metabolism,C00555
+Arginine and Proline Metabolism,C00763
+Arginine and Proline Metabolism,C00179
+Arginine and Proline Metabolism,C03406
+Arginine and Proline Metabolism,C01342
+Arginine and Proline Metabolism,C00122
+Arginine and Proline Metabolism,C00010
+Arginine and Proline Metabolism,C00016
+Arginine and Proline Metabolism,C00019
+Arginine and Proline Metabolism,C04188
+Arginine and Proline Metabolism,C00134
+Arginine and Proline Metabolism,C00147
+Arginine and Proline Metabolism,C01137
+Arginine and Proline Metabolism,C00086
+Arginine and Proline Metabolism,C00027
+Arginine and Proline Metabolism,C00048
+Arginine and Proline Metabolism,C00058
+Arginine and Proline Metabolism,C04281
+Arginine and Proline Metabolism,C01157
+Arginine and Proline Metabolism,C01165
+Arginine and Proline Metabolism,C02714
+Arginine and Proline Metabolism,C05938
+Arginine and Proline Metabolism,C00042
+Arginine and Proline Metabolism,C01352
+Arginine and Proline Metabolism,C00064
+Arginine and Proline Metabolism,C00049
+Arginine and Proline Metabolism,C05933
+Arginine and Proline Metabolism,C05936
+Proteoglycan biosynthesis,hs_pre10
+Proteoglycan biosynthesis,hs_pre11
+Proteoglycan biosynthesis,C00033
+Proteoglycan biosynthesis,C03424
+Proteoglycan biosynthesis,C00043
+Proteoglycan biosynthesis,lxser
+Proteoglycan biosynthesis,xser
+Proteoglycan biosynthesis,C15656
+Proteoglycan biosynthesis,C00054
+Proteoglycan biosynthesis,C00167
+Proteoglycan biosynthesis,C00052
+Proteoglycan biosynthesis,C00053
+Proteoglycan biosynthesis,C02189
+Proteoglycan biosynthesis,C00015
+Proteoglycan biosynthesis,C00634
+Proteoglycan biosynthesis,C04903
+Proteoglycan biosynthesis,G00157
+Proteoglycan biosynthesis,G00156
+Proteoglycan biosynthesis,C04825
+Proteoglycan biosynthesis,C00190
+Proteoglycan biosynthesis,CN0001
+Proteoglycan biosynthesis,CN0003
+Proteoglycan biosynthesis,CN0002
+Proteoglycan biosynthesis,CN0005
+Proteoglycan biosynthesis,CN0004
+Proteoglycan biosynthesis,CN0007
+Proteoglycan biosynthesis,C00203
+Vitamin K metabolism,C01628
+Vitamin K metabolism,C05849
+Vitamin K metabolism,C05850
+Glycerophospholipid metabolism,C00024
+Glycerophospholipid metabolism,CE6330
+Glycerophospholipid metabolism,C00021
+Glycerophospholipid metabolism,C04230
+Glycerophospholipid metabolism,C00028
+Glycerophospholipid metabolism,C04233
+Glycerophospholipid metabolism,pa_hs
+Glycerophospholipid metabolism,C05401
+Glycerophospholipid metabolism,C01225
+Glycerophospholipid metabolism,C01996
+Glycerophospholipid metabolism,C04635
+Glycerophospholipid metabolism,C00435
+Glycerophospholipid metabolism,C02530
+Glycerophospholipid metabolism,C05212
+Glycerophospholipid metabolism,C06124
+Glycerophospholipid metabolism,C04874
+Glycerophospholipid metabolism,C06254
+Glycerophospholipid metabolism,C00010
+Glycerophospholipid metabolism,CE6488
+Glycerophospholipid metabolism,C05980
+Glycerophospholipid metabolism,CE6326
+Glycerophospholipid metabolism,C00019
+Glycerophospholipid metabolism,G10621
+Glycerophospholipid metabolism,C00157
+Glycerophospholipid metabolism,C04308
+Glycerophospholipid metabolism,C04756
+Glycerophospholipid metabolism,C06037
+Glycerophospholipid metabolism,C00958
+Glycerophospholipid metabolism,C00222
+Glycerophospholipid metabolism,C01233
+Glycerophospholipid metabolism,C00226
+Glycerophospholipid metabolism,adhap_hs
+Glycerophospholipid metabolism,C00422
+Glycerophospholipid metabolism,C05650
+Glycerophospholipid metabolism,ps_hs
+Glycerophospholipid metabolism,C14748
+Glycerophospholipid metabolism,C04517
+Glycerophospholipid metabolism,C03201
+Glycerophospholipid metabolism,cdpdag_hs
+Glycerophospholipid metabolism,C03372
+Glycerophospholipid metabolism,C00307
+Glycerophospholipid metabolism,C03129
+Glycerophospholipid metabolism,C04598
+Glycerophospholipid metabolism,C04317
+Glycerophospholipid metabolism,CE6499
+Glycerophospholipid metabolism,CE6498
+Glycerophospholipid metabolism,CE6493
+Glycerophospholipid metabolism,CE6492
+Glycerophospholipid metabolism,CE0520
+Glycerophospholipid metabolism,CE6495
+Glycerophospholipid metabolism,pgp_hs
+Glycerophospholipid metabolism,CE7098
+Glycerophospholipid metabolism,C01120
+Glycerophospholipid metabolism,pail_hs
+Glycerophospholipid metabolism,C03454
+Glycerophospholipid metabolism,C00258
+Glycerophospholipid metabolism,C00641
+Glycerophospholipid metabolism,C01241
+Glycerophospholipid metabolism,C00319
+Glycerophospholipid metabolism,C00093
+Glycerophospholipid metabolism,C00370
+Glycerophospholipid metabolism,CE0926
+Glycerophospholipid metabolism,C01371
+Glycerophospholipid metabolism,C01958
+Glycerophospholipid metabolism,C02737
+Glycerophospholipid metabolism,CE7078
+Glycerophospholipid metabolism,C06427
+Glycerophospholipid metabolism,C04438
+Glycerophospholipid metabolism,C02112
+Glycerophospholipid metabolism,C05675
+Glycerophospholipid metabolism,C05674
+Glycerophospholipid metabolism,C05673
+Glycerophospholipid metabolism,C03120
+Glycerophospholipid metabolism,C00670
+Glycerophospholipid metabolism,C00165
+Glycerophospholipid metabolism,C00162
+Glycerophospholipid metabolism,C01885
+Glycerophospholipid metabolism,C00340
+Glycerophospholipid metabolism,C00588
+Glycerophospholipid metabolism,C00344
+Glycerophospholipid metabolism,C00346
+Glycerophospholipid metabolism,C00060
+Glycerophospholipid metabolism,C00063
+Glycerophospholipid metabolism,C00065
+Glycerophospholipid metabolism,mag_hs
+Glycerophospholipid metabolism,ak2lgchol_hs
+Glycerophospholipid metabolism,C02960
+Glycerophospholipid metabolism,C01582
+Glycerophospholipid metabolism,C01387
+Glycerophospholipid metabolism,C03974
+Glycerophospholipid metabolism,C00577
+Glycerophospholipid metabolism,C00570
+Glycerophospholipid metabolism,C06893
+Glycerophospholipid metabolism,C06459
+Glycerophospholipid metabolism,Rtotalcoa
+Glycerophospholipid metabolism,C01264
+Glycerophospholipid metabolism,pchol_hs
+Glycerophospholipid metabolism,C00114
+Glycerophospholipid metabolism,C00116
+Glycerophospholipid metabolism,C00111
+Glycerophospholipid metabolism,paf_hs
+Glycerophospholipid metabolism,C00350
+Glycerophospholipid metabolism,C03968
+Glycerophospholipid metabolism,C03715
+Glycerophospholipid metabolism,CE6365
+Glycerophospholipid metabolism,CE6364
+Glycerophospholipid metabolism,C00269
+Glycerophospholipid metabolism,C00756
+Glycerophospholipid metabolism,C03692
+Glycerophospholipid metabolism,dag_hs
+Glycerophospholipid metabolism,C01177
+Glycerophospholipid metabolism,C00836
+Glycerophospholipid metabolism,CE7077
+Glycerophospholipid metabolism,C03557
+Glycerophospholipid metabolism,C00187
+Glycerophospholipid metabolism,C00184
+Glycerophospholipid metabolism,CE6321
+Glycerophospholipid metabolism,C01595
+Glycerophospholipid metabolism,C03892
+Glycerophospholipid metabolism,C00681
+Glycerophospholipid metabolism,C00195
+Glycerophospholipid metabolism,C00513
+Glycerophospholipid metabolism,C01777
+Glycerophospholipid metabolism,C00055
+Glycerophospholipid metabolism,C15647
+Glycerophospholipid metabolism,C15646
+Glycerophospholipid metabolism,C00219
+Glycerophospholipid metabolism,C03547
+Glycerophospholipid metabolism,C00605
+Glycerophospholipid metabolism,C00339
+Glycerophospholipid metabolism,C00338
+Glycerophospholipid metabolism,Rtotal2coa
+Glycerophospholipid metabolism,C00033
+Glycerophospholipid metabolism,C00030
+Glycerophospholipid metabolism,C00137
+Glycerophospholipid metabolism,CE6221
+Glycerophospholipid metabolism,pe_hs
+Glycerophospholipid metabolism,C03820
+Glycerophospholipid metabolism,C02403
+Glycerophospholipid metabolism,C04476
+Glycerophospholipid metabolism,Rtotal
+Glycerophospholipid metabolism,C04475
+Glycerophospholipid metabolism,C04571
+Glycerophospholipid metabolism,CE6501
+Glycerophospholipid metabolism,C04680
+Glycerophospholipid metabolism,CE6503
+Glycerophospholipid metabolism,CE4770
+Glycerophospholipid metabolism,C00189
+Glycerophospholipid metabolism,C05974
+Glycerophospholipid metabolism,alpa_hs
+Glycerophospholipid metabolism,C05977
+Glycerophospholipid metabolism,C05973
+Glycerophospholipid metabolism,C00040
+Glycerophospholipid metabolism,C00069
+Glycerophospholipid metabolism,C00416
+Glycerophospholipid metabolism,C01194
+Glutamate metabolism,C00025
+Glutamate metabolism,C00026
+Glutamate metabolism,C00127
+Glutamate metabolism,C00041
+Glutamate metabolism,C00022
+Glutamate metabolism,C00334
+Glutamate metabolism,C00064
+Glutamate metabolism,C00042
+Glutamate metabolism,C03912
+Glutamate metabolism,C00169
+Glutamate metabolism,C00051
+Glutamate metabolism,C00669
+Glutamate metabolism,C00288
+Glutamate metabolism,C00232
+Glutamate metabolism,C01342
+Porphyrin metabolism,co
+Porphyrin metabolism,C00023
+Porphyrin metabolism,C15672
+Porphyrin metabolism,C15670
+Porphyrin metabolism,C05520
+Porphyrin metabolism,C05787
+Porphyrin metabolism,C05768
+Porphyrin metabolism,C00014
+Porphyrin metabolism,C14819
+Porphyrin metabolism,C14818
+Porphyrin metabolism,C00430
+Porphyrin metabolism,C05766
+Porphyrin metabolism,C01024
+Porphyrin metabolism,C05769
+Porphyrin metabolism,C01352
+Porphyrin metabolism,C06258
+Porphyrin metabolism,C00091
+Porphyrin metabolism,C00191
+Porphyrin metabolism,C01342
+Porphyrin metabolism,C00237
+Porphyrin metabolism,C00010
+Porphyrin metabolism,C00037
+Porphyrin metabolism,C00032
+Porphyrin metabolism,C00015
+Porphyrin metabolism,C00016
+Porphyrin metabolism,C00072
+Porphyrin metabolism,C05791
+Porphyrin metabolism,C02248
+Porphyrin metabolism,C00931
+Porphyrin metabolism,C01079
+Porphyrin metabolism,C01051
+Porphyrin metabolism,C05767
+Porphyrin metabolism,C02469
+Porphyrin metabolism,C03374
+Porphyrin metabolism,C00500
+Porphyrin metabolism,C00425
+Porphyrin metabolism,C05770
+Porphyrin metabolism,C00524
+Porphyrin metabolism,C01708
+Porphyrin metabolism,C02191
+Porphyrin metabolism,C00167
+Porphyrin metabolism,C00486
+Porphyrin metabolism,C03263
+Phosphatidylinositol phosphate metabolism,CE5647
+Phosphatidylinositol phosphate metabolism,CE5646
+Phosphatidylinositol phosphate metabolism,pail45p_hs
+Phosphatidylinositol phosphate metabolism,C00124
+Phosphatidylinositol phosphate metabolism,CE5645
+Phosphatidylinositol phosphate metabolism,C00033
+Phosphatidylinositol phosphate metabolism,CE5101
+Phosphatidylinositol phosphate metabolism,C01284
+Phosphatidylinositol phosphate metabolism,C01288
+Phosphatidylinositol phosphate metabolism,C04549
+Phosphatidylinositol phosphate metabolism,pail_hs
+Phosphatidylinositol phosphate metabolism,C00015
+Phosphatidylinositol phosphate metabolism,C01225
+Phosphatidylinositol phosphate metabolism,C04299
+Phosphatidylinositol phosphate metabolism,C01220
+Phosphatidylinositol phosphate metabolism,G00143
+Phosphatidylinositol phosphate metabolism,C04637
+Phosphatidylinositol phosphate metabolism,C04520
+Phosphatidylinositol phosphate metabolism,C00416
+Phosphatidylinositol phosphate metabolism,ppmi12346p
+Phosphatidylinositol phosphate metabolism,C00055
+Phosphatidylinositol phosphate metabolism,C01245
+Phosphatidylinositol phosphate metabolism,C00641
+Phosphatidylinositol phosphate metabolism,C01243
+Phosphatidylinositol phosphate metabolism,C03546
+Phosphatidylinositol phosphate metabolism,C00092
+Phosphatidylinositol phosphate metabolism,CE5529
+Phosphatidylinositol phosphate metabolism,C00191
+Phosphatidylinositol phosphate metabolism,C01204
+Phosphatidylinositol phosphate metabolism,C00010
+Phosphatidylinositol phosphate metabolism,C00116
+Phosphatidylinositol phosphate metabolism,C05981
+Phosphatidylinositol phosphate metabolism,C00110
+Phosphatidylinositol phosphate metabolism,C03862
+Phosphatidylinositol phosphate metabolism,C00137
+Phosphatidylinositol phosphate metabolism,C00154
+Phosphatidylinositol phosphate metabolism,C04006
+Phosphatidylinositol phosphate metabolism,C04477
+Phosphatidylinositol phosphate metabolism,C11557
+Phosphatidylinositol phosphate metabolism,C11556
+Phosphatidylinositol phosphate metabolism,C11555
+Phosphatidylinositol phosphate metabolism,C11554
+Phosphatidylinositol phosphate metabolism,C00269
+Phosphatidylinositol phosphate metabolism,C01235
+Phosphatidylinositol phosphate metabolism,C04063
+Phosphatidylinositol phosphate metabolism,C04062
+Phosphatidylinositol phosphate metabolism,C00249
+Phosphatidylinositol phosphate metabolism,dag_hs
+Phosphatidylinositol phosphate metabolism,CE5132
+Phosphatidylinositol phosphate metabolism,C01177
+Phosphatidylinositol phosphate metabolism,C00043
+Phosphatidylinositol phosphate metabolism,C00165
+Phosphatidylinositol phosphate metabolism,C04248
+Phosphatidylinositol phosphate metabolism,G10610
+Phosphatidylinositol phosphate metabolism,C01277
+Phosphatidylinositol phosphate metabolism,C15658
+Phosphatidylinositol phosphate metabolism,C01272
+Phosphatidylinositol phosphate metabolism,C01194
+Phosphatidylinositol phosphate metabolism,mi1456p
+Benzoate degradation via CoA ligation,C00146
+Benzoate degradation via CoA ligation,C00527
+Benzoate degradation via CoA ligation,C02411
+Benzoate degradation via CoA ligation,C02734
+Prostaglandin formation from arachidonate,CE5703
+Prostaglandin formation from arachidonate,CE5700
+Prostaglandin formation from arachidonate,CE6238
+Prostaglandin formation from arachidonate,C00425
+Prostaglandin formation from arachidonate,CE5707
+Prostaglandin formation from arachidonate,CE5704
+Prostaglandin formation from arachidonate,CE5705
+Prostaglandin formation from arachidonate,CE5724
+Prostaglandin formation from arachidonate,CE5708
+Prostaglandin formation from arachidonate,CE1243
+Prostaglandin formation from arachidonate,CE6236
+Prostaglandin formation from arachidonate,C00584
+Prostaglandin formation from arachidonate,CE5535
+Prostaglandin formation from arachidonate,C00959
+Prostaglandin formation from arachidonate,CE5537
+Prostaglandin formation from arachidonate,CE5925
+Prostaglandin formation from arachidonate,CE5533
+Prostaglandin formation from arachidonate,C13856
+Prostaglandin formation from arachidonate,CE0955
+Prostaglandin formation from arachidonate,CE4980
+Prostaglandin formation from arachidonate,C01312
+Prostaglandin formation from arachidonate,CE5304
+Prostaglandin formation from arachidonate,C04686
+Prostaglandin formation from arachidonate,CE4938
+Prostaglandin formation from arachidonate,C05963
+Prostaglandin formation from arachidonate,C04741
+Prostaglandin formation from arachidonate,CE5931
+Prostaglandin formation from arachidonate,CE0737
+Prostaglandin formation from arachidonate,C01041
+Prostaglandin formation from arachidonate,CE4878
+Prostaglandin formation from arachidonate,CE5926
+Prostaglandin formation from arachidonate,C00051
+Prostaglandin formation from arachidonate,CE5924
+Prostaglandin formation from arachidonate,C00219
+Prostaglandin formation from arachidonate,C00704
+Prostaglandin formation from arachidonate,CE5928
+Prostaglandin formation from arachidonate,CE5929
+Prostaglandin formation from arachidonate,C00020
+Prostaglandin formation from arachidonate,CE4876
+Prostaglandin formation from arachidonate,C00010
+Prostaglandin formation from arachidonate,C05954
+Prostaglandin formation from arachidonate,C00024
+Prostaglandin formation from arachidonate,C05962
+Prostaglandin formation from arachidonate,C00030
+Prostaglandin formation from arachidonate,C00072
+Prostaglandin formation from arachidonate,CE7107
+Prostaglandin formation from arachidonate,CE7105
+Prostaglandin formation from arachidonate,C00028
+Prostaglandin formation from arachidonate,C00696
+Prostaglandin formation from arachidonate,CE1447
+Prostaglandin formation from arachidonate,C04685
+Prostaglandin formation from arachidonate,C11695
+Prostaglandin formation from arachidonate,CE6244
+Prostaglandin formation from arachidonate,CE6245
+Prostaglandin formation from arachidonate,CE6242
+Prostaglandin formation from arachidonate,CE6243
+Prostaglandin formation from arachidonate,CE6240
+Prostaglandin formation from arachidonate,CE6241
+Prostaglandin formation from arachidonate,C05953
+Prostaglandin formation from arachidonate,C00027
+Prostaglandin formation from arachidonate,C05956
+Prostaglandin formation from arachidonate,C05957
+Prostaglandin formation from arachidonate,C00427
+Prostaglandin formation from arachidonate,C05955
+Prostaglandin formation from arachidonate,CE4877
+Prostaglandin formation from arachidonate,CE6235
+Prostaglandin formation from arachidonate,C05959
+Prostaglandin formation from arachidonate,C00639
+Prostaglandin formation from arachidonate,CE5730
+Prostaglandin formation from arachidonate,CE5534
+Prostaglandin formation from arachidonate,CE5930
+Prostaglandin formation from arachidonate,C00282
+Prostaglandin formation from arachidonate,CE3481
+Prostaglandin formation from arachidonate,C00189
+Prostaglandin formation from arachidonate,CE7054
+Prostaglandin formation from arachidonate,C11304
+Prostaglandin formation from arachidonate,C02198
+Prostaglandin formation from arachidonate,CE5828
+Dimethyl-branched-chain fatty acid mitochondrial beta-oxidation,C00010
+Dimethyl-branched-chain fatty acid mitochondrial beta-oxidation,C00024
+Dimethyl-branched-chain fatty acid mitochondrial beta-oxidation,C00100
+Dimethyl-branched-chain fatty acid mitochondrial beta-oxidation,CE4808
+Dimethyl-branched-chain fatty acid mitochondrial beta-oxidation,C00016
+Dimethyl-branched-chain fatty acid mitochondrial beta-oxidation,CE4806
+Dimethyl-branched-chain fatty acid mitochondrial beta-oxidation,CE4807
+Dimethyl-branched-chain fatty acid mitochondrial beta-oxidation,CE4804
+Dimethyl-branched-chain fatty acid mitochondrial beta-oxidation,CE4805
+Dimethyl-branched-chain fatty acid mitochondrial beta-oxidation,CE4802
+Dimethyl-branched-chain fatty acid mitochondrial beta-oxidation,CE4803
+Dimethyl-branched-chain fatty acid mitochondrial beta-oxidation,CE4800
+Dimethyl-branched-chain fatty acid mitochondrial beta-oxidation,CE4801
+Dimethyl-branched-chain fatty acid mitochondrial beta-oxidation,C01352
+Dimethyl-branched-chain fatty acid mitochondrial beta-oxidation,CE4796
+Dimethyl-branched-chain fatty acid mitochondrial beta-oxidation,CE4797
+Dimethyl-branched-chain fatty acid mitochondrial beta-oxidation,C00630
+Dimethyl-branched-chain fatty acid mitochondrial beta-oxidation,CE4798
+Dimethyl-branched-chain fatty acid mitochondrial beta-oxidation,CE4799
+Vitamin B6 (pyridoxine) metabolism,C00250
+Vitamin B6 (pyridoxine) metabolism,C00014
+Vitamin B6 (pyridoxine) metabolism,C00018
+Vitamin B6 (pyridoxine) metabolism,C00027
+Vitamin B6 (pyridoxine) metabolism,C00534
+Vitamin B6 (pyridoxine) metabolism,C00647
+Vitamin B6 (pyridoxine) metabolism,C00704
+Vitamin B6 (pyridoxine) metabolism,C00314
+Vitamin B6 (pyridoxine) metabolism,C00627
+Vitamin B6 (pyridoxine) metabolism,C00847
+Vitamin B6 (pyridoxine) metabolism,C01342
+Pentose and Glucuronate Interconversions,C00105
+Pentose and Glucuronate Interconversions,C00015
+Pentose and Glucuronate Interconversions,C00167
+Pentose and Glucuronate Interconversions,C00532
+Pentose and Glucuronate Interconversions,C00259
+Pentose and Glucuronate Interconversions,C00379
+Pentose and Glucuronate Interconversions,C00312
+Pentose and Glucuronate Interconversions,C00618
+Pentose and Glucuronate Interconversions,C00310
+Pentose and Glucuronate Interconversions,C00199
+Pentose and Glucuronate Interconversions,C00800
+Pentose and Glucuronate Interconversions,C00231
+Pentose and Glucuronate Interconversions,C05385
+Pentose and Glucuronate Interconversions,C00191
+Pentose and Glucuronate Interconversions,C00309
+N-Glycan Degradation,C00159
+N-Glycan Degradation,n2m2nm
+N-Glycan Degradation,mn
+N-Glycan Degradation,C00124
+N-Glycan Degradation,s2l2n2m2m
+N-Glycan Degradation,n2m2mn
+N-Glycan Degradation,s2l2n2m2masn
+N-Glycan Degradation,C00140
+N-Glycan Degradation,s2l2n2m2mn
+N-Glycan Degradation,C00270
+N-Glycan Degradation,l2n2m2mn
+N-Glycan Degradation,C04946
+N-Glycan Degradation,s2l2fn2m2masn
+N-Glycan Degradation,n2m2nmn
+N-Glycan Degradation,m2mn
+N-Glycan Degradation,C01019
+Leukotriene metabolism,C00024
+Leukotriene metabolism,C00027
+Leukotriene metabolism,C00020
+Leukotriene metabolism,CE5995
+Leukotriene metabolism,CE5994
+Leukotriene metabolism,CE4989
+Leukotriene metabolism,CE4988
+Leukotriene metabolism,CE4987
+Leukotriene metabolism,CE2056
+Leukotriene metabolism,C05356
+Leukotriene metabolism,CE2054
+Leukotriene metabolism,CE2053
+Leukotriene metabolism,CE5348
+Leukotriene metabolism,CE5349
+Leukotriene metabolism,CE5342
+Leukotriene metabolism,CE5343
+Leukotriene metabolism,CE5341
+Leukotriene metabolism,CE5346
+Leukotriene metabolism,CE5347
+Leukotriene metabolism,CE5344
+Leukotriene metabolism,CE5345
+Leukotriene metabolism,CE6197
+Leukotriene metabolism,C00010
+Leukotriene metabolism,CE5968
+Leukotriene metabolism,CE5969
+Leukotriene metabolism,CE5966
+Leukotriene metabolism,CE5967
+Leukotriene metabolism,C00219
+Leukotriene metabolism,CE6246
+Leukotriene metabolism,CE5350
+Leukotriene metabolism,CE5352
+Leukotriene metabolism,C00302
+Leukotriene metabolism,CE5976
+Leukotriene metabolism,CE5971
+Leukotriene metabolism,CE5970
+Leukotriene metabolism,CE5141
+Leukotriene metabolism,C04853
+Leukotriene metabolism,C03363
+Leukotriene metabolism,CE6474
+Leukotriene metabolism,CE5944
+Leukotriene metabolism,CE5945
+Leukotriene metabolism,CE5946
+Leukotriene metabolism,CE5947
+Leukotriene metabolism,CE5179
+Leukotriene metabolism,CE5178
+Leukotriene metabolism,C03577
+Leukotriene metabolism,CE0078
+Leukotriene metabolism,CE5140
+Leukotriene metabolism,CE5307
+Leukotriene metabolism,CE6473
+Leukotriene metabolism,C00909
+Leukotriene metabolism,C02166
+Leukotriene metabolism,C02165
+Leukotriene metabolism,CE6204
+Leukotriene metabolism,CE5525
+Leukotriene metabolism,CE3554
+Leukotriene metabolism,C05952
+Leukotriene metabolism,C05951
+Leukotriene metabolism,CE5319
+Leukotriene metabolism,CE5531
+Leukotriene metabolism,CE5329
+Leukotriene metabolism,CE2446
+Leukotriene metabolism,CE6192
+Leukotriene metabolism,CE6193
+Leukotriene metabolism,CE6190
+Leukotriene metabolism,CE6191
+Leukotriene metabolism,C00051
+Leukotriene metabolism,CE6195
+Leukotriene metabolism,CE6198
+Leukotriene metabolism,C00037
+Leukotriene metabolism,CE6228
+Leukotriene metabolism,CE6229
+Leukotriene metabolism,CE6225
+Leukotriene metabolism,CE6226
+Leukotriene metabolism,CE6227
+Leukotriene metabolism,CE4990
+Leukotriene metabolism,CE4993
+Leukotriene metabolism,CE4994
+Leukotriene metabolism,CE4995
+Leukotriene metabolism,CE5139
+Leukotriene metabolism,CE5138
+Leukotriene metabolism,CE5337
+Leukotriene metabolism,CE5331
+Leukotriene metabolism,CE2445
+Leukotriene metabolism,CE6183
+Leukotriene metabolism,CE6182
+Leukotriene metabolism,CE6185
+Leukotriene metabolism,CE6184
+Leukotriene metabolism,CE6187
+Leukotriene metabolism,CE6186
+Leukotriene metabolism,CE6189
+Leukotriene metabolism,CE6188
+Vitamin B12 (cyanocobalamin) metabolism,C06453
+Vitamin B12 (cyanocobalamin) metabolism,C00021
+Vitamin B12 (cyanocobalamin) metabolism,C02823
+Vitamin B12 (cyanocobalamin) metabolism,C00019
+Vitamin B12 (cyanocobalamin) metabolism,C03279
+Vitamin B12 (cyanocobalamin) metabolism,C00992
+Vitamin B12 (cyanocobalamin) metabolism,C00194
+Vitamin B12 (cyanocobalamin) metabolism,C00541
+Vitamin B12 (cyanocobalamin) metabolism,C00853
+Fatty acid activation,C01944
+Fatty acid activation,tetpent6
+Fatty acid activation,odecoa
+Fatty acid activation,strdnccoa
+Fatty acid activation,C00020
+Fatty acid activation,C00024
+Fatty acid activation,C06425
+Fatty acid activation,nrvnc
+Fatty acid activation,eicostet
+Fatty acid activation,tethex3coa
+Fatty acid activation,vacc
+Fatty acid activation,clpnd
+Fatty acid activation,C05272
+Fatty acid activation,hexccoa
+Fatty acid activation,hpdca
+Fatty acid activation,C03035
+Fatty acid activation,hdcea
+Fatty acid activation,arachdcoa
+Fatty acid activation,dcsptn1
+Fatty acid activation,arachd
+Fatty acid activation,tettet6coa
+Fatty acid activation,hexc
+Fatty acid activation,prist
+Fatty acid activation,lgnc
+Fatty acid activation,C00412
+Fatty acid activation,tetpent3coa
+Fatty acid activation,clpndcoa
+Fatty acid activation,od2coa
+Fatty acid activation,nrvnccoa
+Fatty acid activation,phytcoa
+Fatty acid activation,C01712
+Fatty acid activation,tettet6
+Fatty acid activation,C02593
+Fatty acid activation,ocdcea
+Fatty acid activation,dlnlcgcoa
+Fatty acid activation,tetpent3
+Fatty acid activation,C00010
+Fatty acid activation,tmndnc
+Fatty acid activation,tetpent6coa
+Fatty acid activation,C00016
+Fatty acid activation,C00136
+Fatty acid activation,adrncoa
+Fatty acid activation,C00154
+Fatty acid activation,lneldccoa
+Fatty acid activation,strdnc
+Fatty acid activation,pristcoa
+Fatty acid activation,lnlccoa
+Fatty acid activation,c226coa
+Fatty acid activation,lnlncacoa
+Fatty acid activation,lneldc
+Fatty acid activation,hdcoa
+Fatty acid activation,adrn
+Fatty acid activation,C06427
+Fatty acid activation,C06426
+Fatty acid activation,lgnccoa
+Fatty acid activation,C06424
+Fatty acid activation,C06423
+Fatty acid activation,dcsptn1coa
+Fatty acid activation,C00246
+Fatty acid activation,C00249
+Fatty acid activation,C01595
+Fatty acid activation,hpdcacoa
+Fatty acid activation,C01530
+Fatty acid activation,C01352
+Fatty acid activation,eicostetcoa
+Fatty acid activation,tethex3
+Fatty acid activation,crvnc
+Fatty acid activation,C01607
+Fatty acid activation,C03242
+Fatty acid activation,vacccoa
+Fatty acid activation,tmndnccoa
+Fatty acid activation,ptdcacoa
+Fatty acid activation,arachcoa
+Fatty acid activation,ptdca
+Carbon fixation,C00036
+Carbon fixation,C00085
+Carbon fixation,C00111
+Carbon fixation,C00279
+Carbon fixation,C00022
+Carbon fixation,C00354
+Carbon fixation,C00118
+Carbon fixation,C00074
+Carbon fixation,C00231
+Carbon fixation,C00049
+Nucleotide Sugar Metabolism,C00103
+Nucleotide Sugar Metabolism,C00459
+Nucleotide Sugar Metabolism,C00167
+Nucleotide Sugar Metabolism,C00687
+Nucleotide Sugar Metabolism,C00688
+Nucleotide Sugar Metabolism,C00842
+Nucleotide Sugar Metabolism,C00190
+Ubiquinone Biosynthesis,C00010
+Ubiquinone Biosynthesis,C00024
+Ubiquinone Biosynthesis,C00399
+Ubiquinone Biosynthesis,C00021
+Ubiquinone Biosynthesis,C00020
+Ubiquinone Biosynthesis,C01179
+Ubiquinone Biosynthesis,C00019
+Ubiquinone Biosynthesis,C00156
+Ubiquinone Biosynthesis,C05805
+Ubiquinone Biosynthesis,C00811
+1- and 2-Methylnaphthalene degradation,C14099
+1- and 2-Methylnaphthalene degradation,C14090
+1- and 2-Methylnaphthalene degradation,C14089
+1- and 2-Methylnaphthalene degradation,C02909
+Pyrimidine metabolism,C00106
+Pyrimidine metabolism,C01801
+Pyrimidine metabolism,C00342
+Pyrimidine metabolism,C00343
+Pyrimidine metabolism,C00363
+Pyrimidine metabolism,C00022
+Pyrimidine metabolism,C00143
+Pyrimidine metabolism,C00063
+Pyrimidine metabolism,C00029
+Pyrimidine metabolism,C00364
+Pyrimidine metabolism,C00206
+Pyrimidine metabolism,C01103
+Pyrimidine metabolism,C00365
+Pyrimidine metabolism,C07293
+Pyrimidine metabolism,C07292
+Pyrimidine metabolism,C00064
+Pyrimidine metabolism,C00288
+Pyrimidine metabolism,C00104
+Pyrimidine metabolism,C00020
+Pyrimidine metabolism,C00399
+Pyrimidine metabolism,C05100
+Pyrimidine metabolism,C00025
+Pyrimidine metabolism,C00055
+Pyrimidine metabolism,C00906
+Pyrimidine metabolism,C00415
+Pyrimidine metabolism,C00438
+Pyrimidine metabolism,C00361
+Pyrimidine metabolism,C05145
+Pyrimidine metabolism,C00041
+Pyrimidine metabolism,C00458
+Pyrimidine metabolism,C00459
+Pyrimidine metabolism,C00705
+Pyrimidine metabolism,C00349
+Pyrimidine metabolism,C00105
+Pyrimidine metabolism,C01346
+Pyrimidine metabolism,C00214
+Pyrimidine metabolism,C00178
+Pyrimidine metabolism,C01342
+Pyrimidine metabolism,C00881
+Pyrimidine metabolism,C00046
+Pyrimidine metabolism,C00295
+Pyrimidine metabolism,C00014
+Pyrimidine metabolism,C00015
+Pyrimidine metabolism,C00112
+Pyrimidine metabolism,C00119
+Pyrimidine metabolism,C00337
+Pyrimidine metabolism,C00075
+Pyrimidine metabolism,C00074
+Pyrimidine metabolism,C00039
+Pyrimidine metabolism,C00299
+Pyrimidine metabolism,C00131
+Pyrimidine metabolism,C06198
+Pyrimidine metabolism,C00475
+Pyrimidine metabolism,C00442
+Pyrimidine metabolism,C00081
+Pyrimidine metabolism,C00429
+Pyrimidine metabolism,C00526
+Pyrimidine metabolism,C00286
+Pyrimidine metabolism,C00035
+Pyrimidine metabolism,C00169
+Pyrimidine metabolism,C00380
+Pyrimidine metabolism,C00672
+Pyrimidine metabolism,C00103
+Pyrimidine metabolism,C00239
+Pyrimidine metabolism,C00044
+Pyrimidine metabolism,C02642
+Pyrimidine metabolism,C00049
+Pyrimidine metabolism,C03265
+Pyrimidine metabolism,C00099
+Pyrimidine metabolism,C00460
+Aspartate and asparagine metabolism,C00025
+Aspartate and asparagine metabolism,C00024
+Aspartate and asparagine metabolism,C00027
+Aspartate and asparagine metabolism,C00026
+Aspartate and asparagine metabolism,C00020
+Aspartate and asparagine metabolism,C00148
+Aspartate and asparagine metabolism,C05729
+Aspartate and asparagine metabolism,C00437
+Aspartate and asparagine metabolism,C01029
+Aspartate and asparagine metabolism,C00533
+Aspartate and asparagine metabolism,C01025
+Aspartate and asparagine metabolism,C05726
+Aspartate and asparagine metabolism,CE1661
+Aspartate and asparagine metabolism,CE1665
+Aspartate and asparagine metabolism,C03440
+Aspartate and asparagine metabolism,C02320
+Aspartate and asparagine metabolism,C00232
+Aspartate and asparagine metabolism,C01342
+Aspartate and asparagine metabolism,C00010
+Aspartate and asparagine metabolism,C00012
+Aspartate and asparagine metabolism,C05829
+Aspartate and asparagine metabolism,C00014
+Aspartate and asparagine metabolism,C00016
+Aspartate and asparagine metabolism,C00151
+Aspartate and asparagine metabolism,C00152
+Aspartate and asparagine metabolism,C01035
+Aspartate and asparagine metabolism,C01239
+Aspartate and asparagine metabolism,CE1556
+Aspartate and asparagine metabolism,C03287
+Aspartate and asparagine metabolism,C02238
+Aspartate and asparagine metabolism,CE1944
+Aspartate and asparagine metabolism,CE1935
+Aspartate and asparagine metabolism,CE1936
+Aspartate and asparagine metabolism,CE6417
+Aspartate and asparagine metabolism,CE1939
+Aspartate and asparagine metabolism,CE1938
+Aspartate and asparagine metabolism,C01637
+Aspartate and asparagine metabolism,C01636
+Aspartate and asparagine metabolism,C03740
+Aspartate and asparagine metabolism,C01638
+Aspartate and asparagine metabolism,C00315
+Aspartate and asparagine metabolism,C00555
+Aspartate and asparagine metabolism,C01322
+Aspartate and asparagine metabolism,C00097
+Aspartate and asparagine metabolism,C00077
+Aspartate and asparagine metabolism,C02282
+Aspartate and asparagine metabolism,C02702
+Aspartate and asparagine metabolism,C02567
+Aspartate and asparagine metabolism,C05572
+Aspartate and asparagine metabolism,C00086
+Aspartate and asparagine metabolism,C01640
+Aspartate and asparagine metabolism,C01641
+Aspartate and asparagine metabolism,C02356
+Aspartate and asparagine metabolism,C00402
+Aspartate and asparagine metabolism,C01649
+Aspartate and asparagine metabolism,C01318
+Aspartate and asparagine metabolism,C05938
+Aspartate and asparagine metabolism,C00487
+Aspartate and asparagine metabolism,C02984
+Aspartate and asparagine metabolism,C05931
+Aspartate and asparagine metabolism,C05932
+Aspartate and asparagine metabolism,C02987
+Aspartate and asparagine metabolism,C06113
+Aspartate and asparagine metabolism,C00169
+Aspartate and asparagine metabolism,C05936
+Aspartate and asparagine metabolism,C00107
+Aspartate and asparagine metabolism,C00062
+Aspartate and asparagine metabolism,C00064
+Aspartate and asparagine metabolism,C00109
+Aspartate and asparagine metabolism,C02571
+Aspartate and asparagine metabolism,C04540
+Aspartate and asparagine metabolism,C01419
+Aspartate and asparagine metabolism,C03078
+Aspartate and asparagine metabolism,C00986
+Aspartate and asparagine metabolism,C00669
+Aspartate and asparagine metabolism,CE1059
+Aspartate and asparagine metabolism,C03402
+Aspartate and asparagine metabolism,C02163
+Aspartate and asparagine metabolism,C00989
+Aspartate and asparagine metabolism,C01879
+Aspartate and asparagine metabolism,C02630
+Aspartate and asparagine metabolism,C00750
+Aspartate and asparagine metabolism,C01157
+Aspartate and asparagine metabolism,C00612
+Aspartate and asparagine metabolism,CE4788
+Aspartate and asparagine metabolism,C03413
+Aspartate and asparagine metabolism,C03415
+Aspartate and asparagine metabolism,C00127
+Aspartate and asparagine metabolism,C00327
+Aspartate and asparagine metabolism,C01165
+Aspartate and asparagine metabolism,CE5588
+Aspartate and asparagine metabolism,C02946
+Aspartate and asparagine metabolism,C01044
+Aspartate and asparagine metabolism,C05947
+Aspartate and asparagine metabolism,C05946
+Aspartate and asparagine metabolism,C00051
+Aspartate and asparagine metabolism,C00058
+Aspartate and asparagine metabolism,C02714
+Aspartate and asparagine metabolism,C00036
+Aspartate and asparagine metabolism,C00037
+Aspartate and asparagine metabolism,CE1940
+Aspartate and asparagine metabolism,C00033
+Aspartate and asparagine metabolism,CE1942
+Aspartate and asparagine metabolism,CE1943
+Aspartate and asparagine metabolism,C00134
+Aspartate and asparagine metabolism,C00334
+Aspartate and asparagine metabolism,CE5586
+Aspartate and asparagine metabolism,C04281
+Aspartate and asparagine metabolism,C04282
+Aspartate and asparagine metabolism,C06112
+Aspartate and asparagine metabolism,C01352
+Aspartate and asparagine metabolism,C00047
+Aspartate and asparagine metabolism,C01356
+Aspartate and asparagine metabolism,C00049
+Nitrogen metabolism,C00025
+Nitrogen metabolism,C00014
+Nitrogen metabolism,C00152
+Nitrogen metabolism,C00064
+Nitrogen metabolism,C01353
+Nitrogen metabolism,C00049
+Drug metabolism - other enzymes,C16622
+Drug metabolism - other enzymes,"""D04197 cpd"""
+Drug metabolism - other enzymes,C11376
+Drug metabolism - other enzymes,C16633
+Drug metabolism - other enzymes,C16632
+Drug metabolism - other enzymes,C16631
+Drug metabolism - other enzymes,C16630
+Drug metabolism - other enzymes,C16635
+Drug metabolism - other enzymes,C16634
+Drug metabolism - other enzymes,C16619
+Drug metabolism - other enzymes,C16618
+Drug metabolism - other enzymes,C07585
+Drug metabolism - other enzymes,C16613
+Drug metabolism - other enzymes,C16615
+Drug metabolism - other enzymes,C16614
+Drug metabolism - other enzymes,C16617
+Drug metabolism - other enzymes,C11173
+Drug metabolism - other enzymes,C02380
+Drug metabolism - other enzymes,C07648
+Drug metabolism - other enzymes,C07649
+Drug metabolism - other enzymes,C07447
+Drug metabolism - other enzymes,C16620
+Drug metabolism - other enzymes,"""D00584 cpd"""
+Drug metabolism - other enzymes,"""D01309 cpd"""
+Drug metabolism - other enzymes,C16543
+Drug metabolism - other enzymes,C04242
+Drug metabolism - other enzymes,C11736
+Drug metabolism - other enzymes,C16641
+Drug metabolism - other enzymes,C04646
+Drug metabolism - other enzymes,C12739
+Drug metabolism - other enzymes,C07054
+Aminosugars metabolism,C00025
+Aminosugars metabolism,C00024
+Aminosugars metabolism,C00104
+Aminosugars metabolism,C00329
+Aminosugars metabolism,C01064
+Aminosugars metabolism,C00022
+Aminosugars metabolism,C00128
+Aminosugars metabolism,C11377
+Aminosugars metabolism,C00140
+Aminosugars metabolism,C00064
+Aminosugars metabolism,chtn
+Aminosugars metabolism,G04854
+Aminosugars metabolism,C00275
+Aminosugars metabolism,C04501
+Aminosugars metabolism,C04256
+Aminosugars metabolism,C04257
+Aminosugars metabolism,G00246
+Aminosugars metabolism,C01342
+Aminosugars metabolism,C00033
+Aminosugars metabolism,C05673
+Aminosugars metabolism,G00388
+Aminosugars metabolism,C04932
+Aminosugars metabolism,G00023
+Aminosugars metabolism,C06459
+Aminosugars metabolism,C00270
+Aminosugars metabolism,G00027
+Aminosugars metabolism,G00026
+Aminosugars metabolism,C00645
+Aminosugars metabolism,C00055
+Aminosugars metabolism,G10610
+Aminosugars metabolism,C00591
+Aminosugars metabolism,G04461
+Aminosugars metabolism,C00063
+Aminosugars metabolism,C04886
+Aminosugars metabolism,C00010
+Aminosugars metabolism,C00014
+Aminosugars metabolism,C00015
+Aminosugars metabolism,C00357
+Aminosugars metabolism,G10621
+Aminosugars metabolism,C00352
+Aminosugars metabolism,C00074
+Aminosugars metabolism,C00075
+Aminosugars metabolism,C00081
+Aminosugars metabolism,G00017
+Aminosugars metabolism,G00704
+Aminosugars metabolism,C00085
+Aminosugars metabolism,G00255
+Aminosugars metabolism,G00018
+Aminosugars metabolism,C01132
+Aminosugars metabolism,G00251
+Aminosugars metabolism,C04791
+Aminosugars metabolism,C04901
+Aminosugars metabolism,G00837
+Aminosugars metabolism,C06241
+Aminosugars metabolism,C01170
+Aminosugars metabolism,G05309
+Aminosugars metabolism,C05674
+Aminosugars metabolism,G00393
+Aminosugars metabolism,G00035
+Aminosugars metabolism,C00043
+Aminosugars metabolism,G10611
+Aminosugars metabolism,C00996
+Aminosugars metabolism,C03691
+Aminosugars metabolism,C03557
+Aminosugars metabolism,C03410
+Aminosugars metabolism,G10619
+Aminosugars metabolism,C00611
+Aminosugars metabolism,C00999
+Aminosugars metabolism,C00203
+Tyrosine metabolism,C07639
+Tyrosine metabolism,CE5026
+Tyrosine metabolism,C00027
+Tyrosine metabolism,C00026
+Tyrosine metabolism,C00021
+Tyrosine metabolism,C00020
+Tyrosine metabolism,CE5627
+Tyrosine metabolism,CE5626
+Tyrosine metabolism,CE5629
+Tyrosine metabolism,CE2754
+Tyrosine metabolism,C00028
+Tyrosine metabolism,C01829
+Tyrosine metabolism,CE0812
+Tyrosine metabolism,CE1957
+Tyrosine metabolism,C05350
+Tyrosine metabolism,C00788
+Tyrosine metabolism,C00025
+Tyrosine metabolism,CE2884
+Tyrosine metabolism,C00022
+Tyrosine metabolism,C00822
+Tyrosine metabolism,C00708
+Tyrosine metabolism,CE6196
+Tyrosine metabolism,tymsf
+Tyrosine metabolism,C01342
+Tyrosine metabolism,CE2878
+Tyrosine metabolism,C00010
+Tyrosine metabolism,C02839
+Tyrosine metabolism,C00014
+Tyrosine metabolism,C00015
+Tyrosine metabolism,C00019
+Tyrosine metabolism,C05852
+Tyrosine metabolism,CE2875
+Tyrosine metabolism,thbpt4acam
+Tyrosine metabolism,CE5025
+Tyrosine metabolism,C00425
+Tyrosine metabolism,C03511
+Tyrosine metabolism,C03758
+Tyrosine metabolism,C01036
+Tyrosine metabolism,C01031
+Tyrosine metabolism,C02505
+Tyrosine metabolism,C04148
+Tyrosine metabolism,C00059
+Tyrosine metabolism,C00547
+Tyrosine metabolism,C00544
+Tyrosine metabolism,C09640
+Tyrosine metabolism,CE6316
+Tyrosine metabolism,CE6317
+Tyrosine metabolism,C02515
+Tyrosine metabolism,CE5547
+Tyrosine metabolism,CE6259
+Tyrosine metabolism,CE4888
+Tyrosine metabolism,C01693
+Tyrosine metabolism,C05332
+Tyrosine metabolism,56dihindlcrbxlt
+Tyrosine metabolism,C00642
+Tyrosine metabolism,C00097
+Tyrosine metabolism,CE5544
+Tyrosine metabolism,CE5545
+Tyrosine metabolism,CE5546
+Tyrosine metabolism,C00079
+Tyrosine metabolism,CE5541
+Tyrosine metabolism,CE5542
+Tyrosine metabolism,C00072
+Tyrosine metabolism,C03765
+Tyrosine metabolism,C05578
+Tyrosine metabolism,C05579
+Tyrosine metabolism,CE4890
+Tyrosine metabolism,C06199
+Tyrosine metabolism,C05577
+Tyrosine metabolism,CE5278
+Tyrosine metabolism,C00084
+Tyrosine metabolism,C00082
+Tyrosine metabolism,CE6194
+Tyrosine metabolism,C01648
+Tyrosine metabolism,CE5276
+Tyrosine metabolism,CE5277
+Tyrosine metabolism,C02442
+Tyrosine metabolism,C00483
+Tyrosine metabolism,CE2885
+Tyrosine metabolism,C00166
+Tyrosine metabolism,C00167
+Tyrosine metabolism,CE2880
+Tyrosine metabolism,CE2881
+Tyrosine metabolism,CE2882
+Tyrosine metabolism,CE2883
+Tyrosine metabolism,CE2888
+Tyrosine metabolism,C00582
+Tyrosine metabolism,C00064
+Tyrosine metabolism,C00067
+Tyrosine metabolism,C01060
+Tyrosine metabolism,C01061
+Tyrosine metabolism,C05604
+Tyrosine metabolism,C01382
+Tyrosine metabolism,C00787
+Tyrosine metabolism,CE1262
+Tyrosine metabolism,C05606
+Tyrosine metabolism,C00272
+Tyrosine metabolism,C05576
+Tyrosine metabolism,C07453
+Tyrosine metabolism,nrpphrsf
+Tyrosine metabolism,CE6202
+Tyrosine metabolism,CE6203
+Tyrosine metabolism,C04185
+Tyrosine metabolism,CE2886
+Tyrosine metabolism,C00355
+Tyrosine metabolism,C07086
+Tyrosine metabolism,triodthysuf
+Tyrosine metabolism,C02465
+Tyrosine metabolism,CE6369
+Tyrosine metabolism,C03161
+Tyrosine metabolism,C01179
+Tyrosine metabolism,C00268
+Tyrosine metabolism,C09642
+Tyrosine metabolism,C05590
+Tyrosine metabolism,C13690
+Tyrosine metabolism,C05594
+Tyrosine metabolism,C06350
+Tyrosine metabolism,CE2866
+Tyrosine metabolism,C00122
+Tyrosine metabolism,CE1261
+Tyrosine metabolism,C00127
+Tyrosine metabolism,CE5536
+Tyrosine metabolism,C01161
+Tyrosine metabolism,CE5538
+Tyrosine metabolism,C05589
+Tyrosine metabolism,C02218
+Tyrosine metabolism,C05581
+Tyrosine metabolism,C05580
+Tyrosine metabolism,C05583
+Tyrosine metabolism,C05582
+Tyrosine metabolism,C05584
+Tyrosine metabolism,C05587
+Tyrosine metabolism,C00054
+Tyrosine metabolism,CE2887
+Tyrosine metabolism,CE2879
+Tyrosine metabolism,C00051
+Tyrosine metabolism,C00218
+Tyrosine metabolism,C00053
+Tyrosine metabolism,C00601
+Tyrosine metabolism,CE2874
+Tyrosine metabolism,CE2877
+Tyrosine metabolism,CE2876
+Tyrosine metabolism,C00058
+Tyrosine metabolism,CE2870
+Tyrosine metabolism,CE2873
+Tyrosine metabolism,CE2872
+Tyrosine metabolism,C00030
+Tyrosine metabolism,C05588
+Tyrosine metabolism,CE1562
+Tyrosine metabolism,CE6034
+Tyrosine metabolism,C02763
+Tyrosine metabolism,C04043
+Tyrosine metabolism,C00164
+Tyrosine metabolism,C00041
+Tyrosine metabolism,CE2174
+Tyrosine metabolism,CN0008
+Tyrosine metabolism,CE2176
+Tyrosine metabolism,C03024
+Tyrosine metabolism,CE2172
+Tyrosine metabolism,CE2173
+Beta-Alanine metabolism,C00025
+Beta-Alanine metabolism,C00010
+Beta-Alanine metabolism,C00027
+Beta-Alanine metabolism,C00750
+Beta-Alanine metabolism,C05665
+Beta-Alanine metabolism,C00100
+Beta-Alanine metabolism,C05668
+Beta-Alanine metabolism,C00386
+Beta-Alanine metabolism,C00334
+Beta-Alanine metabolism,C00986
+Beta-Alanine metabolism,C00099
+Beta-Alanine metabolism,C00135
+Beta-Alanine metabolism,C00026
+Beta-Alanine metabolism,C00894
+Beta-Alanine metabolism,C00315
+Beta-Alanine metabolism,C00555
+Beta-Alanine metabolism,C01013
+Beta-Alanine metabolism,C00049
+Beta-Alanine metabolism,C01342
+Beta-Alanine metabolism,C00222
+Prostaglandin formation from dihomo gama-linoleic acid,CE2537
+Prostaglandin formation from dihomo gama-linoleic acid,C00030
+Prostaglandin formation from dihomo gama-linoleic acid,C04741
+Prostaglandin formation from dihomo gama-linoleic acid,CE6230
+Prostaglandin formation from dihomo gama-linoleic acid,CE2516
+Prostaglandin formation from dihomo gama-linoleic acid,C00028
+Prostaglandin formation from dihomo gama-linoleic acid,CE6234
+Prostaglandin formation from dihomo gama-linoleic acid,CE7092
+Prostaglandin formation from dihomo gama-linoleic acid,CE7093
+Prostaglandin formation from dihomo gama-linoleic acid,CE7094
+Prostaglandin formation from dihomo gama-linoleic acid,CE6232
+C21-steroid hormone biosynthesis and metabolism,C15610
+C21-steroid hormone biosynthesis and metabolism,andrstndn
+C21-steroid hormone biosynthesis and metabolism,chsterols
+C21-steroid hormone biosynthesis and metabolism,C00028
+C21-steroid hormone biosynthesis and metabolism,C05480
+C21-steroid hormone biosynthesis and metabolism,C01227
+C21-steroid hormone biosynthesis and metabolism,C05485
+C21-steroid hormone biosynthesis and metabolism,C05487
+C21-steroid hormone biosynthesis and metabolism,C05488
+C21-steroid hormone biosynthesis and metabolism,C05489
+C21-steroid hormone biosynthesis and metabolism,C02530
+C21-steroid hormone biosynthesis and metabolism,C00535
+C21-steroid hormone biosynthesis and metabolism,C00015
+C21-steroid hormone biosynthesis and metabolism,C00951
+C21-steroid hormone biosynthesis and metabolism,C04518
+C21-steroid hormone biosynthesis and metabolism,C05499
+C21-steroid hormone biosynthesis and metabolism,C05498
+C21-steroid hormone biosynthesis and metabolism,C05497
+C21-steroid hormone biosynthesis and metabolism,C03205
+C21-steroid hormone biosynthesis and metabolism,C05490
+C21-steroid hormone biosynthesis and metabolism,C15519
+C21-steroid hormone biosynthesis and metabolism,CE1347
+C21-steroid hormone biosynthesis and metabolism,CE1342
+C21-steroid hormone biosynthesis and metabolism,CE1343
+C21-steroid hormone biosynthesis and metabolism,CE5049
+C21-steroid hormone biosynthesis and metabolism,C05469
+C21-steroid hormone biosynthesis and metabolism,C05787
+C21-steroid hormone biosynthesis and metabolism,CE1349
+C21-steroid hormone biosynthesis and metabolism,C03917
+C21-steroid hormone biosynthesis and metabolism,CE4764
+C21-steroid hormone biosynthesis and metabolism,C01124
+C21-steroid hormone biosynthesis and metabolism,C03748
+C21-steroid hormone biosynthesis and metabolism,C05141
+C21-steroid hormone biosynthesis and metabolism,CE1352
+C21-steroid hormone biosynthesis and metabolism,C00410
+C21-steroid hormone biosynthesis and metabolism,C00762
+C21-steroid hormone biosynthesis and metabolism,estroneglc
+C21-steroid hormone biosynthesis and metabolism,C00468
+C21-steroid hormone biosynthesis and metabolism,C05471
+C21-steroid hormone biosynthesis and metabolism,C05470
+C21-steroid hormone biosynthesis and metabolism,C05473
+C21-steroid hormone biosynthesis and metabolism,C05472
+C21-steroid hormone biosynthesis and metabolism,C05475
+C21-steroid hormone biosynthesis and metabolism,CE1350
+C21-steroid hormone biosynthesis and metabolism,CE1353
+C21-steroid hormone biosynthesis and metabolism,C05476
+C21-steroid hormone biosynthesis and metabolism,C05479
+C21-steroid hormone biosynthesis and metabolism,C05478
+C21-steroid hormone biosynthesis and metabolism,5adtststerones
+C21-steroid hormone biosynthesis and metabolism,C01958
+C21-steroid hormone biosynthesis and metabolism,C02538
+C21-steroid hormone biosynthesis and metabolism,C03374
+C21-steroid hormone biosynthesis and metabolism,C00084
+C21-steroid hormone biosynthesis and metabolism,tststerones
+C21-steroid hormone biosynthesis and metabolism,C03772
+C21-steroid hormone biosynthesis and metabolism,C00167
+C21-steroid hormone biosynthesis and metabolism,C00486
+C21-steroid hormone biosynthesis and metabolism,C00162
+C21-steroid hormone biosynthesis and metabolism,C06341
+C21-steroid hormone biosynthesis and metabolism,CE1360
+C21-steroid hormone biosynthesis and metabolism,C00370
+C21-steroid hormone biosynthesis and metabolism,C05474
+C21-steroid hormone biosynthesis and metabolism,andrstrnglc
+C21-steroid hormone biosynthesis and metabolism,C05444
+C21-steroid hormone biosynthesis and metabolism,C05446
+C21-steroid hormone biosynthesis and metabolism,C01780
+C21-steroid hormone biosynthesis and metabolism,C05504
+C21-steroid hormone biosynthesis and metabolism,C05477
+C21-steroid hormone biosynthesis and metabolism,5adtststeroneglc
+C21-steroid hormone biosynthesis and metabolism,C00667
+C21-steroid hormone biosynthesis and metabolism,C00662
+C21-steroid hormone biosynthesis and metabolism,C00030
+C21-steroid hormone biosynthesis and metabolism,C05452
+C21-steroid hormone biosynthesis and metabolism,C15520
+C21-steroid hormone biosynthesis and metabolism,C05454
+C21-steroid hormone biosynthesis and metabolism,C04555
+C21-steroid hormone biosynthesis and metabolism,dhea
+C21-steroid hormone biosynthesis and metabolism,C03161
+C21-steroid hormone biosynthesis and metabolism,prgnlones
+C21-steroid hormone biosynthesis and metabolism,C02373
+C21-steroid hormone biosynthesis and metabolism,C01176
+C21-steroid hormone biosynthesis and metabolism,CE5888
+C21-steroid hormone biosynthesis and metabolism,C00187
+C21-steroid hormone biosynthesis and metabolism,C05501
+C21-steroid hormone biosynthesis and metabolism,C05500
+C21-steroid hormone biosynthesis and metabolism,C05502
+C21-steroid hormone biosynthesis and metabolism,C00280
+C21-steroid hormone biosynthesis and metabolism,estradiolglc
+C21-steroid hormone biosynthesis and metabolism,ahandrostanglc
+C21-steroid hormone biosynthesis and metabolism,hestratriol
+C21-steroid hormone biosynthesis and metabolism,CE6029
+C21-steroid hormone biosynthesis and metabolism,17ahprgstrn
+C21-steroid hormone biosynthesis and metabolism,C00054
+C21-steroid hormone biosynthesis and metabolism,C01953
+C21-steroid hormone biosynthesis and metabolism,C00053
+C21-steroid hormone biosynthesis and metabolism,C02140
+C21-steroid hormone biosynthesis and metabolism,C00058
+C21-steroid hormone biosynthesis and metabolism,C00059
+C21-steroid hormone biosynthesis and metabolism,C01695
+C21-steroid hormone biosynthesis and metabolism,tststeroneglc
+C21-steroid hormone biosynthesis and metabolism,C00033
+C21-steroid hormone biosynthesis and metabolism,C00139
+C21-steroid hormone biosynthesis and metabolism,C00138
+C21-steroid hormone biosynthesis and metabolism,C04373
+C21-steroid hormone biosynthesis and metabolism,C05138
+C21-steroid hormone biosynthesis and metabolism,C05139
+C21-steroid hormone biosynthesis and metabolism,C04042
+C21-steroid hormone biosynthesis and metabolism,C00523
+C21-steroid hormone biosynthesis and metabolism,C00735
+C21-steroid hormone biosynthesis and metabolism,C05284
+C21-steroid hormone biosynthesis and metabolism,C03024
+C21-steroid hormone biosynthesis and metabolism,C13550
+Starch and Sucrose Metabolism,C01835
+Starch and Sucrose Metabolism,C00105
+Starch and Sucrose Metabolism,C00103
+Starch and Sucrose Metabolism,C00029
+Starch and Sucrose Metabolism,C00369
+Starch and Sucrose Metabolism,glygn4
+Starch and Sucrose Metabolism,CE2835
+Starch and Sucrose Metabolism,CE2837
+Starch and Sucrose Metabolism,CE2839
+Starch and Sucrose Metabolism,CE2838
+Starch and Sucrose Metabolism,C01936
+Starch and Sucrose Metabolism,C01083
+Starch and Sucrose Metabolism,C00721
+Starch and Sucrose Metabolism,C02052
+Starch and Sucrose Metabolism,C00760
+Starch and Sucrose Metabolism,Tyr-ggn
+Starch and Sucrose Metabolism,glygn1
+Starch and Sucrose Metabolism,glygn3
+Starch and Sucrose Metabolism,glygn2
+Starch and Sucrose Metabolism,glygn5
+Starch and Sucrose Metabolism,C00015
+Starch and Sucrose Metabolism,C00031
+Starch and Sucrose Metabolism,C00718
+Starch and Sucrose Metabolism,dxtrn
+Starch and Sucrose Metabolism,ggn
+Starch and Sucrose Metabolism,strch2
+Starch and Sucrose Metabolism,strch1
+Starch and Sucrose Metabolism,C00221
+Starch and Sucrose Metabolism,C00267
+Starch and Sucrose Metabolism,C00167
+Starch and Sucrose Metabolism,C00208
+Starch and Sucrose Metabolism,C00897
+Starch and Sucrose Metabolism,C00185
+Trihydroxycoprostanoyl-CoA beta-oxidation,CE5166
+Trihydroxycoprostanoyl-CoA beta-oxidation,C00010
+Trihydroxycoprostanoyl-CoA beta-oxidation,C00027
+Trihydroxycoprostanoyl-CoA beta-oxidation,CE5165
+Trihydroxycoprostanoyl-CoA beta-oxidation,C01794
+Trihydroxycoprostanoyl-CoA beta-oxidation,C00100
+Trihydroxycoprostanoyl-CoA beta-oxidation,C05460
+Trihydroxycoprostanoyl-CoA beta-oxidation,CE5168
+Trihydroxycoprostanoyl-CoA beta-oxidation,CE5169
+Omega-6 fatty acid metabolism,CE4829
+Omega-6 fatty acid metabolism,C00027
+Omega-6 fatty acid metabolism,C00020
+Omega-6 fatty acid metabolism,C00024
+Omega-6 fatty acid metabolism,CE4820
+Omega-6 fatty acid metabolism,C00028
+Omega-6 fatty acid metabolism,CE1241
+Omega-6 fatty acid metabolism,CE4827
+Omega-6 fatty acid metabolism,C05279
+Omega-6 fatty acid metabolism,C05275
+Omega-6 fatty acid metabolism,CE4792
+Omega-6 fatty acid metabolism,C02249
+Omega-6 fatty acid metabolism,CE2433
+Omega-6 fatty acid metabolism,CE4793
+Omega-6 fatty acid metabolism,CE5120
+Omega-6 fatty acid metabolism,CE5121
+Omega-6 fatty acid metabolism,CE4835
+Omega-6 fatty acid metabolism,CE4837
+Omega-6 fatty acid metabolism,CE4836
+Omega-6 fatty acid metabolism,CE4790
+Omega-6 fatty acid metabolism,CE4791
+Omega-6 fatty acid metabolism,CE4832
+Omega-6 fatty acid metabolism,CE4794
+Omega-6 fatty acid metabolism,CE4830
+Omega-6 fatty acid metabolism,CE0785
+Omega-6 fatty acid metabolism,CE2440
+Omega-6 fatty acid metabolism,C02050
+Omega-6 fatty acid metabolism,CE4839
+Omega-6 fatty acid metabolism,CE2441
+Omega-6 fatty acid metabolism,CE2435
+Omega-6 fatty acid metabolism,CE2437
+Omega-6 fatty acid metabolism,CE2431
+Omega-6 fatty acid metabolism,CE4831
+Omega-6 fatty acid metabolism,C00030
+Omega-6 fatty acid metabolism,CE2432
+Omega-6 fatty acid metabolism,C00219
+Omega-6 fatty acid metabolism,CE4795
+Omega-6 fatty acid metabolism,CE2439
+Omega-6 fatty acid metabolism,CE2438
+Omega-6 fatty acid metabolism,C03035
+Omega-6 fatty acid metabolism,CE5117
+Omega-6 fatty acid metabolism,CE5116
+Omega-6 fatty acid metabolism,CE5114
+Omega-6 fatty acid metabolism,CE4844
+Omega-6 fatty acid metabolism,CE5119
+Omega-6 fatty acid metabolism,CE5118
+Omega-6 fatty acid metabolism,CE4849
+Omega-6 fatty acid metabolism,CE4842
+Omega-6 fatty acid metabolism,CE4843
+Omega-6 fatty acid metabolism,CE4840
+Omega-6 fatty acid metabolism,CE4846
+Omega-6 fatty acid metabolism,CE4847
+Omega-6 fatty acid metabolism,CE2442
+Omega-6 fatty acid metabolism,C00010
+Omega-6 fatty acid metabolism,CE4838
+Phytanic acid peroxisomal oxidation,CE0932
+Phytanic acid peroxisomal oxidation,C00024
+Phytanic acid peroxisomal oxidation,C00027
+Phytanic acid peroxisomal oxidation,C00026
+Phytanic acid peroxisomal oxidation,C00020
+Phytanic acid peroxisomal oxidation,C00100
+Phytanic acid peroxisomal oxidation,CE4805
+Phytanic acid peroxisomal oxidation,C07297
+Phytanic acid peroxisomal oxidation,C07296
+Phytanic acid peroxisomal oxidation,CE5122
+Phytanic acid peroxisomal oxidation,CE5123
+Phytanic acid peroxisomal oxidation,CE5126
+Phytanic acid peroxisomal oxidation,CE5127
+Phytanic acid peroxisomal oxidation,CE5124
+Phytanic acid peroxisomal oxidation,CE5125
+Phytanic acid peroxisomal oxidation,CE5941
+Phytanic acid peroxisomal oxidation,C00058
+Phytanic acid peroxisomal oxidation,C00010
+Phytanic acid peroxisomal oxidation,CE2414
+Phytanic acid peroxisomal oxidation,CE5940
+Phytanic acid peroxisomal oxidation,CE2416
+Phytanic acid peroxisomal oxidation,CE5942
+Phytanic acid peroxisomal oxidation,CE5943
+Phytanic acid peroxisomal oxidation,C01607
+Phytanic acid peroxisomal oxidation,C00798
+Phytanic acid peroxisomal oxidation,C02060
+Phytanic acid peroxisomal oxidation,CE2038
+Phytanic acid peroxisomal oxidation,C00042
+Phytanic acid peroxisomal oxidation,CE5935
+Phytanic acid peroxisomal oxidation,CE5934
+Phytanic acid peroxisomal oxidation,C07343
+Phytanic acid peroxisomal oxidation,CE5936
+Phytanic acid peroxisomal oxidation,CE5939
+Phytanic acid peroxisomal oxidation,CE5938
+Pentose phosphate pathway,C00121
+Pentose phosphate pathway,C00281
+Pentose phosphate pathway,C00345
+Pentose phosphate pathway,C01801
+Pentose phosphate pathway,C00442
+Pentose phosphate pathway,C01101
+Pentose phosphate pathway,C00508
+Pentose phosphate pathway,C00020
+Pentose phosphate pathway,C02076
+Pentose phosphate pathway,C00620
+Pentose phosphate pathway,C00257
+Pentose phosphate pathway,C00259
+Pentose phosphate pathway,C00199
+Pentose phosphate pathway,C00198
+Pentose phosphate pathway,C00231
+Pentose phosphate pathway,C00092
+Pentose phosphate pathway,C12215
+Pentose phosphate pathway,C12214
+Pentose phosphate pathway,C00661
+Pentose phosphate pathway,C00117
+Pentose phosphate pathway,C00111
+Pentose phosphate pathway,C00119
+Pentose phosphate pathway,C00118
+Pentose phosphate pathway,C00084
+Pentose phosphate pathway,C05345
+Pentose phosphate pathway,C00279
+Pentose phosphate pathway,C00447
+Pentose phosphate pathway,C00085
+Pentose phosphate pathway,C06222
+Pentose phosphate pathway,C01236
+Pentose phosphate pathway,C00221
+Pentose phosphate pathway,C01172
+Pentose phosphate pathway,C00309
+Pentose phosphate pathway,C01218
+Pentose phosphate pathway,C00673
+Pentose phosphate pathway,C00301
+Pentose phosphate pathway,C05382
+Methionine and cysteine metabolism,C00025
+Methionine and cysteine metabolism,C00024
+Methionine and cysteine metabolism,C00027
+Methionine and cysteine metabolism,C00026
+Methionine and cysteine metabolism,C00021
+Methionine and cysteine metabolism,C00020
+Methionine and cysteine metabolism,C00022
+Methionine and cysteine metabolism,C05523
+Methionine and cysteine metabolism,C05522
+Methionine and cysteine metabolism,C05527
+Methionine and cysteine metabolism,C00028
+Methionine and cysteine metabolism,C05528
+Methionine and cysteine metabolism,CE1401
+Methionine and cysteine metabolism,C02430
+Methionine and cysteine metabolism,C01137
+Methionine and cysteine metabolism,C01755
+Methionine and cysteine metabolism,C08276
+Methionine and cysteine metabolism,C04582
+Methionine and cysteine metabolism,C01180
+Methionine and cysteine metabolism,C03523
+Methionine and cysteine metabolism,C00234
+Methionine and cysteine metabolism,C01342
+Methionine and cysteine metabolism,C00010
+Methionine and cysteine metabolism,C00012
+Methionine and cysteine metabolism,C03193
+Methionine and cysteine metabolism,C00014
+Methionine and cysteine metabolism,C00019
+Methionine and cysteine metabolism,C00053
+Methionine and cysteine metabolism,C00155
+Methionine and cysteine metabolism,3spyr
+Methionine and cysteine metabolism,focytC
+Methionine and cysteine metabolism,C00957
+Methionine and cysteine metabolism,C00109
+Methionine and cysteine metabolism,sl-L
+Methionine and cysteine metabolism,C00224
+Methionine and cysteine metabolism,C00302
+Methionine and cysteine metabolism,C03125
+Methionine and cysteine metabolism,C00097
+Methionine and cysteine metabolism,C00542
+Methionine and cysteine metabolism,C02291
+Methionine and cysteine metabolism,C05823
+Methionine and cysteine metabolism,C04728
+Methionine and cysteine metabolism,C04155
+Methionine and cysteine metabolism,C04157
+Methionine and cysteine metabolism,C04156
+Methionine and cysteine metabolism,C04158
+Methionine and cysteine metabolism,C01639
+Methionine and cysteine metabolism,C00491
+Methionine and cysteine metabolism,C03294
+Methionine and cysteine metabolism,C00094
+Methionine and cysteine metabolism,C01326
+Methionine and cysteine metabolism,C01817
+Methionine and cysteine metabolism,C00073
+Methionine and cysteine metabolism,C00245
+Methionine and cysteine metabolism,C01647
+Methionine and cysteine metabolism,C02218
+Methionine and cysteine metabolism,CE2011
+Methionine and cysteine metabolism,C00343
+Methionine and cysteine metabolism,C00101
+Methionine and cysteine metabolism,C00065
+Methionine and cysteine metabolism,C00066
+Methionine and cysteine metabolism,C02967
+Methionine and cysteine metabolism,C00342
+Methionine and cysteine metabolism,C00170
+Methionine and cysteine metabolism,C00297
+Methionine and cysteine metabolism,C01977
+Methionine and cysteine metabolism,C03880
+Methionine and cysteine metabolism,C00506
+Methionine and cysteine metabolism,C15650
+Methionine and cysteine metabolism,C15651
+Methionine and cysteine metabolism,C00127
+Methionine and cysteine metabolism,C00320
+Methionine and cysteine metabolism,CE5824
+Methionine and cysteine metabolism,C01962
+Methionine and cysteine metabolism,C01678
+Methionine and cysteine metabolism,CE5082
+Methionine and cysteine metabolism,C00519
+Methionine and cysteine metabolism,C00054
+Methionine and cysteine metabolism,C00051
+Methionine and cysteine metabolism,C15606
+Methionine and cysteine metabolism,C02712
+Methionine and cysteine metabolism,C00212
+Methionine and cysteine metabolism,C00059
+Methionine and cysteine metabolism,C00606
+Methionine and cysteine metabolism,C00037
+Methionine and cysteine metabolism,C05844
+Methionine and cysteine metabolism,C00033
+Methionine and cysteine metabolism,C00030
+Methionine and cysteine metabolism,CE1310
+Methionine and cysteine metabolism,C00039
+Methionine and cysteine metabolism,C00440
+Methionine and cysteine metabolism,ficytC
+Methionine and cysteine metabolism,C05529
+Methionine and cysteine metabolism,C00048
+Lysine metabolism,C00025
+Lysine metabolism,C00027
+Lysine metabolism,C00026
+Lysine metabolism,C00021
+Lysine metabolism,C00020
+Lysine metabolism,C05560
+Lysine metabolism,C00322
+Lysine metabolism,C00028
+Lysine metabolism,C04092
+Lysine metabolism,C03702
+Lysine metabolism,C05545
+Lysine metabolism,C05544
+Lysine metabolism,C05546
+Lysine metabolism,C05543
+Lysine metabolism,C04076
+Lysine metabolism,C01149
+Lysine metabolism,C00016
+Lysine metabolism,C03239
+Lysine metabolism,C00579
+Lysine metabolism,C00496
+Lysine metabolism,C00318
+Lysine metabolism,C01931
+Lysine metabolism,C00019
+Lysine metabolism,C00450
+Lysine metabolism,C00047
+Lysine metabolism,C11482
+Lysine metabolism,C02188
+Lysine metabolism,C01342
+Lysine metabolism,C00010
+Lysine metabolism,C00037
+Lysine metabolism,C00014
+Lysine metabolism,C00030
+Lysine metabolism,C05535
+Lysine metabolism,C00592
+Lysine metabolism,C01181
+Lysine metabolism,C00877
+Lysine metabolism,C00956
+Lysine metabolism,C01646
+Lysine metabolism,C00408
+Lysine metabolism,C06157
+Lysine metabolism,C03635
+Lysine metabolism,C00248
+Lysine metabolism,C00527
+Lysine metabolism,C00449
+Lysine metabolism,C00042
+Lysine metabolism,C01352
+Lysine metabolism,C04487
+Lysine metabolism,C00487
+Lysine metabolism,C01211
+Lysine metabolism,C03020
+Lysine metabolism,C03793
+Lysine metabolism,C01259
+Selenoamino acid metabolism,C05686
+Selenoamino acid metabolism,C00020
+Selenoamino acid metabolism,C00101
+Selenoamino acid metabolism,C05688
+Selenoamino acid metabolism,C05689
+Selenoamino acid metabolism,C00065
+Selenoamino acid metabolism,C00028
+Selenoamino acid metabolism,C00109
+Selenoamino acid metabolism,C02967
+Selenoamino acid metabolism,C03193
+Selenoamino acid metabolism,C00014
+Selenoamino acid metabolism,C05708
+Selenoamino acid metabolism,C00627
+Selenoamino acid metabolism,C00030
+Selenoamino acid metabolism,C05336
+Selenoamino acid metabolism,C05335
+Selenoamino acid metabolism,C00018
+Selenoamino acid metabolism,C01528
+Selenoamino acid metabolism,C00212
+Selenoamino acid metabolism,C01342
+Selenoamino acid metabolism,C05691
+Selenoamino acid metabolism,C00012
+Selenoamino acid metabolism,C05692
+Selenoamino acid metabolism,C05695
+Selenoamino acid metabolism,C05697
+Selenoamino acid metabolism,C05696
+Selenoamino acid metabolism,C05699
+Selenoamino acid metabolism,C05698
+Selenoamino acid metabolism,C00039
+Selenoamino acid metabolism,C05172
+Selenoamino acid metabolism,C01119
+Selenoamino acid metabolism,C01647
+Selenoamino acid metabolism,C00440
+Selenoamino acid metabolism,C00265
+Selenoamino acid metabolism,C00041
